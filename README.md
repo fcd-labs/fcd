@@ -2,15 +2,26 @@
 
 De site: https://sim007.github.io/ContinuousDelivery/
 
-Markdown is de bron. De site wordt er automatisch van gemaakt.
+Markdown is de bron. De site wordt er automatisch van gemaakt, met
+[Astro](https://astro.build) en [Starlight](https://starlight.astro.build).
 
 Licentie: de tekst [CC BY 4.0](LICENSE-docs), de code [MIT](LICENSE) — zie onderaan.
 
 ## Bewerken
 
-- De tekst staat in `docs/`, één markdown-bestand per pagina.
+- De tekst staat in `src/content/docs/`, één markdown-bestand per pagina.
+- Elke pagina begint met een frontmatter-blok met de titel:
+  ```
+  ---
+  title: "Het model"
+  ---
+  ```
 - Push naar `main` en de site staat vanzelf live.
-- Nieuwe pagina: een bestand in `docs/` en een regel onder `nav` in `mkdocs.yml`.
+- Nieuwe pagina: een bestand in `src/content/docs/` en een regel onder `sidebar`
+  in `astro.config.ts`.
+- Links naar een andere pagina schrijf je naar het bestand — `model.md`,
+  `../model.md` — net als voorheen. Afbeeldingen staan in `public/` en beginnen
+  met een schuine streep: `![De assen](/assen.svg)`.
 
 ## De schuiven
 
@@ -21,51 +32,47 @@ Regels in deze vorm worden als schuif getekend:
 - **pool — pool** → *opinie* (soort)            startingpoint
 ```
 
-Soort: `knock-out`, `profiel` of `en`. Opinie `vormend` betekent geen opinie. Wijkt een regel af van deze vorm, dan wordt hij gewone tekst.
+Soort: `knock-out`, `profiel` of `en`. Opinie `vormend` betekent geen opinie. Wijkt een regel af van deze vorm, dan wordt hij gewone tekst. Staat er een soort die niet bestaat, dan waarschuwt de build en wordt de schuif als gewone opinie getekend.
+
+Dit gebeurt in [`src/plugins/schuiven.ts`](src/plugins/schuiven.ts).
 
 ## Engels
 
-Zet naast `pagina.md` een `pagina.en.md`. Ontbreekt die, dan toont de Engelse site de Nederlandse tekst.
+Zet een bestand onder `src/content/docs/en/` op dezelfde plek als de Nederlandse
+pagina. Ontbreekt die, dan toont de Engelse site de Nederlandse tekst.
 
-## Eerste keer publiceren
-
-1. Maak op GitHub een lege, publieke repository `ContinuousDelivery` — zonder README of .gitignore.
-2. In deze map, in de terminal:
-   ```
-   git init
-   git add .
-   git commit -m "Eerste versie"
-   git branch -M main
-   git remote add origin https://github.com/Sim007/ContinuousDelivery.git
-   git push -u origin main
-   ```
-3. Kies in de repository bij Settings → Pages als bron: GitHub Actions.
-4. Actions → Publiceer site → Run workflow.
+De namen in het menu vertaal je bij `sidebar` in `astro.config.ts`, met
+`translations`.
 
 ## Lokaal bekijken
 
 ```
-pip install -r requirements.txt
-mkdocs serve
+npm install
+npm run dev
 ```
+
+`npm run build` bouwt de site naar `dist/`, `npm run check` controleert de types.
 
 ## Eigen domein, later
 
-Een bestand `docs/CNAME` met de domeinnaam, de DNS-instelling bij je provider, en `site_url` in `mkdocs.yml` aanpassen naar het nieuwe adres.
+Een bestand `public/CNAME` met de domeinnaam, de DNS-instelling bij je provider,
+en in `astro.config.ts` de `site` aanpassen naar het nieuwe adres. Staat de site
+dan in de hoofdmap van dat domein, dan kan `base` weg.
 
 ## Versies
 
-De versies in `requirements.txt` staan bewust vast. MkDocs 2.0 is niet uitwisselbaar met de huidige plugins; niet zomaar upgraden.
+Node 24. De versies staan vast in `package-lock.json`; de workflow installeert met
+`npm ci`, zodat de build reproduceerbaar is.
 
 ## Licentie
 
 De tekst en de code hebben elk hun eigen licentie.
 
-- Alles in `docs/` — het model, de scenario's, de teksten en de afbeeldingen — staat
-  onder [CC BY 4.0](LICENSE-docs). Hergebruiken, bewerken en verspreiden mag, ook
-  commercieel, mits met naamsvermelding.
-- De code — `hooks/`, `.github/`, `mkdocs.yml`, `requirements.txt` — staat onder
-  [MIT](LICENSE).
+- Alles in `src/content/docs/` en `public/` — het model, de scenario's, de teksten
+  en de afbeeldingen — staat onder [CC BY 4.0](LICENSE-docs). Hergebruiken,
+  bewerken en verspreiden mag, ook commercieel, mits met naamsvermelding.
+- De code — `src/plugins/`, `src/components/`, `src/styles/`, `.github/`,
+  `astro.config.ts` — staat onder [MIT](LICENSE).
 
 Naamsvermelding, bijvoorbeeld: sim007, *Continuous delivery*,
 https://sim007.github.io/ContinuousDelivery/, CC BY 4.0.
