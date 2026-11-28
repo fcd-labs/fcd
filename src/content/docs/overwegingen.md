@@ -26,7 +26,7 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 **Overweging:** ik wil snel resultaat. Kaders zonder explain worden een keurslijf, explain zonder kaders wordt chaos. Comply or explain houdt snelheid en kaders in balans. En kaders moeten rekening houden met context: people, process en product.
 
-**Voor FCD:** het kader zegt wat en waarom, voor iedereen. De inrichtingskeuze vult het in voor jouw context. De explain is bewust afwijken, zichtbaar, met een reden, een mens die goedkeurt en een einddatum.
+**Voor FCD:** het kader zegt wat en waarom, voor iedereen. De policy vult het in voor jouw context. De explain is bewust afwijken, zichtbaar, met een reden, een mens die goedkeurt en een einddatum.
 
 ## People, process, product: de keten
 
