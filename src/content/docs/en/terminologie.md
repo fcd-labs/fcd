@@ -12,10 +12,12 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Circle | Intention → delivery → product → learning → intention again. |
 | User (*gebruiker*) | Who uses the product. Not customer: that is the business. |
 | Senang | At ease, satisfied. Now and later. |
-| Perspective | A view on the circle, with its own principles. |
+| Perspective | A view on the circle. In the file a grouping of principles, as a label. |
 | Principle (*kader*) | One guiding statement. Together the principles are the guardrails for AI. Not a standard (straitjacket), not an agreement (non-committal). In the code `Principle`. |
-| Comply or explain | You follow the principle, or you explain why not. |
-| Deviation (*afwijking*) | The explain for a principle. A human approves it: the owner. In the code `Explanation`. |
+| Comply or explain | You follow the principle and the policy, or you explain why not. |
+| Policy | The concrete implementation of one principle in your FCD-‹name›, with the decision in it. A quality gate checks against it. In the code `Policy`. |
+| Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
+| Deviation (*afwijking*) | The explain for a policy, or for a principle without a policy. A human approves it: the owner. In the code `Explanation`. |
 | FCD model | One language: the building blocks, placed per perspective. Not CD model. |
 | Your FCD model | Where you are, where you want to go, which perspective needs attention. |
 | Declarative file | Your FCD model captured: what and why, reproducible. It produces the pictures, not the other way round. |

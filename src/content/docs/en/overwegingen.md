@@ -26,7 +26,7 @@ These are the considerations behind FCD. For each one: the question, my consider
 
 **Consideration:** I want fast results. Principles without explain become a straitjacket, explain without principles becomes chaos. Comply or explain keeps speed and principles in balance. And principles must take context into account: people, process and product.
 
-**For FCD:** the principle says what and why, for everyone. The design decision fills it in for your context. The explain is a conscious deviation, visible, with a reason, a human who approves and an end date.
+**For FCD:** the principle says what and why, for everyone. The policy fills it in for your context. The explain is a conscious deviation, visible, with a reason, a human who approves and an end date.
 
 ## People, process, product: the chain
 

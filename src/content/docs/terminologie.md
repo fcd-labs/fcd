@@ -12,10 +12,12 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Cirkel | Intentie → delivery → product → leren → weer intentie. |
 | Gebruiker | Wie het product gebruikt. Niet klant: dat is de business. |
 | Senang | Op je gemak, tevreden. Nu en later. |
-| Perspectief | Een blik op de cirkel, met eigen kaders. |
+| Perspectief | Een blik op de cirkel. In het bestand een groepering van kaders, als label. |
 | Kader | Eén richtinggevende uitspraak. Samen zijn de kaders de guardrails voor AI. Niet standaard (keurslijf), niet afspraak (vrijblijvend). In de code `Principle`. |
-| Comply or explain | Je volgt het kader, of je legt uit waarom niet. |
-| Afwijking | De explain bij een kader. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
+| Comply or explain | Je volgt het kader en de policy, of je legt uit waarom niet. |
+| Policy | De concrete invulling van één kader in jouw FCD-‹naam›, met de keuze erin. Een quality gate toetst ertegen. In de code `Policy`. |
+| Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
+| Afwijking | De explain bij een policy, of bij een kader zonder policy. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
 | Jouw FCD-model | Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
 | Declaratief bestand | Jouw FCD-model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
