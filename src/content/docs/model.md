@@ -96,7 +96,7 @@ erDiagram
     POLICY }o--o| OMGEVING : "geldt op"
     POLICY }o--o| DEELPRODUCT : "geldt voor"
     POLICY }o--o| WAY_OF_WORKING : "geldt voor"
-    PIPELINE_ACTIE }o--o{ POLICY : "toetst"
+    PIPELINE_ACTIE }o--o| POLICY : "toetst"
     QUALITY_GATE }o--|{ POLICY : "toetst"
     AFWIJKING }o--o| POLICY : "legt uit"
     AFWIJKING }o--o| KADER : "legt uit"
@@ -111,7 +111,7 @@ Het kader zegt wat en waarom, voor elke FCD. De policy is de concrete invulling 
 5. Comply or explain geldt voor alles: een afwijking legt uit waarom een policy of een kader niet gevolgd wordt.
 6. Een quality gate toetst tegen één of meer policies. Een policy kan bij meer gates horen.
 
-Een policy zegt wat moet gelden. Een stap (pipeline-actie) zegt hoe het gebeurt. Een stap toetst nul of meer policies: bouwen heeft er geen, security en versheid toetst er meer. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
+Een policy zegt wat moet gelden. Een stap (pipeline-actie) zegt hoe het gebeurt. Een stap toetst nul of één policy: deployen heeft er geen, unittests toetst Unittesten. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
 
 ## FCD-criteria
 
@@ -160,7 +160,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk, zoals een platformteam. | concept |
 | Product<br/>`Product` | vergelijkbaar: System (Backstage) | Deelproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
 | Deelproduct<br/>`SubProduct` | vergelijkbaar: Component (Backstage); bewust niet overgenomen | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar. Eigen versie (semantic versioning). Heeft één of meer repositories. | bevestigd |
-| Pipeline-actie<br/>`PipelineAction` | TaskRun binnen PipelineRun (CDEvents) | Een stap waarmee een deelproduct geleverd wordt: het hoe. Toetst nul of meer policies (`policies`). | concept |
+| Pipeline-actie<br/>`PipelineAction` | TaskRun binnen PipelineRun (CDEvents) | Een stap waarmee een deelproduct geleverd wordt: het hoe. Toetst nul of één policy (`policy`). | concept |
 | Omgeving<br/>`Environment` | Environment (CDEvents) | Waar een deelproduct terechtkomt. | concept |
 | Quality gate<br/>`QualityGate` | geen; eigen term | Een moment waarop iets wel of niet door mag. Toetst tegen één of meer policies (`policies`). | concept |
 | Perspectief<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | Een manier van kijken, zoals domein, testen of security. In het bestand een groepering van kaders, als label. Alle perspectieven van de praatplaat, ook het lege vak. | concept |
