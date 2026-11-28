@@ -96,6 +96,7 @@ erDiagram
     POLICY }o--o| ENVIRONMENT : "applies in"
     POLICY }o--o| SUB_PRODUCT : "applies to"
     POLICY }o--o| WAY_OF_WORKING : "applies to"
+    PIPELINE_ACTION }o--o{ POLICY : "checks"
     QUALITY_GATE }o--|{ POLICY : "checks"
     DEVIATION }o--o| POLICY : "explains"
     DEVIATION }o--o| PRINCIPLE : "explains"
@@ -110,7 +111,7 @@ The principle says what and why, for every FCD. The policy is the concrete imple
 5. Comply or explain applies to everything: a deviation explains why a policy or a principle is not followed.
 6. A quality gate checks against one or more policies. A policy can belong to more than one gate.
 
-The declarative file contains only policies, no steps. A policy says what must hold. How it happens is in the pipeline.
+A policy says what must hold. A step (pipeline action) says how it happens. A step checks zero or more policies: building has none, security and freshness checks several. A policy can also exist without a step, such as Database: PostgreSQL.
 
 ## FCD criteria
 
@@ -159,7 +160,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible, such as a platform team. | concept |
 | Product<br/>`Product` | comparable: System (Backstage) | Sub-products together form a product. Own version (semantic versioning). | confirmed |
 | Sub-product<br/>`SubProduct` | comparable: Component (Backstage); deliberately not adopted | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | confirmed |
-| Pipeline action<br/>`PipelineAction` | TaskRun within PipelineRun (CDEvents) | A step that delivers a sub-product. | concept |
+| Pipeline action<br/>`PipelineAction` | TaskRun within PipelineRun (CDEvents) | A step that delivers a sub-product: the how. Checks zero or more policies (`policies`). | concept |
 | Environment<br/>`Environment` | Environment (CDEvents) | Where a sub-product lands. | concept |
 | Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | concept |
 | Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. In the file a grouping of principles, as a label. All perspectives of the talking picture, including the empty box. | concept |
