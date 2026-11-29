@@ -14,19 +14,19 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 **Vraag:** werkt FCD ook zonder AI?
 
-**Overweging:** ja. De gebruiker die senang is, de cirkel, kaders met comply or explain en eigenaarschap bestonden al vóór AI. Maar zonder AI had ik FCD-demo niet kunnen maken. En zonder 40+ jaar ervaring had AI het niet goed gemaakt: AI gaf de snelheid, ervaring de richting. AI versterkt wat er is, het goede en het slechte.
+**Overweging:** ja. De gebruiker die senang is, de cirkel, principles met comply or explain en eigenaarschap bestonden al vóór AI. Maar zonder AI had ik FCD-demo niet kunnen maken. En zonder 40+ jaar ervaring had AI het niet goed gemaakt: AI gaf de snelheid, ervaring de richting. AI versterkt wat er is, het goede en het slechte.
 
-**Voor FCD:** de kaders zijn ervaring, zo vastgelegd dat AI ermee kan werken.
+**Voor FCD:** de principles zijn ervaring, zo vastgelegd dat AI ermee kan werken.
 
-## Kaders, balans en context
+## Principles, balans en context
 
 *28 november 2026*
 
-**Vraag:** remmen kaders je af?
+**Vraag:** remmen principles je af?
 
-**Overweging:** ik wil snel resultaat. Kaders zonder explain worden een keurslijf, explain zonder kaders wordt chaos. Comply or explain houdt snelheid en kaders in balans. En kaders moeten rekening houden met context: people, process en product.
+**Overweging:** ik wil snel resultaat. Principles zonder explain worden een keurslijf, explain zonder principles wordt chaos. Comply or explain houdt snelheid en principles in balans. En principles moeten rekening houden met context: people, process en product.
 
-**Voor FCD:** het kader zegt wat en waarom, voor iedereen. De inrichtingskeuze vult het in voor jouw context. De explain is bewust afwijken, zichtbaar, met een reden, een mens die goedkeurt en een einddatum.
+**Voor FCD:** het principle zegt wat en waarom, voor iedereen. De policy vult het in voor jouw context. De explain is bewust afwijken, zichtbaar, met een reden, een mens die goedkeurt en een einddatum.
 
 ## People, process, product: de keten
 
@@ -44,9 +44,9 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 **Vraag:** hoort het team voor de FCD-producten in de tribe, of bij de hele enterprise?
 
-**Overweging:** in de tribe. Mijn ideale organisatie is een tribe voor een aantal persona's van een (sub)domein, met squads die autonomie hebben in het hoe, en een team dat platform, CI/CD, observability, SRE en Ops levert. Een platformteam voor de hele enterprise werkt volgens mij niet effectief en efficiënt. Of dat in het AI-tijdperk blijft gelden, weet ik nog niet. Geen enabling team: dat helpt tijdelijk, dit team blijft eigenaar.
+**Overweging:** in de tribe. Mijn ideale organisatie is een tribe voor een aantal persona's van een (sub)domein, met squads die autonomie hebben in het hoe, en een FCD-squad die platform, CI/CD, observability, SRE en Ops levert. Een platformteam voor de hele enterprise werkt volgens mij niet effectief en efficiënt. Of dat in het AI-tijdperk blijft gelden, weet ik nog niet. Geen enabling team: dat helpt tijdelijk, de FCD-squad blijft eigenaar.
 
-**Voor FCD:** de tribe is eigenaar van FCD, het team is eigenaar van de FCD-producten, de squads zijn eigenaar van het product.
+**Voor FCD:** de tribe is eigenaar van FCD, de FCD-squad is eigenaar van de FCD-producten, de productsquads zijn eigenaar van het product.
 
 ## Standaard of maatwerk
 

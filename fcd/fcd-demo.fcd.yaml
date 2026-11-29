@@ -1,4 +1,4 @@
-# Jouw FCD-model: FCD-demo, de way of working ("fabriek") die ShowKitchen voortbrengt
+# Jouw FCD: FCD-demo, de way of working ("fabriek") die ShowKitchen voortbrengt
 # Bron: fcd-mvp0.md, fcd-showcases.md, fcd-objecten.md
 # Kopie uit fcd/fcd/fcd-demo.fcd.yaml (20 november 2026), aangevuld met de configuratie van de showcase:
 # Pipeline (vastgelegde versie, trigger, uitrol, release, stappen), Step, QualityGate (drempels), Dashboard,
@@ -71,7 +71,7 @@ spec:
   # Live weergave van de pipeline (besluit sim007, 21 november 2026). Het FCD-model kent spec.live nog niet (issue in fcd).
   # De stappen, gates en hun volgorde komen uit Pipeline, Step en QualityGate hierboven; niet herhalen.
   live:
-    subProducts: []                   # welke deelproducten, in deze volgorde; leeg is alle
+    subProducts: []                   # welke subproducten, in deze volgorde; leeg is alle
     environments: [lokaal]            # welke runs: lokaal (na een merge); werkplek (vóór een push) niet, zodat een hook-run nooit in de demo verschijnt
     layout: stacked                   # stacked (onder elkaar) of side-by-side
     keepFinishedSeconds: 600          # zo lang blijft een afgelopen run groot staan
@@ -79,7 +79,7 @@ spec:
       title: "Showcase Demo – live"
       theme: dark
       fontScale: 1.6
-      focusRunning: true              # het lopende deelproduct bovenaan
+      focusRunning: true              # het lopende subproduct bovenaan
 ---
 apiVersion: fcd/v0
 kind: Registry
@@ -289,7 +289,7 @@ metadata: {name: unit, title: Unittests}
 ---
 apiVersion: fcd/v0
 kind: TestType
-metadata: {name: integration, title: Integratietests binnen het deelproduct}
+metadata: {name: integration, title: Integratietests binnen het subproduct}
 ---
 apiVersion: fcd/v0
 kind: TestType
@@ -315,12 +315,12 @@ spec: {statement: "Wat niet beschreven is, is buiten scope."}
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: contract-first}
-spec: {statement: "Contract first: tussen deelproducten eerst het contract, dan de code. Het schema is onderdeel van het contract. Contracten in OpenAPI."}
+spec: {statement: "Contract first: tussen subproducten eerst het contract, dan de code. Het schema is onderdeel van het contract. Contracten in OpenAPI."}
 ---
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: datamodel-first}
-spec: {statement: "Datamodel first: binnen een deelproduct eerst het datamodel, dan de code."}
+spec: {statement: "Datamodel first: binnen een subproduct eerst het datamodel, dan de code."}
 ---
 apiVersion: fcd/v0
 kind: Principle
@@ -392,7 +392,7 @@ kind: Principle
 metadata: {name: github-actions}
 spec: {statement: "GitHub Actions roept hetzelfde bash-script aan.", label: Continuous Delivery}
 ---
-# Eén kader per quality gate (besluit sim007, 22 november 2026): wat de gate eist, in woorden.
+# Eén principle per quality gate (besluit sim007, 22 november 2026): wat de gate eist, in woorden.
 # De drempels zelf staan alleen in de QualityGate. De goedkeuring valt onder human-approves.
 apiVersion: fcd/v0
 kind: Principle
@@ -412,7 +412,7 @@ spec: {statement: "Securitygate: geen ernstige kwetsbaarheden, geen geheimen en 
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: quality-gate-deploy}
-spec: {statement: "Uitrolgate: het deelproduct is na het uitrollen op tijd bereikbaar en alle end-to-end tests slagen.", label: Continuous Delivery, explainAllowed: true}
+spec: {statement: "Uitrolgate: het subproduct is na het uitrollen op tijd bereikbaar en alle end-to-end tests slagen.", label: Continuous Delivery, explainAllowed: true}
 ---
 apiVersion: fcd/v0
 kind: Principle
@@ -427,7 +427,7 @@ spec: {statement: "Unittests.", label: Testen}
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: integration-tests}
-spec: {statement: "Integratietests binnen het deelproduct.", label: Testen}
+spec: {statement: "Integratietests binnen het subproduct.", label: Testen}
 ---
 apiVersion: fcd/v0
 kind: Principle
@@ -442,17 +442,17 @@ spec: {statement: "Deze bestanden zijn in het Nederlands. Code is Engels: termen
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: deployable-unit}
-spec: {statement: "Het deelproduct is de eenheid van deployment. Het bestaat uit één of meer containers. De pipeline deployt altijd het hele deelproduct."}
+spec: {statement: "Het subproduct is de eenheid van deployment. Het bestaat uit één of meer containers. De pipeline deployt altijd het hele subproduct."}
 ---
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: subproduct-version}
-spec: {statement: "Het deelproduct heeft een eigen versie."}
+spec: {statement: "Het subproduct heeft een eigen versie."}
 ---
 apiVersion: fcd/v0
 kind: Principle
 metadata: {name: stubs}
-spec: {statement: "Stubs (zoals voor andere deelproducten) zijn losse containers, niet onderdeel van het deelproduct."}
+spec: {statement: "Stubs (zoals voor andere subproducten) zijn losse containers, niet onderdeel van het subproduct."}
 ---
 apiVersion: fcd/v0
 kind: Explanation

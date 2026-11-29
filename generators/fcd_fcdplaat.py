@@ -93,7 +93,7 @@ if porder:
             if n in (spec(g).get("beforeSteps") or []): rows.append(("gate", g))
         l = spec(STEPS[n]).get("level") or "subProduct"
         if l != lvl and col != "Releasen":
-            rows.append(("label", "per container" if l == "container" else "het deelproduct")); lvl = l
+            rows.append(("label", "per container" if l == "container" else "het subproduct")); lvl = l
         nr += 1; rows.append(("step", STEPS[n], nr))
         for b_ in by.get("Step", []):
             if TOON_BACKLOG and spec(b_).get("status") == "backlog" and spec(b_).get("after") == n: rows.append(("backlog", b_))
@@ -121,9 +121,9 @@ build = [p for p in pipes if spec(p).get("builds")]
 deploy = [p for p in pipes if spec(p).get("deploys")]
 tests = by.get("TestType", [])
 envs = by.get("Environment", [])
-UNIT = {"SubProduct": "het hele deelproduct", "Container": "één container", "Product": "het hele product"}
+UNIT = {"SubProduct": "het hele subproduct", "Container": "één container", "Product": "het hele product"}
 steps = []
-s = [("Intent", spec(fac).get("intentParts")), ("Beschrijving van het deelproduct", spec(fac).get("subProductDescriptionParts"))]
+s = [("Intent", spec(fac).get("intentParts")), ("Beschrijving van het subproduct", spec(fac).get("subProductDescriptionParts"))]
 if not all(v for _, v in s): gap("Intentie: opbouw van de intent ontbreekt")
 steps.append(("Intentie", None, C_INT, "lightbulb", [(h, v) for h, v in s if v], []))
 b, g_ = [], []
@@ -156,10 +156,10 @@ elif prel:
     if prel.get("tag"): rv.append(f"tag {prel['tag']}")
     if prel.get("notesFrom"): rv.append(f"tekst uit {prel['notesFrom']}")
     if prel.get("githubRelease") is False: rv.append("geen GitHub Release")
-    steps.append(("Releasen", "releasen", C_PROD, "rocket", [("Release", rv), ("Eenheid", ["het deelproduct"])], []))
+    steps.append(("Releasen", "releasen", C_PROD, "rocket", [("Release", rv), ("Eenheid", ["het subproduct"])], []))
 else:
     steps.append(("Releasen", "releasen", C_PROD, "rocket", [], ["release ?"]))
-    gap("Releasen: hoe een deelproduct beschikbaar komt voor de gebruiker")
+    gap("Releasen: hoe een subproduct beschikbaar komt voor de gebruiker")
 steps.append(("Gebruiken", None, C_USE, "people", [("Persona", ["staat in de intent van het product"])], []))
 learn = by.get("Dashboard", []) + by.get("KeyPerformanceIndicator", [])
 if learn:
@@ -191,14 +191,14 @@ for i, (nm, vb, col, ic, blocks, miss) in enumerate(steps):
         chip(x + 26, y - 26, m, C_GAP, 24, dashed=True); y += 60
     if i < len(steps) - 1:
         add(f'<line x1="{x+cw+8}" y1="{CY+CH/2}" x2="{x+cw+GAPX-10}" y2="{CY+CH/2}" stroke="{INK}" stroke-width="6" marker-end="url(#ah)"/>')
-# terug naar intentie
+# terug naar intent
 x1, x2, yb = AX + AW - cw / 2, AX + cw / 2, CY + CH + 62
 add(f'<path d="M{x1},{CY+CH+6} V{yb-24} Q{x1},{yb} {x1-24},{yb} H{x2+24} Q{x2},{yb} {x2},{yb-24} V{CY+CH+14}" fill="none" stroke="{INK}" stroke-width="6" marker-end="url(#ah)"/>')
-lab = "Wat het gebruik ons leert, voedt de volgende intentie"
+lab = "Wat het gebruik ons leert, voedt de volgende intent"
 lw = tw(lab, 26, True) + 48
 rect(AX + AW/2 - lw/2, yb - 24, lw, 48, BG); text(AX + AW/2, yb + 9, lab, 26, True, INK, "middle")
 
-# ------------------------------------------------------------ kaders
+# ------------------------------------------------------------ principles
 # ------------------------------------------------------------ pipeline: stappen en gates (tekenen)
 if porder:
     rect(AX, BY, AW, BH, "#FFFFFF", rx=24)
@@ -251,7 +251,7 @@ if porder:
         if meta: text(sx, y, meta, 20, False, MUTED); y += 40
     if not sexp: text(sx, y, "Geen", 22, False, MUTED)
 KY, KH = KY0, 1100
-_kidx = len(out); add("")   # het kaders-vlak; de hoogte volgt uit de inhoud
+_kidx = len(out); add("")   # het principles-vlak; de hoogte volgt uit de inhoud
 prins = by.get("Principle", [])
 GBYP = {}
 for g in GATES:
@@ -259,8 +259,8 @@ for g in GATES:
 exps = {}
 for e in by.get("Explanation", []):
     if not (spec(e).get("step") or spec(e).get("gate")): exps.setdefault(spec(e).get("principle"), []).append(e)
-text(AX + 36, KY + 62, f"Kaders ({len(prins)})", 36, True)
-text(AX + 36 + tw(f"Kaders ({len(prins)})", 36, True) + 24, KY + 60, "comply or explain  ·  samen de guardrails voor AI", 24, False, MUTED)
+text(AX + 36, KY + 62, f"Principles ({len(prins)})", 36, True)
+text(AX + 36 + tw(f"Principles ({len(prins)})", 36, True) + 24, KY + 60, "comply or explain  ·  samen de guardrails voor AI", 24, False, MUTED)
 lx = AX + AW - 36
 for lab, kw in [("explain ?", dict(dashed=True)), ("explain: nee", dict(solid=True)), ("explain: ja", {})]:
     lx -= chip(lx, KY + 30, lab, INK, 20, anchor="end", **kw) + 14
@@ -313,21 +313,21 @@ H = KY + KH + 50
 out[0] = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
 out[2] = f'<rect x="0.0" y="0.0" width="{W:.1f}" height="{H:.1f}" rx="0" fill="{BG}"/>'
 n_unk = sum(1 for p in prins if spec(p).get("explainAllowed") is None)
-if n_unk: gap(f"{n_unk} van de {len(prins)} kaders: niet bekend of explain is toegestaan")
-if unl: gap(f"{len(unl)} van de {len(prins)} kaders: geen label")
+if n_unk: gap(f"{n_unk} van de {len(prins)} principles: niet bekend of explain is toegestaan")
+if unl: gap(f"{len(unl)} van de {len(prins)} principles: geen label")
 bad = [e for e in by.get("Explanation", []) if not spec(e).get("approver") or not (spec(e).get("endDate") or spec(e).get("until"))]
 if bad: gap(f"{len(bad)} afwijkingen: geen goedkeurder en geen einddatum")
 pn = {name(p): p for p in prins}
 unk = [e for e in by.get("Explanation", []) if spec(e).get("principle") in pn and spec(pn[spec(e)["principle"]]).get("explainAllowed") is None]
 nok = [e for e in by.get("Explanation", []) if spec(e).get("principle") not in pn]
 nee = [e for e in by.get("Explanation", []) if spec(e).get("principle") in pn and spec(pn[spec(e)["principle"]]).get("explainAllowed") is False]
-if nee: gap(f"{len(nee)} afwijkingen op een kader waarbij explain niet is toegestaan ({', '.join(name(e) for e in nee)})")
+if nee: gap(f"{len(nee)} afwijkingen op een principle waarbij explain niet is toegestaan ({', '.join(name(e) for e in nee)})")
 gnok = [g for g in GATES if spec(g).get("principle") and spec(g)["principle"] not in pn]
-if gnok: gap(f"{len(gnok)} quality gates verwijzen naar een kader dat niet in het bestand staat")
+if gnok: gap(f"{len(gnok)} quality gates verwijzen naar een principle dat niet in het bestand staat")
 gzon = [g for g in GATES if not spec(g).get("principle")]
-if gzon: gap(f"{len(gzon)} quality gates zonder kader")
-if nok: gap(f"{len(nok)} afwijkingen op een kader dat niet in het bestand staat ({', '.join(sorted({spec(e).get('principle', '?') for e in nok}))})")
-if unk: gap(f"{len(unk)} afwijkingen op een kader waarvan niet bekend is of explain mag")
+if gzon: gap(f"{len(gzon)} quality gates zonder principle")
+if nok: gap(f"{len(nok)} afwijkingen op een principle dat niet in het bestand staat ({', '.join(sorted({spec(e).get('principle', '?') for e in nok}))})")
+if unk: gap(f"{len(unk)} afwijkingen op een principle waarvan niet bekend is of explain mag")
 
 # ------------------------------------------------------------ rechterkolom
 RX, RW, RY = 2890, 890, 220
@@ -341,7 +341,7 @@ for g in by.get("Group", []):
     comp = {"ai-agents-only": "Alleen AI-agents", "humans": "Mensen", "humans-and-ai-agents": "Mensen en AI-agents"}.get(spec(g).get("composition"))
     if comp: text(RX + 40, y, f"Samenstelling: {comp}", 26); y += 44
     if spec(g).get("owner"):
-        for l in wrap(f"Eigenaar van het deelproduct: {spec(g)['owner']}. Die keurt afwijkingen goed.", 26, False, RW - 80):
+        for l in wrap(f"Eigenaar van het subproduct: {spec(g)['owner']}. Die keurt afwijkingen goed.", 26, False, RW - 80):
             text(RX + 40, y, l, 26); y += 36
 if not by.get("Group"): gap("Geen squad of team")
 GY = RY + 510

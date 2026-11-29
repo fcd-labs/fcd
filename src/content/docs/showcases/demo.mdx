@@ -6,9 +6,9 @@ import Plaat from "../../../components/Plaat.astro";
 
 ## De kern - fcd
 
-[![Praatplaat Full Circle Delivery (FCD) 0.8.11](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Klik voor de praatplaat op ware grootte")
+[![Praatplaat Full Circle Delivery (FCD) 0.8.12](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Klik voor de praatplaat op ware grootte")
 
-FCD-demo in werking. Op de praatplaat staat in het midden de gebruiker, die senang moet zijn, en het product. Daaromheen de cirkel. Ernaast de perspectieven, elk met een kader. Erdoorheen transparantie. En overal: samen, in balans, niet óf maar én.
+FCD-demo in werking. Op de praatplaat staat in het midden de gebruiker, die senang moet zijn, en het product. Daaromheen de cirkel. Ernaast de perspectieven, elk met een principle. Erdoorheen transparantie. En overal: samen, in balans, niet óf maar én.
 
 De showcase FCD-demo vertelt het geheel niet, hij laat het zien.
 
@@ -16,21 +16,21 @@ Dat ga je zien: één bestelling komt niet aan bij de bar. Die ene bestelling vo
 
 ## Van fcd naar fcd-demo naar showcase
 
-Het begint bij fcd, het FCD-model: één taal, de FCD-taal, met de bouwstenen van jouw FCD per perspectief geplaatst. Daarmee leg je in de repo fcd-demo jouw FCD-model vast: waar je staat, waar je heen wilt en welk perspectief aandacht vraagt, in declaratieve bestanden in de FCD-taal. En de showcase FCD-demo laat jouw FCD-model werken: je ziet hoe het kan werken en waar wijzigingen nodig zijn.
+Het begint bij fcd, het FCD-model: één taal, de FCD-taal, met de bouwstenen van jouw FCD per perspectief geplaatst. Daarmee leg je in de repo fcd-demo jouw FCD vast: waar je staat, waar je heen wilt en welk perspectief aandacht vraagt, in declaratieve bestanden in de FCD-taal. En de showcase FCD-demo laat jouw FCD werken: je ziet hoe het kan werken en waar wijzigingen nodig zijn.
 
 ## Beschrijving van FCD-demo
 
-In FCD-demo werken één product owner en twee squads AI samen (people): een squad voor sk-bestellen, en een platformsquad voor het platform, de pipeline en het Dashboard. Ze werken van intent naar product (process), aan sk-bestellen (product). Binnen de squad is er autonomie in het hoe, binnen de kaders: comply or explain. De product owner is eigenaar van het deelproduct en keurt afwijkingen goed: aanspreekbaarheid ligt altijd bij een mens.
+In FCD-demo werken één product owner en twee squads AI samen (people): een productsquad voor sk-bestellen, en een FCD-squad voor het platform, FCD-pipeline en FCD-dashboard. Ze werken van intent naar product (process), aan sk-bestellen (product). Binnen de squad is er autonomie in het hoe, binnen de principles: comply or explain. De product owner is eigenaar van het subproduct en keurt afwijkingen goed: aanspreekbaarheid ligt altijd bij een mens.
 
-## De kaders in FCD-demo
+## De principles in FCD-demo
 
-Elk perspectief heeft een kader, maar FCD-demo laat er niet alle zien. We kijken naar architectuur, testen en security; de kaders zelf staan in de FCD-taal in fcd-demo.
+Elk perspectief heeft een principle, maar FCD-demo laat er niet alle zien. We kijken naar architectuur, testen en security; de principles zelf staan in de FCD-taal in fcd-demo.
 
-Voor architectuur is sk-bestellen maatwerk, schema first gebouwd: een microservice, met het deelproduct als deployable unit, en secure. Testen is automated: elke test draait in de pipeline. En security betekent secure software, getoetst bij elke wijziging.
+Voor architectuur is sk-bestellen maatwerk, schema first gebouwd: een microservice, met het subproduct als deployable unit, en secure. Testen is automated: elke test draait in de pipeline. En security betekent secure software, getoetst bij elke wijziging.
 
-Waar FCD-demo afwijkt van een kader, staat dat erbij, met een uitleg en een goedkeuring: comply or explain.
+Waar FCD-demo afwijkt van een principle, staat dat erbij, met een uitleg en een goedkeuring: comply or explain.
 
-<Plaat bestand="fcdplaat-fcd-demo.svg" alt="Full Circle Delivery-plaat van FCD-demo, gegenereerd uit de bestanden in de FCD-taal: de cirkel, de pipeline met stappen en quality gates, de kaders en de afwijkingen" />
+<Plaat bestand="fcdplaat-fcd-demo.svg" alt="Full Circle Delivery-plaat van FCD-demo, gegenereerd uit de bestanden in de FCD-taal: de cirkel, de pipeline met stappen en quality gates, de principles en de afwijkingen" />
 
 ## Wat je ziet in FCD-demo
 
@@ -39,32 +39,32 @@ Terug naar die ene bestelling.
 | Schakel | Wat je ziet | Wat je vertelt |
 |---|---|---|
 | **Gebruiker** | Een gast bestelt een biefstuk en een bier van de tap. De keuken gaat aan de slag, de bar krijgt niets. | De gebruiker is niet senang. Daar begint alles. |
-| **Leren** | Het Dashboard: het key result is rood bij de bar (stub). | We meten wat de intent belooft. Wat het gebruik leert, voedt de volgende intentie. |
-| **Intentie** | De intent Bestellen, met zijn objective en key result. | De intent blijft; de code mag elke keer anders zijn. |
+| **Leren** | FCD-dashboard: het key result is rood bij de bar (stub). | We meten wat de intent belooft. Wat het gebruik leert, voedt de volgende intent. |
+| **Intent** | De intent Bestellen, met zijn objective en key result. | De intent blijft; de code mag elke keer anders zijn. |
 | **Delivery** | De patch van de squad AI van sk-bestellen, de Goedkeuring door de product owner, de pipeline live met stappen, quality gates, afwijkingen en backlog. | Mens én AI, snelheid én kwaliteit. Het bewijs ontstaat onderweg. |
 | **Product** | Bestellen 1.0.1: de bestelling komt aan bij de bar, het key result is groen. | De gast krijgt zijn bier. Het product is weer senang, en nooit af. |
 
-Transparant door de hele cirkel: iedereen kijkt naar hetzelfde Dashboard, met hetzelfde bewijs.
+Transparant door de hele cirkel: iedereen kijkt naar hetzelfde FCD-dashboard, met hetzelfde bewijs.
 
-Dat is continuous compliance. Niet vooraf vastleggen hoe de code moet zijn, maar bij elke wijziging aantonen dat het product doet wat de intent belooft, binnen de kaders. De intent blijft; de code mag elke keer anders zijn. Het bewijs ontstaat onderweg, en iedereen ziet hetzelfde.
+Dat is continuous compliance. Niet vooraf vastleggen hoe de code moet zijn, maar bij elke wijziging aantonen dat het product doet wat de intent belooft, binnen de principles. De intent blijft; de code mag elke keer anders zijn. Het bewijs ontstaat onderweg, en iedereen ziet hetzelfde.
 
-<Plaat bestand="productplaat-sk-bestellen.svg" alt="Productplaat sk-bestellen: het deelproduct Bestellen met containers frontend en backend, de stubs keuken, bar en kassa, en de versies van wat er draait" />
+<Plaat bestand="productplaat-sk-bestellen.svg" alt="Productplaat sk-bestellen: het subproduct Bestellen met containers frontend en backend, de stubs keuken, bar en kassa, en de versies van wat er draait" />
 
-Wat zit in wat: product, deelproduct en container. Frontend in Angular, backend in Kotlin (Ktor). De versies komen uit één bron: [versions.env](https://github.com/fcd-labs/sk-bestellen/blob/main/versions.env) in sk-bestellen. Releasen gebeurt op het deelproduct; containers hebben een eigen lifecycle.
+Wat zit in wat: product, subproduct en container. Frontend in Angular, backend in Kotlin (Ktor). De versies komen uit één bron: [versions.env](https://github.com/fcd-labs/sk-bestellen/blob/main/versions.env) in sk-bestellen. Releasen gebeurt op het subproduct; containers hebben een eigen lifecycle.
 
 ## De perspectieven in FCD-demo
 
-Elk perspectief heeft een kader: samen de guardrails voor AI, met comply or explain.
+Elk perspectief heeft een principle: samen de guardrails voor AI, met comply or explain.
 
 | Perspectief | Waar je het ziet |
 |---|---|
 | Domein | Het restaurant, de gast, de intent Bestellen |
-| Team | Twee squads AI, voor sk-bestellen en voor het platform, met de product owner als eigenaar; autonomie in het hoe, binnen de kaders |
+| Team | Twee squads AI, voor sk-bestellen en voor het platform, met de product owner als eigenaar; autonomie in het hoe, binnen de principles |
 | Agile/DevOps | Een kleine wijziging, snel live, en meten wat het doet |
-| Continuous Delivery | Eén pipeline, het deelproduct als eenheid, de enige weg naar productie |
+| Continuous Delivery | Eén pipeline, het subproduct als eenheid, de enige weg naar productie |
 | Testen | Automated: unittests, contracttest, integratietests, end-to-end |
 | Kwaliteit | De quality gates, en het key result als maat |
-| Architectuur | Maatwerk, schema first (het contract), microservice, het deelproduct als deployable unit, secure; frontend en backend, de stubs, één repository per deelproduct |
+| Architectuur | Maatwerk, schema first (het contract), microservice, het subproduct als deployable unit, secure; frontend en backend, de stubs, één repository per subproduct |
 | Security | Secure software: security en versheid, SBOM en licenties |
 | *Leeg* | De vraag aan de kijker: welk perspectief mist bij jou? |
 | AI | De squad AI bouwde het; AI versterkt wat er is |
@@ -79,20 +79,20 @@ Dat is de brug naar het gesprek, en naar jouw FCD: waar sta je, waar wil je heen
 
 ## FCD-demo in detail
 
-De kleinste way of working van Full Circle Delivery die de hele cirkel rond gaat: intentie, delivery, product, leren. AI als versneller. Met ShowKitchen met één deelproduct.
+De kleinste way of working van Full Circle Delivery die de hele cirkel rond gaat: intent, delivery, product, leren. AI als versneller. Met ShowKitchen met één subproduct.
 
 | | Way of working | Product |
 |---|---|---|
-| Naam | FCD-demo | ShowKitchen, deelproduct Bestellen |
+| Naam | FCD-demo | ShowKitchen, subproduct Bestellen |
 | Repository | [fcd-demo](https://github.com/fcd-labs/fcd-demo): configuratie, geen code | [sk-bestellen](https://github.com/fcd-labs/sk-bestellen): voor alle showcases |
 | Declaratief bestand | [fcd-demo.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/fcd-demo.fcd.yaml) | [sk-bestellen.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/sk-bestellen.fcd.yaml) |
-| Versie | Pipeline 0.7.0, Dashboard 0.5.0 | Bestellen 1.0.0; de patch maakt er 1.0.1 van |
+| Versie | FCD-pipeline 0.7.0, FCD-dashboard 0.5.0 | Bestellen 1.0.0; de patch maakt er 1.0.1 van |
 
-Pipeline ([fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline)) en Dashboard ([fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard)) zijn deelproducten van FCD: één Pipeline en één Dashboard voor alle showcases. Wat per showcase verschilt, staat in de configuratie, niet in de code. De declaratieve bestanden staan in [fcd](https://github.com/fcd-labs/fcd/tree/main/fcd): daar worden ze gewijzigd, en de showcase neemt ze over in [fcd-demo](https://github.com/fcd-labs/fcd-demo/tree/main/fcd).
+FCD-pipeline ([fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline)) en FCD-dashboard ([fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard)) zijn subproducten van FCD: één FCD-pipeline en één FCD-dashboard voor alle showcases. Wat per showcase verschilt, staat in de configuratie, niet in de code. De declaratieve bestanden staan in [fcd](https://github.com/fcd-labs/fcd/tree/main/fcd): daar worden ze gewijzigd, en de showcase neemt ze over in [fcd-demo](https://github.com/fcd-labs/fcd-demo/tree/main/fcd).
 
 ## Het experiment
 
-Zijn één intent en één beschrijving van een deelproduct samen genoeg voor een AI-squad om het deelproduct te bouwen?
+Zijn één intent en één beschrijving van een subproduct samen genoeg voor een AI-squad om het subproduct te bouwen?
 
 Het antwoord: ja, mits het harnas er staat. Lees [hoe FCD-demo is gemaakt](/fcd/showcases/demo/making-of/): door een product owner, Claude in de chat en twee squads AI.
 
@@ -107,34 +107,34 @@ Het antwoord: ja, mits het harnas er staat. Lees [hoe FCD-demo is gemaakt](/fcd/
 
 Waarom en meten staan apart: het waarom is de richting en verandert weinig; het meten stel je bij na wat je leert. Wat niet beschreven is, is buiten scope.
 
-## Het deelproduct: Bestellen
+## Het subproduct: Bestellen
 
 1. **Verantwoordelijkheid.** Wel: het menu tonen, de gast laten kiezen, en de bestelling versturen naar keuken, bar en kassa. Niet: het menu beheren, en betalen. Het menu is een vast, declaratief bestand in de repository; een menu wijzigen gaat via de pipeline.
 2. **Gebruikers:** de gast.
 3. **Interfaces:** Bestellen verstuurt één bestelling, de hele bestelling, rechtstreeks naar keuken, bar en kassa, volgens een contract (contract first): [order.openapi.yaml](https://github.com/fcd-labs/sk-bestellen/blob/main/contracts/order.openapi.yaml). Ook frontend en backend praten via een contract. De contracten staan in git, met een eigen versie, en in een API-register (Apicurio Registry).
 4. **Intents:** Bestellen.
 
-Keuken, bar en kassa bestaan in deze versie als stubs: losse containers, geen onderdeel van het deelproduct. De intent is niet het deelproduct: welk deelproduct een intent waarmaakt, is een architectuurkeuze.
+Keuken, bar en kassa bestaan in deze versie als stubs: losse containers, geen onderdeel van het subproduct. De intent is niet het subproduct: welk subproduct een intent waarmaakt, is een architectuurkeuze.
 
 
 
 
 ## De pipeline
 
-Eén bash-script is de enige weg om te bouwen, te testen, te controleren, uit te rollen en te releasen. De Pipeline draait lokaal, haalt alleen wat gemerged is uit een lokale git-server en rolt uit met docker-compose. Hij start met de knop op het Dashboard: de goedkeuring door de product owner.
+Eén bash-script is de enige weg om te bouwen, te testen, te controleren, uit te rollen en te releasen. FCD-pipeline draait lokaal, haalt alleen wat gemerged is uit een lokale git-server en rolt uit met docker-compose. Hij start met de knop op FCD-dashboard: de goedkeuring door de product owner.
 
 | Blok | Stappen | Quality gate |
 |---|---|---|
 | Bouwen, per container | 1. Statische controle, 2. Unittests, 3. Contracttest | Codegate |
 | | 4. Bouwen | |
-| Bouwen, het deelproduct | 5. Integratietests | Bouwgate |
+| Bouwen, het subproduct | 5. Integratietests | Bouwgate |
 | | 6. Security en versheid, 7. SBOM en licenties | Securitygate |
 | Deployen | 8. Deployen, 9. End-to-end tests | Uitrolgate |
 | Releasen | 10. Releasen: een tag en de changelog | Goedkeuring, vóór het releasen |
 
-Valt een gate dicht, dan stopt de pipeline: er wordt niet uitgerold en niet gereleased. De pipeline is bewust niet compleet: ESLint, testdekking, de consumer-contracttest, DAST en performancetests staan als backlog op de plaat en op het Dashboard. Grow through doing.
+Valt een gate dicht, dan stopt de pipeline: er wordt niet uitgerold en niet gereleased. De pipeline is bewust niet compleet: ESLint, testdekking, de consumer-contracttest, DAST en performancetests staan als backlog op de plaat en op FCD-dashboard. Grow through doing.
 
-Het Dashboard toont de pipeline live, per stap en per gate, met de nieuwe versie en de changelog.
+FCD-dashboard toont de pipeline live, per stap en per gate, met de nieuwe versie en de changelog.
 
 ## Afwijkingen voor de demo
 

@@ -9,8 +9,8 @@ Drie showcases, met hetzelfde product en dezelfde intent, op drie manieren van w
 | Showcase | Wat het laat zien | Status |
 |---|---|---|
 | [Demo](demo.md) | De kleinste way of working die de hele cirkel rond gaat. AI als versneller. | werkend |
-| [Classic](classic.md) | Zoals het vaak gaat: alle deelproducten gaan samen naar productie. | placeholder |
-| [Ideal](ideal.md) | Zoals het kan: een deelproduct gaat los naar productie. | placeholder |
+| [Classic](classic.md) | Zoals het vaak gaat: alle subproducten gaan samen naar productie. | placeholder |
+| [Ideal](ideal.md) | Zoals het kan: een subproduct gaat los naar productie. | placeholder |
 
 Omdat product en intent gelijk blijven, vergelijk je alleen de manier van werken.
 
@@ -18,7 +18,7 @@ Omdat product en intent gelijk blijven, vergelijk je alleen de manier van werken
 
 Het product in elke showcase is ShowKitchen: software as a service voor restaurants, van een leverancier. Een open keuken, waar de gast ziet hoe er gekookt wordt.
 
-Elke showcase heeft een eigen way of working: **fcd-X**, met de configuratie. Het product ShowKitchen is in elke showcase hetzelfde: één repository per deelproduct, zoals **sk-bestellen**. Pipeline en Dashboard zijn ook voor elke showcase hetzelfde: [fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline) en [fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard).
+Elke showcase heeft een eigen way of working: **fcd-X**, met de configuratie. Het product ShowKitchen is in elke showcase hetzelfde: één repository per subproduct, zoals **sk-bestellen**. FCD-pipeline en FCD-dashboard zijn ook voor elke showcase hetzelfde: [fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline) en [fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard).
 
 ## Uit het declaratieve bestand
 

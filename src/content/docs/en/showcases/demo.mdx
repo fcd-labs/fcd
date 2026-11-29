@@ -6,7 +6,7 @@ import Plaat from "../../../../components/Plaat.astro";
 
 ## The core - fcd
 
-[![Talking picture Full Circle Delivery (FCD) 0.8.11](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Click for the talking picture at full size")
+[![Talking picture Full Circle Delivery (FCD) 0.8.12](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Click for the talking picture at full size")
 
 FCD-demo in action. On the talking picture, in the middle is the user, who must be at ease (senang), and the product. Around them the circle. Beside them the perspectives, each with a principle. Through it all, transparency. And everywhere: together, in balance, not either-or but and.
 
@@ -16,17 +16,17 @@ This is what you will see: one order does not reach the bar. You follow that one
 
 ## From fcd to fcd-demo to showcase
 
-It starts with fcd, the FCD model: one language, the FCD language, with the building blocks of your FCD placed per perspective. With it you capture your FCD model in the repo fcd-demo: where you are, where you want to go and which perspective needs attention, in declarative files in the FCD language. And the showcase FCD-demo makes your FCD model work: you see how it can work and where changes are needed.
+It starts with fcd, the FCD model: one language, the FCD language, with the building blocks of your FCD placed per perspective. With it you capture your FCD in the repo fcd-demo: where you are, where you want to go and which perspective needs attention, in declarative files in the FCD language. And the showcase FCD-demo makes your FCD work: you see how it can work and where changes are needed.
 
 ## Describing FCD-demo
 
-In FCD-demo one product owner and two AI squads work together (people): a squad for sk-bestellen, and a platform squad for the platform, the pipeline and the Dashboard. They work from intent to product (process), on sk-bestellen (product). Within the squad there is autonomy in the how, within the principles: comply or explain. The product owner owns the sub-product and approves deviations: accountability always lies with a human.
+In FCD-demo one product owner and two AI squads work together (people): a product squad for sk-bestellen, and an FCD squad for the platform, FCD-pipeline and FCD-dashboard. They work from intent to product (process), on sk-bestellen (product). Within the squad there is autonomy in the how, within the principles: comply or explain. The product owner owns the subproduct and approves deviations: accountability always lies with a human.
 
 ## The principles in FCD-demo
 
 Every perspective has a principle, but FCD-demo does not show them all. We look at architecture, testing and security; the principles themselves are in the FCD language in fcd-demo.
 
-For architecture, sk-bestellen is custom-built, schema first: a microservice, with the sub-product as deployable unit, and secure. Testing is automated: every test runs in the pipeline. And security means secure software, checked with every change.
+For architecture, sk-bestellen is custom-built, schema first: a microservice, with the subproduct as deployable unit, and secure. Testing is automated: every test runs in the pipeline. And security means secure software, checked with every change.
 
 Where FCD-demo deviates from a principle, it says so, with an explanation and an approval: comply or explain.
 
@@ -41,18 +41,18 @@ Back to that one order.
 | Link | What you see | What you tell |
 |---|---|---|
 | **User** | A guest orders a steak and a draught beer. The kitchen gets to work; the bar gets nothing. | The user is not at ease. That is where everything starts. |
-| **Learning** | The Dashboard: the key result is red at the bar (stub). | We measure what the intent promises. What usage teaches feeds the next intention. |
-| **Intention** | The intent Ordering, with its objective and key result. | The intent stays; the code may differ every time. |
+| **Learning** | FCD-dashboard: the key result is red at the bar (stub). | We measure what the intent promises. What usage teaches feeds the next intent. |
+| **Intent** | The intent Ordering, with its objective and key result. | The intent stays; the code may differ every time. |
 | **Delivery** | The patch by the AI squad of sk-bestellen, the Approval by the product owner, the pipeline live with steps, quality gates, deviations and backlog. | People and AI, speed and quality. The evidence arises along the way. |
 | **Product** | Ordering 1.0.1: the order reaches the bar, the key result is green. | The guest gets his beer. The product is at ease again, and never finished. |
 
-Transparent throughout the circle: everyone looks at the same Dashboard, with the same evidence.
+Transparent throughout the circle: everyone looks at the same FCD-dashboard, with the same evidence.
 
 That is continuous compliance. Not fixing in advance what the code must look like, but showing with every change that the product does what the intent promises, within the principles. The intent stays; the code may differ every time. The evidence arises along the way, and everyone sees the same.
 
-<Plaat lang="en" bestand="productplaat-sk-bestellen.svg" alt="Product picture sk-bestellen: the sub-product Ordering with frontend and backend containers, the stubs kitchen, bar and till, and the versions of what is running" />
+<Plaat lang="en" bestand="productplaat-sk-bestellen.svg" alt="Product picture sk-bestellen: the subproduct Ordering with frontend and backend containers, the stubs kitchen, bar and till, and the versions of what is running" />
 
-What is in what: product, sub-product and container. Frontend in Angular, backend in Kotlin (Ktor). The versions come from one source: [versions.env](https://github.com/fcd-labs/sk-bestellen/blob/main/versions.env) in sk-bestellen. Releasing happens per sub-product; containers have their own lifecycle.
+What is in what: product, subproduct and container. Frontend in Angular, backend in Kotlin (Ktor). The versions come from one source: [versions.env](https://github.com/fcd-labs/sk-bestellen/blob/main/versions.env) in sk-bestellen. Releasing happens per subproduct; containers have their own lifecycle.
 
 ## The perspectives in FCD-demo
 
@@ -63,10 +63,10 @@ Every perspective has a principle: together the guardrails for AI, with comply o
 | Domain | The restaurant, the guest, the intent Ordering |
 | Team | Two AI squads, for sk-bestellen and for the platform, with the product owner as owner; autonomy in the how, within the principles |
 | Agile/DevOps | A small change, live quickly, and measuring what it does |
-| Continuous Delivery | One pipeline, the sub-product as the unit, the only way to production |
+| Continuous Delivery | One pipeline, the subproduct as the unit, the only way to production |
 | Testing | Automated: unit tests, contract test, integration tests, end-to-end |
 | Quality | The quality gates, and the key result as the measure |
-| Architecture | Custom-built, schema first (the contract), microservice, the sub-product as deployable unit, secure; frontend and backend, the stubs, one repository per sub-product |
+| Architecture | Custom-built, schema first (the contract), microservice, the subproduct as deployable unit, secure; frontend and backend, the stubs, one repository per subproduct |
 | Security | Secure software: security and freshness, SBOM and licences |
 | *Empty* | The question to the viewer: which perspective is missing for you? |
 | AI | The AI squad built it; AI amplifies what is there |
@@ -81,20 +81,20 @@ That is the bridge to the conversation, and to your FCD: where you are, where yo
 
 ## FCD-demo in detail
 
-The smallest way of working of Full Circle Delivery that goes the full circle: intention, delivery, product, learning. AI as accelerator. With ShowKitchen with one sub-product.
+The smallest way of working of Full Circle Delivery that goes the full circle: intent, delivery, product, learning. AI as accelerator. With ShowKitchen with one subproduct.
 
 | | Way of working | Product |
 |---|---|---|
-| Name | FCD-demo | ShowKitchen, sub-product Ordering |
+| Name | FCD-demo | ShowKitchen, subproduct Ordering |
 | Repository | [fcd-demo](https://github.com/fcd-labs/fcd-demo): configuration, no code | [sk-bestellen](https://github.com/fcd-labs/sk-bestellen): for all showcases |
 | Declarative file | [fcd-demo.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/fcd-demo.fcd.yaml) | [sk-bestellen.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/sk-bestellen.fcd.yaml) |
-| Version | Pipeline 0.7.0, Dashboard 0.5.0 | Ordering 1.0.0; the patch makes it 1.0.1 |
+| Version | FCD-pipeline 0.7.0, FCD-dashboard 0.5.0 | Ordering 1.0.0; the patch makes it 1.0.1 |
 
-Pipeline ([fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline)) and Dashboard ([fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard)) are sub-products of FCD: one Pipeline and one Dashboard for all showcases. What differs per showcase is in the configuration, not in the code. The declarative files live in [fcd](https://github.com/fcd-labs/fcd/tree/main/fcd): they are changed there, and the showcase takes them over in [fcd-demo](https://github.com/fcd-labs/fcd-demo/tree/main/fcd).
+FCD-pipeline ([fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline)) and FCD-dashboard ([fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard)) are subproducts of FCD: one FCD-pipeline and one FCD-dashboard for all showcases. What differs per showcase is in the configuration, not in the code. The declarative files live in [fcd](https://github.com/fcd-labs/fcd/tree/main/fcd): they are changed there, and the showcase takes them over in [fcd-demo](https://github.com/fcd-labs/fcd-demo/tree/main/fcd).
 
 ## The experiment
 
-Are one intent and one description of a sub-product together enough for an AI squad to build the sub-product?
+Are one intent and one description of a subproduct together enough for an AI squad to build the subproduct?
 
 The answer: yes, provided the harness is in place. Read [how FCD-demo was made](/fcd/en/showcases/demo/making-of/): by a product owner, Claude in the chat and two AI squads.
 
@@ -109,34 +109,34 @@ The answer: yes, provided the harness is in place. Read [how FCD-demo was made](
 
 Why and measure are separate: the why is the direction and changes little; the measure you adjust after what you learn. What is not described is out of scope.
 
-## The sub-product: Ordering
+## The subproduct: Ordering
 
 1. **Responsibility.** Does: show the menu, let the guest choose, and send the order to kitchen, bar and till. Does not: manage the menu, or payment. The menu is a fixed, declarative file in the repository; changing the menu goes through the pipeline.
 2. **Users:** the guest.
 3. **Interfaces:** Ordering sends one order, the whole order, directly to kitchen, bar and till, according to a contract (contract first): [order.openapi.yaml](https://github.com/fcd-labs/sk-bestellen/blob/main/contracts/order.openapi.yaml). Frontend and backend also talk via a contract. The contracts are in git, with their own version, and in an API registry (Apicurio Registry).
 4. **Intents:** Ordering.
 
-In this version kitchen, bar and till exist as stubs: separate containers, not part of the sub-product. The intent is not the sub-product: which sub-product fulfils an intent is an architecture choice.
+In this version kitchen, bar and till exist as stubs: separate containers, not part of the subproduct. The intent is not the subproduct: which subproduct fulfils an intent is an architecture choice.
 
 
 
 
 ## The pipeline
 
-One bash script is the only way to build, test, check, deploy and release. The Pipeline runs locally, only takes what has been merged from a local git server, and deploys with docker-compose. It starts with the button on the Dashboard: the approval by the product owner.
+One bash script is the only way to build, test, check, deploy and release. FCD-pipeline runs locally, only takes what has been merged from a local git server, and deploys with docker-compose. It starts with the button on FCD-dashboard: the approval by the product owner.
 
 | Block | Steps | Quality gate |
 |---|---|---|
 | Build, per container | 1. Static check, 2. Unit tests, 3. Contract test | Code gate |
 | | 4. Build | |
-| Build, the sub-product | 5. Integration tests | Build gate |
+| Build, the subproduct | 5. Integration tests | Build gate |
 | | 6. Security and freshness, 7. SBOM and licences | Security gate |
 | Deploy | 8. Deploy, 9. End-to-end tests | Deploy gate |
 | Release | 10. Release: a tag and the changelog | Approval, before releasing |
 
-If a gate closes, the pipeline stops: nothing is deployed or released. The pipeline is deliberately incomplete: ESLint, test coverage, the consumer contract test, DAST and performance tests are on the picture and the Dashboard as backlog. Grow through doing.
+If a gate closes, the pipeline stops: nothing is deployed or released. The pipeline is deliberately incomplete: ESLint, test coverage, the consumer contract test, DAST and performance tests are on the picture and FCD-dashboard as backlog. Grow through doing.
 
-The Dashboard shows the pipeline live, per step and per gate, with the new version and the changelog.
+FCD-dashboard shows the pipeline live, per step and per gate, with the new version and the changelog.
 
 ## Deviations for the demo
 
