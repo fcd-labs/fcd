@@ -2,15 +2,15 @@
 title: "The making of FCD-demo"
 ---
 
-FCD-demo is gemaakt door een product owner, Claude in de chat en twee squads AI. Het antwoord op het experiment: één intent en één beschrijving van een deelproduct zijn genoeg, mits het harnas er staat.
+FCD-demo is gemaakt door een product owner, Claude in de chat en twee squads AI. Het antwoord op het experiment: één intent en één beschrijving van een subproduct zijn genoeg, mits het harnas er staat.
 
 ## Kennis in het model
 
-AI heeft FCD niet bedacht. Het FCD-model bundelt vakkennis over kwaliteit, testen, audit, releasen en continuous delivery: de kaders, de quality gates, comply or explain, één bron. Die kennis vormt het harnas: de kaders van FCD-demo, op de [Full Circle Delivery-plaat](/fcd/showcases/demo/#de-kaders-in-fcd-demo) op de pagina Demo. AI hielp het model uit te werken en de showcase te bouwen.
+AI heeft FCD niet bedacht. Het FCD-model bundelt vakkennis over kwaliteit, testen, audit, releasen en continuous delivery: de principles, de quality gates, comply or explain, één bron. Die kennis vormt het harnas: de principles van FCD-demo, op de [Full Circle Delivery-plaat](/fcd/showcases/demo/#de-principles-in-fcd-demo) op de pagina Demo. AI hielp het model uit te werken en de showcase te bouwen.
 
 ## Eén intent
 
-Het begon met één zin, [de intent Bestellen](/fcd/showcases/demo/#de-intent-bestellen): als gast wil ik uit een menu kiezen, zodat mijn bestelling bij keuken, bar en kassa terechtkomt. En met één vraag: is één intent, met een beschrijving van het deelproduct, genoeg voor een squad AI?
+Het begon met één zin, [de intent Bestellen](/fcd/showcases/demo/#de-intent-bestellen): als gast wil ik uit een menu kiezen, zodat mijn bestelling bij keuken, bar en kassa terechtkomt. En met één vraag: is één intent, met een beschrijving van het subproduct, genoeg voor een squad AI?
 
 ## Twee sporen tegelijk
 
@@ -22,8 +22,8 @@ Het model en de showcase groeiden parallel. Het model gaf de showcase richting; 
 |---|---|---|
 | Product owner | sim007 | Het wat en waarom, de besluiten, de Goedkeuring |
 | Denkpartner | Claude in de chat | Het model, de FCD-taal, de site en de platen; de opdrachten voor Claude Code |
-| Squad AI | Claude Code | sk-bestellen: het deelproduct Bestellen; eerst een voorstel, dan pushen |
-| Platformsquad AI | Claude Code | Het platform, de Pipeline en het Dashboard; eerst een voorstel, dan pushen |
+| Squad AI | Claude Code | sk-bestellen: het subproduct Bestellen; eerst een voorstel, dan pushen |
+| FCD-squad AI | Claude Code | Het platform, FCD-pipeline en FCD-dashboard; eerst een voorstel, dan pushen |
 
 ## Ook een cirkel
 
@@ -33,12 +33,12 @@ Een intent werd in de chat een opdracht. Claude Code maakte een plan, de product
 
 - **De site liep achter op de showcase.** Daaruit kwam één bron: de configuratie staat in fcd en gaat naar de showcase, niet andersom.
 - **Woorden doen ertoe.** Procesplaat werd Full Circle Delivery-plaat, proces werd delivery, en de FCD-taal kreeg een naam.
-- **De AI vond een tegenspraak in de kaders:** een afwijking op een kader waarbij explain niet mocht. Nu controleert de generator dat zelf.
+- **De AI vond een tegenspraak in de principles:** een afwijking op een principle waarbij explain niet mocht. Nu controleert de generator dat zelf.
 - **Het harnas is niet af.** Wat ontbreekt, is backlog: een keuze, geen gat.
 
 ## Het antwoord
 
-Ja, mits het harnas er staat. Wat de squads AI maakten, ging door dezelfde stappen en quality gates, binnen de kaders, en de besluiten bleven bij de product owner. AI needs delivery. Delivery needs AI.
+Ja, mits het harnas er staat. Wat de squads AI maakten, ging door dezelfde stappen en quality gates, binnen de principles, en de besluiten bleven bij de product owner. AI needs delivery. Delivery needs AI.
 
 ## Het bewijs
 

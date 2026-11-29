@@ -5,7 +5,7 @@ from xml.sax.saxutils import escape
 from PIL import ImageFont
 
 src, dst = sys.argv[1], sys.argv[2]
-# Optioneel: versions.env van de repository van het deelproduct, de ene bron voor de versies.
+# Optioneel: versions.env van de repository van het subproduct, de ene bron voor de versies.
 vsrc = sys.argv[3] if len(sys.argv) > 3 else None
 docs = [d for d in yaml.safe_load_all(open(src)) if d]
 by = {}
@@ -142,21 +142,21 @@ for i, s in enumerate(subs):
     version_chip(sx + 96 + tw(title(s), 40, True) + 26, SY + 56, s)
     verb(sx + sw_each - 32, SY + 32, "releasen", C_PROD)
     verb(sx + sw_each - 32 - tw("releasen", 26, True) - 56, SY + 32, "deployen", C_SUB)
-    check_version(s, "Deelproduct")
+    check_version(s, "Subproduct")
     g = groups.get(spec(s).get("owner"))
     if g:
         own = f"Eigenaar: squad {title(g)}"
         if spec(g).get("composition") == "ai-agents-only" and spec(g).get("owner"):
             own += f" (alleen AI-agents; aanspreekbaar: {spec(g)['owner']})"
         text(sx + 96, SY + 134, own, 24, False, MUTED)
-    else: gap(f"Deelproduct {title(s)}: geen eigenaar")
+    else: gap(f"Subproduct {title(s)}: geen eigenaar")
     repos = [r for r in by.get("Repository", []) if spec(r).get("subProduct") == name(s)]
     if not repos and spec(s).get("repository"):
-        # Eén repository voor het hele deelproduct (spec.repository van het deelproduct).
+        # Eén repository voor het hele subproduct (spec.repository van het subproduct).
         repos = [{"kind": "Repository", "metadata": {"name": spec(s)["repository"]}, "spec": {"subProduct": name(s)}}]
-    if not repos: gap(f"Deelproduct {title(s)}: geen repository (monorepo of per service)")
+    if not repos: gap(f"Subproduct {title(s)}: geen repository (monorepo of per service)")
     mine = [c for c in cons if spec(c).get("subProduct") == name(s)]
-    if not mine: gap(f"Deelproduct {title(s)}: geen containers")
+    if not mine: gap(f"Subproduct {title(s)}: geen containers")
     CY, CH = SY + 180, SH - 220
     cw = (sw_each - 80 - 36 * (len(mine) - 1)) / max(len(mine), 1)
     for j, c in enumerate(mine):
@@ -186,7 +186,7 @@ for i, s in enumerate(subs):
         text(cx + 28, y + 52, "Gebouwd uit", 26, True, INK)
         # code
         text(cx + 28, y + 108, "Code", 24, True, C_CODE)
-        text(cx + 28, y + 138, "uit een repository van het deelproduct", 22, False, MUTED)
+        text(cx + 28, y + 138, "uit een repository van het subproduct", 22, False, MUTED)
         crepos = [r for r in repos if name(c) in (spec(r).get("containers") or [])] or (repos if len(repos) == 1 else [])
         yy = y + 160
         if crepos:
@@ -212,7 +212,7 @@ for i, s in enumerate(subs):
 if stubs:
     bx = PX + PW - 50 - stub_w
     text(bx, SY + 50, "STUBS", 24, True, MUTED, ls=2)
-    for k, l in enumerate(wrap("Losse containers, geen onderdeel van een deelproduct. Ze staan voor deelproducten die er nog niet zijn.", 24, False, stub_w)):
+    for k, l in enumerate(wrap("Losse containers, geen onderdeel van een subproduct. Ze staan voor subproducten die er nog niet zijn.", 24, False, stub_w)):
         text(bx, SY + 88 + k * 32, l, 24, False, MUTED)
     y = SY + 180
     for c in stubs:
@@ -229,8 +229,8 @@ rect(RX, PY, RW, 620, "#FFFFFF", rx=28)
 text(RX + 40, PY + 70, "Drie werkwoorden", 36, True)
 y = PY + 120
 for vb, col, lvl, zin in [("bouwen", C_CON, "Container", "Code en libraries worden één container."),
-                          ("deployen", C_SUB, "Deelproduct", "Eén versie van één deelproduct op één omgeving."),
-                          ("releasen", C_PROD, "Deelproduct", "Eén versie van een deelproduct komt beschikbaar voor de gebruiker.")]:
+                          ("deployen", C_SUB, "Subproduct", "Eén versie van één subproduct op één omgeving."),
+                          ("releasen", C_PROD, "Subproduct", "Eén versie van een subproduct komt beschikbaar voor de gebruiker.")]:
     w = tw(vb, 26, True) + 40
     rect(RX + 40, y, w, 46, col, rx=23); text(RX + 40 + w/2, y + 32, vb, 26, True, "#FFFFFF", "middle")
     text(RX + 40 + w + 20, y + 33, lvl, 28, True)

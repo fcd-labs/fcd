@@ -9,7 +9,7 @@ Dit hoort bij het eerdere model met assen. Zie [Eerder werk](eerder-werk/index.m
 
 *Wat nog open staat. Iedereen mag het zien, altijd. Open punten van een scenario staan in dat scenario.*
 
-**Kader**
+**Principle**
 - Zijn de assen compleet? Welke ontbreken.
 - Per as: waarom het een spanning is, right practices per positie, nu of later.
 - Zijn er meer assen waar de opinie "en" is — eigen soort?

@@ -9,8 +9,8 @@ Three showcases, with the same product and the same intent, in three ways of wor
 | Showcase | What it shows | Status |
 |---|---|---|
 | [Demo](demo.md) | The smallest way of working that goes the full circle. AI as accelerator. | working |
-| [Classic](classic.md) | How it often goes: all sub-products go to production together. | placeholder |
-| [Ideal](ideal.md) | How it can go: a sub-product goes to production on its own. | placeholder |
+| [Classic](classic.md) | How it often goes: all subproducts go to production together. | placeholder |
+| [Ideal](ideal.md) | How it can go: a subproduct goes to production on its own. | placeholder |
 
 Because product and intent stay the same, you only compare the way of working.
 
@@ -18,7 +18,7 @@ Because product and intent stay the same, you only compare the way of working.
 
 The product in every showcase is ShowKitchen: software as a service for restaurants, from a supplier. An open kitchen, where the guest sees how the cooking is done.
 
-Each showcase has its own way of working: **fcd-X**, with the configuration. The product ShowKitchen is the same in every showcase: one repository per sub-product, such as **sk-bestellen**. Pipeline and Dashboard are also the same for every showcase: [fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline) and [fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard).
+Each showcase has its own way of working: **fcd-X**, with the configuration. The product ShowKitchen is the same in every showcase: one repository per subproduct, such as **sk-bestellen**. FCD-pipeline and FCD-dashboard are also the same for every showcase: [fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline) and [fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard).
 
 ## From the declarative file
 

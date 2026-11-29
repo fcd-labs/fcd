@@ -2,7 +2,7 @@
 title: "The making of FCD-demo"
 ---
 
-FCD-demo was made by a product owner, Claude in the chat and two AI squads. The answer to the experiment: one intent and one sub-product description are enough, provided the harness is in place.
+FCD-demo was made by a product owner, Claude in the chat and two AI squads. The answer to the experiment: one intent and one subproduct description are enough, provided the harness is in place.
 
 ## Knowledge in the model
 
@@ -10,7 +10,7 @@ AI did not invent FCD. The FCD model bundles professional knowledge of quality, 
 
 ## One intent
 
-It started with one sentence, [the intent Ordering](/fcd/en/showcases/demo/#the-intent-ordering): as a guest I want to choose from a menu, so that my order reaches kitchen, bar and till. And with one question: is one intent, with a description of the sub-product, enough for an AI squad?
+It started with one sentence, [the intent Ordering](/fcd/en/showcases/demo/#the-intent-ordering): as a guest I want to choose from a menu, so that my order reaches kitchen, bar and till. And with one question: is one intent, with a description of the subproduct, enough for an AI squad?
 
 ## Two tracks at once
 
@@ -22,8 +22,8 @@ The model and the showcase grew in parallel. The model gave the showcase directi
 |---|---|---|
 | Product owner | sim007 | The what and why, the decisions, the Approval |
 | Thinking partner | Claude in the chat | The model, the FCD language, the site and the pictures; the assignments for Claude Code |
-| AI squad | Claude Code | sk-bestellen: the sub-product Ordering; first a proposal, then push |
-| AI platform squad | Claude Code | The platform, the Pipeline and the Dashboard; first a proposal, then push |
+| AI squad | Claude Code | sk-bestellen: the subproduct Ordering; first a proposal, then push |
+| AI FCD squad | Claude Code | The platform, FCD-pipeline and FCD-dashboard; first a proposal, then push |
 
 ## A circle too
 

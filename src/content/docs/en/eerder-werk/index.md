@@ -9,7 +9,7 @@ Before FCD took its current form, I worked with a model of axes, scenarios and s
 - **[Showcase practice](../showcase-practice/index.md):** one right practice as working code, such as contract-based testing.
 - **[Open items](../open-punten.md):** what was still open for the model with axes.
 
-These pages are in Dutch only and use the terms of that time, such as *deelsysteem* (subsystem) and *fabriek* (factory). In the FCD model these are sub-product and Full Circle Delivery.
+These pages are in Dutch only and use the terms of that time, such as *deelsysteem* (subsystem) and *fabriek* (factory). In the FCD model these are subproduct and Full Circle Delivery.
 
 ## Terminology of the model with axes
 
