@@ -66,7 +66,7 @@ erDiagram
     DOMEIN ||--|{ PERSONA : "heeft"
     SQUAD ||--|{ TEAM : "bestaat uit"
     SQUAD }|--|| DOMEIN : "werkt voor"
-    AFWIJKING }o--|| PRINCIPLE : "verwijst naar"
+    AFWIJKING }o--|| POLICY : "legt uit"
     SQUAD ||--|{ SUBPRODUCT : "is eigenaar van"
     PRODUCT ||--|{ SUBPRODUCT : "bestaat uit"
     SUBPRODUCT ||--|{ CONTAINER : "bestaat uit"
@@ -91,7 +91,7 @@ Concept: deze relaties zijn nog te bevestigen.
 
 ```mermaid
 erDiagram
-    PRINCIPLE }|--|{ PERSPECTIEF : "hoort bij"
+    POLICY }|--|{ PERSPECTIEF : "hoort bij"
     PRINCIPLE }o--o{ PRINCIPLE : "is onderdeel van"
     POLICY }o--|| PRINCIPLE : "vult in"
     POLICY ||--o{ KEUZE : "bevat"
@@ -100,8 +100,7 @@ erDiagram
     POLICY }o--o| WAY_OF_WORKING : "geldt voor"
     STAP }o--o| POLICY : "toetst"
     QUALITY_GATE }o--|{ POLICY : "toetst"
-    AFWIJKING }o--o| POLICY : "legt uit"
-    AFWIJKING }o--o| PRINCIPLE : "legt uit"
+    AFWIJKING }o--|| POLICY : "legt uit"
 ```
 
 Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD-‹naam›, met de keuze erin.
