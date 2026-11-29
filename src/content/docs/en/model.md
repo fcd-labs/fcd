@@ -160,7 +160,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Policy<br/>`Policy` | Policy (policy as code) | The concrete implementation of one principle (`principle`) in your FCD-‹name›, with the decision in it. Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
 | Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, or for a principle without a policy. Refers to that policy or principle and to the object that deviates. With reason, approver and end date. The approver is always a human: the owner. | confirmed |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept |
-| Product<br/>`Product` | comparable: System (Backstage) | Subproducts together form a product. Own version (semantic versioning). | confirmed |
+| Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed |
 | Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | confirmed |
 | Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step that delivers a subproduct: the how. Checks zero or one policy (`policy`). | concept |
 | Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | concept |

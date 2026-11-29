@@ -160,7 +160,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Policy<br/>`Policy` | Policy (policy as code) | De concrete invulling van één principle (`principle`) in jouw FCD-‹naam›, met de keuze erin. Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
 | Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, of bij een principle zonder policy. Verwijst naar die policy of dat principle en naar het object dat afwijkt. Met reden, goedkeurder en einddatum. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | concept |
-| Product<br/>`Product` | vergelijkbaar: System (Backstage) | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
+| Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
 | Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar. Eigen versie (semantic versioning). Heeft één of meer repositories. | bevestigd |
 | Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap waarmee een subproduct geleverd wordt: het hoe. Toetst nul of één policy (`policy`). | concept |
 | Omgeving<br/>`Environment` | Environment (CDEvents) | Waar een subproduct terechtkomt. | concept |
