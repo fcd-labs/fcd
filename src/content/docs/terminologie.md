@@ -12,15 +12,15 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Cirkel | Intent → delivery → product → leren → weer intent. |
 | Gebruiker | Wie het product gebruikt. Niet klant: dat is de business. |
 | Senang | Op je gemak, tevreden. Nu en later. |
-| Perspectief | Een blik op de cirkel. Een principle hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
+| Perspectief | Een blik op de cirkel. Een policy hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
 | Principle | Eén richtinggevende uitspraak. Samen zijn de principles de guardrails voor AI. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
-| Comply or explain | Je volgt het principle en de policy, of je legt uit waarom niet. |
+| Comply or explain | Je volgt de policy, of je legt uit waarom niet. Alleen op een policy. |
 | Policy | De concrete invulling van één principle in jouw FCD-‹naam›, met de keuze erin. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. In de code `Policy`. |
 | Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |
 | Stap | Eén stap in de pipeline, zoals bouwen of deployen: het hoe. Toetst nul of één policy. In de code `Step`. |
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
-| Afwijking | De explain bij een policy, of bij een principle zonder policy. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
+| Afwijking | De explain bij een policy, alleen daar. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
 | Jouw FCD | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
 | FCD-‹naam› | De naam van Jouw FCD zodra je hem maakt, zoals FCD-demo. De repo heet fcd-‹naam›. |

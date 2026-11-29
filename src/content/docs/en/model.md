@@ -40,7 +40,7 @@ Container, subproduct and product each have their own version, in semantic versi
 
 ## Principles
 
-One principle is one statement. Comply or explain applies to every principle. The limits are in the policies; together they are the guardrails for AI.
+One principle is one statement. Comply or explain is done on the policies that implement the principle. The limits are in the policies; together they are the guardrails for AI.
 
 | Principle |
 |---|
@@ -105,11 +105,11 @@ erDiagram
 
 The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD-‹name›, with the decision in it.
 
-1. A principle belongs to one or more perspectives (`perspectives`, a list). A perspective is a grouping, a label, not a hierarchy. Agile/DevOps and AI can belong to any principle.
+1. The policy is the core. Principle and perspective are properties of the policy: a policy implements one principle and belongs to one or more perspectives (`perspectives`, a list). Labels, not a hierarchy: nothing is inherited. Agile/DevOps and AI can belong to any policy.
 2. A policy is the concrete implementation of one principle. If the same implementation belongs to two principles, they are two policies.
 3. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
-4. Every principle has at least one policy. If not, there is an explain on that principle.
-5. Comply or explain applies to everything: a deviation explains why a policy or a principle is not followed.
+4. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
+5. Comply or explain is done only on a policy: a deviation explains why a policy is not followed. Not applicable is an explain too.
 6. A quality gate checks against one or more policies. A policy can belong to more than one gate.
 
 A policy says what must hold. A step says how it happens. A step checks zero or one policy: deploying has none, unit tests checks Unit testing. A policy can also exist without a step, such as Database: PostgreSQL.
@@ -155,16 +155,16 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, owner of a (sub)product for the users; or FCD squad, owner of the FCD products for the other squads. Composition: humans, humans and AI agents, or AI agents only. | confirmed |
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | confirmed |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed |
-| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. Belongs to one or more perspectives (`perspectives`), and can be part of other principles. Has at least one policy, otherwise an explain. Comply or explain. | confirmed |
-| Policy<br/>`Policy` | Policy (policy as code) | The concrete implementation of one principle (`principle`) in your FCD-‹name›, with the decision in it. Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
-| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, or for a principle without a policy. Refers to that policy or principle and to the object that deviates. With reason, approver and end date. The approver is always a human: the owner. | confirmed |
+| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | confirmed |
+| Policy<br/>`Policy` | Policy (policy as code) | The core: the concrete implementation of one principle (`principle`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
+| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, only there. Refers to that policy and to the object that deviates. With reason, approver and end date. The approver is always a human: the owner. | confirmed |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed |
 | Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | confirmed |
 | Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step that delivers a subproduct: the how. Checks zero or one policy (`policy`). | concept |
 | Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | concept |
 | Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | concept |
-| Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. In the file a list on the principle (`perspectives`): labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | concept |
+| Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. A property of the policy: in the file a list on the policy (`perspectives`), labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | concept |
 | Decision (*keuze*)<br/>`Decision` | Architecture Decision Record (ADR) | A decision within a policy, such as PostgreSQL or Playwright. A policy has zero or more decisions. | concept |
 | Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How your FCD works: the pipeline, the policies and the deviations. FCD-demo is a way of working. | concept |
 | Dashboard<br/>`Dashboard` | none; own term | Shows how things are going. | concept |
