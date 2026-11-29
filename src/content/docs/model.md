@@ -40,7 +40,7 @@ Container, subproduct en product hebben elk een eigen versie, in semantic versio
 
 ## Principles
 
-Eén principle is één uitspraak. Bij elk principle geldt comply or explain. De grenzen staan in de policies; samen zijn dat de guardrails voor AI.
+Eén principle is één uitspraak. Comply or explain doe je op de policies die het principle invullen. De grenzen staan in de policies; samen zijn dat de guardrails voor AI.
 
 | Principle |
 |---|
@@ -105,11 +105,11 @@ erDiagram
 
 Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD-‹naam›, met de keuze erin.
 
-1. Een principle hoort bij één of meer perspectieven (`perspectives`, een lijst). Een perspectief is een groepering, een label, geen hiërarchie. Agile/DevOps en AI kunnen bij elk principle horen.
+1. De policy is de kern. Principle en perspectief zijn eigenschappen van de policy: een policy vult één principle in en hoort bij één of meer perspectieven (`perspectives`, een lijst). Labels, geen hiërarchie: er wordt niets overgenomen. Agile/DevOps en AI kunnen bij elke policy horen.
 2. Een policy is de concrete invulling van één principle. Hoort dezelfde invulling bij twee principles, dan zijn het twee policies.
 3. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
-4. Elk principle heeft minstens één policy. Zo niet, dan staat er een explain op dat principle.
-5. Comply or explain geldt voor alles: een afwijking legt uit waarom een policy of een principle niet gevolgd wordt.
+4. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
+5. Comply or explain doe je alleen op een policy: een afwijking legt uit waarom een policy niet gevolgd wordt. Niet van toepassing is ook een explain.
 6. Een quality gate toetst tegen één of meer policies. Een policy kan bij meer gates horen.
 
 Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap toetst nul of één policy: deployen heeft er geen, unittests toetst Unittesten. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
@@ -155,16 +155,16 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify-model) | Klein en autonoom in het hoe. Bestaat uit teams die werken aan maatwerksoftware van één domein. Is eigenaar (`owner`) van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Soort (`kind`): productsquad, eigenaar van een (sub)product voor de gebruikers; of FCD-squad, eigenaar van de FCD-producten voor de andere squads. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. | bevestigd |
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | bevestigd |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | bevestigd |
-| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Hoort bij één of meer perspectieven (`perspectives`), en kan onderdeel zijn van andere principles. Heeft minstens één policy, anders een explain. Comply or explain. | bevestigd |
-| Policy<br/>`Policy` | Policy (policy as code) | De concrete invulling van één principle (`principle`) in jouw FCD-‹naam›, met de keuze erin. Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
-| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, of bij een principle zonder policy. Verwijst naar die policy of dat principle en naar het object dat afwijkt. Met reden, goedkeurder en einddatum. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
+| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | bevestigd |
+| Policy<br/>`Policy` | Policy (policy as code) | De kern: de concrete invulling van één principle (`principle`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
+| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, alleen daar. Verwijst naar die policy en naar het object dat afwijkt. Met reden, goedkeurder en einddatum. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | concept |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
 | Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar. Eigen versie (semantic versioning). Heeft één of meer repositories. | bevestigd |
 | Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap waarmee een subproduct geleverd wordt: het hoe. Toetst nul of één policy (`policy`). | concept |
 | Omgeving<br/>`Environment` | Environment (CDEvents) | Waar een subproduct terechtkomt. | concept |
 | Quality gate<br/>`QualityGate` | geen; eigen term | Een moment waarop iets wel of niet door mag. Toetst tegen één of meer policies (`policies`). | concept |
-| Perspectief<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | Een manier van kijken, zoals domein, testen of security. In het bestand een lijst bij het principle (`perspectives`): labels, geen hiërarchie. Alle perspectieven van de praatplaat, ook het lege vak. | concept |
+| Perspectief<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | Een manier van kijken, zoals domein, testen of security. Eigenschap van de policy: in het bestand een lijst bij de policy (`perspectives`), labels, geen hiërarchie. Alle perspectieven van de praatplaat, ook het lege vak. | concept |
 | Keuze<br/>`Decision` | Architecture Decision Record (ADR) | Een besluit binnen een policy, zoals PostgreSQL of Playwright. Een policy heeft nul of meer keuzes. | concept |
 | Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | Hoe jouw FCD werkt: de pipeline, de policies en de afwijkingen. FCD-demo is een way of working. | concept |
 | Dashboard<br/>`Dashboard` | geen; eigen term | Maakt zichtbaar hoe het gaat. | concept |
