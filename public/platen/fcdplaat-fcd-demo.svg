@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="3832" viewBox="0 0 3840 3832">
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="3797" viewBox="0 0 3840 3797">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/></marker></defs>
-<rect x="0.0" y="0.0" width="3840.0" height="3832.0" rx="0" fill="#F2F4F7"/>
+<rect x="0.0" y="0.0" width="3840.0" height="3797.0" rx="0" fill="#F2F4F7"/>
 <text x="60.0" y="112.0" font-family="Segoe UI, Inter, sans-serif" font-size="68" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Full Circle Delivery: FCD-demo</text>
 <text x="62.0" y="162.0" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="400" fill="#5B6472" text-anchor="start" letter-spacing="0">Hoe het product ontstaat en levend blijft  ·  gegenereerd uit fcd-demo.fcd.yaml</text>
 <rect x="60.0" y="220.0" width="416.7" height="640.0" rx="24" fill="#FFFFFF"/>
@@ -12,7 +12,7 @@
 <text x="86.0" y="443.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Waarom (objective)</text>
 <text x="86.0" y="480.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Meten (key result)</text>
 <text x="86.0" y="517.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Gedrag als scenario's</text>
-<text x="86.0" y="576.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#7B3FB2" text-anchor="start" letter-spacing="1">Beschrijving van het deelproduct</text>
+<text x="86.0" y="576.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#7B3FB2" text-anchor="start" letter-spacing="1">Beschrijving van het subproduct</text>
 <text x="86.0" y="612.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Verantwoordelijkheid</text>
 <text x="86.0" y="649.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Gebruikers</text>
 <text x="86.0" y="686.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Interfaces</text>
@@ -32,7 +32,7 @@
 <text x="558.7" y="630.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#2176C7" text-anchor="start" letter-spacing="1">Testsoorten</text>
 <text x="558.7" y="666.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Unittests</text>
 <text x="558.7" y="703.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Integratietests binnen het</text>
-<text x="558.7" y="736.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">deelproduct</text>
+<text x="558.7" y="736.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">subproduct</text>
 <text x="558.7" y="773.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">End-to-end tests met</text>
 <text x="558.7" y="806.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Playwright</text>
 <line x1="957.3333333333335" y1="540.0" x2="995.3333333333335" y2="540.0" stroke="#1F2937" stroke-width="6" marker-end="url(#ah)"/>
@@ -44,7 +44,7 @@
 <text x="1031.3" y="370.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1AA6B7" text-anchor="start" letter-spacing="1">Pipeline</text>
 <text x="1031.3" y="406.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">fcd-pipeline 0.7.0</text>
 <text x="1031.3" y="465.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1AA6B7" text-anchor="start" letter-spacing="1">Eenheid</text>
-<text x="1031.3" y="501.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">het hele deelproduct</text>
+<text x="1031.3" y="501.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">het hele subproduct</text>
 <text x="1031.3" y="560.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1AA6B7" text-anchor="start" letter-spacing="1">Waarop</text>
 <text x="1031.3" y="596.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">docker-compose</text>
 <text x="1031.3" y="655.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1AA6B7" text-anchor="start" letter-spacing="1">Omgevingen</text>
@@ -60,7 +60,7 @@
 <text x="1504.0" y="443.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">tekst uit CHANGELOG.md</text>
 <text x="1504.0" y="480.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">geen GitHub Release</text>
 <text x="1504.0" y="539.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#239B45" text-anchor="start" letter-spacing="1">Eenheid</text>
-<text x="1504.0" y="575.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">het deelproduct</text>
+<text x="1504.0" y="575.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">het subproduct</text>
 <line x1="1902.6666666666667" y1="540.0" x2="1940.6666666666667" y2="540.0" stroke="#1F2937" stroke-width="6" marker-end="url(#ah)"/>
 <rect x="1950.7" y="220.0" width="416.7" height="640.0" rx="24" fill="#FFFFFF"/>
 <path d="M1950.6666666666667,316 V244 Q1950.6666666666667,220 1974.6666666666667,220 H2343.3333333333335 Q2367.3333333333335,220 2367.3333333333335,244 V316 Z" fill="#4C6FFF"/>
@@ -80,8 +80,8 @@
 <text x="2449.3" y="498.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#6F2DBD" text-anchor="start" letter-spacing="1">Meten</text>
 <text x="2449.3" y="534.0" font-family="Segoe UI, Inter, sans-serif" font-size="25" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">het key result uit de intent</text>
 <path d="M2631.6666666666665,866 V898 Q2631.6666666666665,922 2607.6666666666665,922 H292.33333333333337 Q268.33333333333337,922 268.33333333333337,898 V874" fill="none" stroke="#1F2937" stroke-width="6" marker-end="url(#ah)"/>
-<rect x="1091.0" y="898.0" width="718.0" height="48.0" rx="0" fill="#F2F4F7"/>
-<text x="1450.0" y="931.0" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1F2937" text-anchor="middle" letter-spacing="0">Wat het gebruik ons leert, voedt de volgende intentie</text>
+<rect x="1102.3" y="898.0" width="695.5" height="48.0" rx="0" fill="#F2F4F7"/>
+<text x="1450.0" y="931.0" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1F2937" text-anchor="middle" letter-spacing="0">Wat het gebruik ons leert, voedt de volgende intent</text>
 <rect x="60.0" y="990.0" width="2780.0" height="876.0" rx="24" fill="#FFFFFF"/>
 <text x="90.0" y="1054.0" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Pipeline</text>
 <text x="90.0" y="1100.0" font-family="Segoe UI, Inter, sans-serif" font-size="23" font-weight="400" fill="#5B6472" text-anchor="start" letter-spacing="0">De stappen en quality gates per</text>
@@ -108,7 +108,7 @@
 <text x="548.7" y="1437.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">4. Bouwen</text>
 <rect x="839.9" y="1413.0" width="99.4" height="35.0" rx="17.5" fill="#C56A001A" stroke="#C56A00" stroke-width="2.5"/>
 <text x="889.6" y="1436.6" font-family="Segoe UI, Inter, sans-serif" font-size="17" font-weight="700" fill="#C56A00" text-anchor="middle" letter-spacing="0">ingekort</text>
-<text x="536.7" y="1490.0" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="2">HET DEELPRODUCT</text>
+<text x="536.7" y="1490.0" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="2">HET SUBPRODUCT</text>
 <rect x="532.7" y="1506.0" width="416.7" height="46.0" rx="12" fill="#FFFFFF" stroke="#2176C7" stroke-width="2.5"/>
 <text x="548.7" y="1537.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">5. Integratietests</text>
 <path d="M546.6666666666667,1572 l13,13 l-13,13 l-13,-13 z" fill="#1F2937"/>
@@ -125,7 +125,7 @@
 <text x="570.7" y="1760.0" font-family="Segoe UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Securitygate</text>
 <text x="570.7" y="1786.0" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" fill="#C56A00" text-anchor="start" letter-spacing="0">afwijking EXP-001, EXP-002</text>
 <text x="1005.3" y="1054.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1AA6B7" text-anchor="start" letter-spacing="2">DEPLOYEN</text>
-<text x="1009.3" y="1114.0" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="2">HET DEELPRODUCT</text>
+<text x="1009.3" y="1114.0" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="2">HET SUBPRODUCT</text>
 <rect x="1005.3" y="1130.0" width="416.7" height="46.0" rx="12" fill="#FFFFFF" stroke="#1AA6B7" stroke-width="2.5"/>
 <text x="1021.3" y="1161.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">8. Deployen</text>
 <rect x="1005.3" y="1186.0" width="416.7" height="46.0" rx="12" fill="#FFFFFF" stroke="#1AA6B7" stroke-width="2.5"/>
@@ -154,9 +154,9 @@
 <text x="1950.7" y="1408.0" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="400" fill="#5B6472" text-anchor="start" letter-spacing="0">tot 2026-12-31 · goedgekeurd door sim007</text>
 <text x="1950.7" y="1448.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#C56A00" text-anchor="start" letter-spacing="0">EXP-007  ·  Releasen: lokale release</text>
 <text x="1950.7" y="1478.0" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="400" fill="#5B6472" text-anchor="start" letter-spacing="0">tot 2026-12-31 · goedgekeurd door sim007</text>
-<rect x="60.0" y="1906.0" width="2780.0" height="1876.0" rx="24" fill="#FFFFFF"/>
-<text x="96.0" y="1968.0" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Kaders (30)</text>
-<text x="329.0" y="1966.0" font-family="Segoe UI, Inter, sans-serif" font-size="24" font-weight="400" fill="#5B6472" text-anchor="start" letter-spacing="0">comply or explain  ·  samen de guardrails voor AI</text>
+<rect x="60.0" y="1906.0" width="2780.0" height="1841.0" rx="24" fill="#FFFFFF"/>
+<text x="96.0" y="1968.0" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Principles (30)</text>
+<text x="378.6" y="1966.0" font-family="Segoe UI, Inter, sans-serif" font-size="24" font-weight="400" fill="#5B6472" text-anchor="start" letter-spacing="0">comply or explain  ·  samen de guardrails voor AI</text>
 <rect x="2525.1" y="1936.0" width="148.4" height="38.0" rx="19.0" fill="#1F2937"/>
 <text x="2599.3" y="1962.2" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">explain: nee</text>
 <rect x="2382.0" y="1936.0" width="129.1" height="38.0" rx="19.0" fill="#1F29371A" stroke="#1F2937" stroke-width="2.5"/>
@@ -170,13 +170,13 @@
 <text x="96.0" y="2149.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Wat niet beschreven is, is buiten</text>
 <text x="96.0" y="2184.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">scope.</text>
 <line x1="96.0" y1="2207" x2="755.0" y2="2207" stroke="#DDE2E9" stroke-width="1.5"/>
-<text x="96.0" y="2243.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Contract first: tussen deelproducten</text>
+<text x="96.0" y="2243.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Contract first: tussen subproducten</text>
 <text x="96.0" y="2278.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">eerst het contract, dan de code. Het</text>
 <text x="96.0" y="2313.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">schema is onderdeel van het</text>
 <text x="96.0" y="2348.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">contract. Contracten in OpenAPI.</text>
 <line x1="96.0" y1="2371" x2="755.0" y2="2371" stroke="#DDE2E9" stroke-width="1.5"/>
 <text x="96.0" y="2407.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Datamodel first: binnen een</text>
-<text x="96.0" y="2442.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">deelproduct eerst het datamodel, dan</text>
+<text x="96.0" y="2442.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">subproduct eerst het datamodel, dan</text>
 <text x="96.0" y="2477.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">de code.</text>
 <line x1="96.0" y1="2500" x2="755.0" y2="2500" stroke="#DDE2E9" stroke-width="1.5"/>
 <text x="96.0" y="2536.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Containerization</text>
@@ -223,17 +223,17 @@
 <text x="1462.0" y="2091.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Nederlands. Code is Engels: termen</text>
 <text x="1462.0" y="2126.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">en variabelen in het Engels.</text>
 <line x1="1462.0" y1="2149" x2="2121.0" y2="2149" stroke="#DDE2E9" stroke-width="1.5"/>
-<text x="1462.0" y="2185.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Het deelproduct is de eenheid van</text>
+<text x="1462.0" y="2185.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Het subproduct is de eenheid van</text>
 <text x="1462.0" y="2220.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">deployment. Het bestaat uit één of</text>
 <text x="1462.0" y="2255.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">meer containers. De pipeline deployt</text>
-<text x="1462.0" y="2290.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">altijd het hele deelproduct.</text>
+<text x="1462.0" y="2290.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">altijd het hele subproduct.</text>
 <line x1="1462.0" y1="2313" x2="2121.0" y2="2313" stroke="#DDE2E9" stroke-width="1.5"/>
-<text x="1462.0" y="2349.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Het deelproduct heeft een eigen</text>
+<text x="1462.0" y="2349.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Het subproduct heeft een eigen</text>
 <text x="1462.0" y="2384.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">versie.</text>
 <line x1="1462.0" y1="2407" x2="2121.0" y2="2407" stroke="#DDE2E9" stroke-width="1.5"/>
 <text x="1462.0" y="2443.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Stubs (zoals voor andere</text>
-<text x="1462.0" y="2478.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">deelproducten) zijn losse containers,</text>
-<text x="1462.0" y="2513.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">niet onderdeel van het deelproduct.</text>
+<text x="1462.0" y="2478.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">subproducten) zijn losse containers,</text>
+<text x="1462.0" y="2513.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">niet onderdeel van het subproduct.</text>
 <line x1="1462.0" y1="2536" x2="2121.0" y2="2536" stroke="#DDE2E9" stroke-width="1.5"/>
 <text x="2145.0" y="2012.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="2">ARCHITECTUUR (2)</text>
 <text x="2145.0" y="2056.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Opbouw: micro-frontend (Angular),</text>
@@ -277,7 +277,7 @@
 <text x="2737.0" y="3018.1" font-family="Segoe UI, Inter, sans-serif" font-size="21" font-weight="700" fill="#1F2937" text-anchor="middle" letter-spacing="0">explain: ja</text>
 <text x="2145.0" y="3190.0" font-family="Segoe UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="0">Getoetst door de Securitygate</text>
 <line x1="2145.0" y1="3212" x2="2804.0" y2="3212" stroke="#DDE2E9" stroke-width="1.5"/>
-<text x="2145.0" y="3248.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Uitrolgate: het deelproduct is na het</text>
+<text x="2145.0" y="3248.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Uitrolgate: het subproduct is na het</text>
 <text x="2145.0" y="3283.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">uitrollen op tijd bereikbaar en alle</text>
 <text x="2145.0" y="3318.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">end-to-end tests slagen.</text>
 <rect x="2670.0" y="3224.0" width="134.0" height="39.0" rx="19.5" fill="#1F29371A" stroke="#1F2937" stroke-width="2.5"/>
@@ -289,17 +289,16 @@
 <line x1="2145.0" y1="3504" x2="2804.0" y2="3504" stroke="#DDE2E9" stroke-width="1.5"/>
 <text x="2145.0" y="3540.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Unittests.</text>
 <line x1="2145.0" y1="3563" x2="2804.0" y2="3563" stroke="#DDE2E9" stroke-width="1.5"/>
-<text x="2145.0" y="3599.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Integratietests binnen het</text>
-<text x="2145.0" y="3634.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">deelproduct.</text>
-<line x1="2145.0" y1="3657" x2="2804.0" y2="3657" stroke="#DDE2E9" stroke-width="1.5"/>
-<text x="2145.0" y="3693.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">End-to-end tests met Playwright.</text>
-<line x1="2145.0" y1="3716" x2="2804.0" y2="3716" stroke="#DDE2E9" stroke-width="1.5"/>
+<text x="2145.0" y="3599.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Integratietests binnen het subproduct.</text>
+<line x1="2145.0" y1="3622" x2="2804.0" y2="3622" stroke="#DDE2E9" stroke-width="1.5"/>
+<text x="2145.0" y="3658.0" font-family="Segoe UI, Inter, sans-serif" font-size="27" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">End-to-end tests met Playwright.</text>
+<line x1="2145.0" y1="3681" x2="2804.0" y2="3681" stroke="#DDE2E9" stroke-width="1.5"/>
 <rect x="2890.0" y="220.0" width="890.0" height="470.0" rx="24" fill="#FFFFFF"/>
 <text x="2930.0" y="286.0" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Wie doet het werk</text>
 <g transform="translate(2930.0,316.0) scale(1.833)" fill="#1F2937"><path d="M5.5 8a2.5 2.5 0 1 1 5 0 2.5 2.5 0 0 1-5 0M8 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m7.5 5a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0M17 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6m-2.75 13.04q1.04.44 2.75.46c2.28 0 3.59-.7 4.3-1.56a3 3 0 0 0 .7-1.73v-.03c0-1.2-.97-2.18-2.18-2.18H14.1q.6.63.81 1.5h4.91a.7.7 0 0 1 .68.7l-.04.18q-.05.25-.32.6C19.8 17.42 18.97 18 17 18c-.98 0-1.67-.15-2.17-.34q-.14.62-.58 1.38M4.25 14C3.01 14 2 15 2 16.25v.28l.01.2q.02.21.1.53c.09.42.29.98.68 1.55C3.61 19.97 5.17 21 8 21s4.39-1.03 5.2-2.2a4.5 4.5 0 0 0 .8-2.27v-.28c0-1.24-1-2.25-2.25-2.25zm-.75 2.5v-.25c0-.41.34-.75.75-.75h7.5c.41 0 .75.34.75.75v.34l-.06.33c-.07.28-.2.65-.46 1.02-.5.71-1.56 1.56-3.98 1.56s-3.49-.85-3.98-1.56a3 3 0 0 1-.52-1.43"/></g>
 <text x="2990.0" y="336.0" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" fill="#5B6472" text-anchor="start" letter-spacing="2">SQUAD</text>
 <text x="2990.0" y="376.0" font-family="Segoe UI, Inter, sans-serif" font-size="32" font-weight="700" fill="#1F2937" text-anchor="start" letter-spacing="0">Claude Code met agents</text>
 <text x="2930.0" y="434.0" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Samenstelling: Alleen AI-agents</text>
-<text x="2930.0" y="478.0" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Eigenaar van het deelproduct: product owner. Die keurt</text>
+<text x="2930.0" y="478.0" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">Eigenaar van het subproduct: product owner. Die keurt</text>
 <text x="2930.0" y="514.0" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="400" fill="#1F2937" text-anchor="start" letter-spacing="0">afwijkingen goed.</text>
 </svg>

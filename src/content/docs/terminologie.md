@@ -9,19 +9,23 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Term | Betekenis |
 |---|---|
 | Full Circle Delivery (FCD) | De term voor het geheel: de hele cirkel rond, niet alleen continuous delivery. Een way of working, geen framework. Niet software development lifecycle. |
-| Cirkel | Intentie → delivery → product → leren → weer intentie. |
+| Cirkel | Intent → delivery → product → leren → weer intent. |
 | Gebruiker | Wie het product gebruikt. Niet klant: dat is de business. |
 | Senang | Op je gemak, tevreden. Nu en later. |
-| Perspectief | Een blik op de cirkel. In het bestand een groepering van kaders, als label. |
-| Kader | Eén richtinggevende uitspraak. Samen zijn de kaders de guardrails voor AI. Niet standaard (keurslijf), niet afspraak (vrijblijvend). In de code `Principle`. |
-| Comply or explain | Je volgt het kader en de policy, of je legt uit waarom niet. |
-| Policy | De concrete invulling van één kader in jouw FCD-‹naam›, met de keuze erin. Een quality gate toetst ertegen. In de code `Policy`. |
+| Perspectief | Een blik op de cirkel. Een principle hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
+| Principle | Eén richtinggevende uitspraak. Samen zijn de principles de guardrails voor AI. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
+| Comply or explain | Je volgt het principle en de policy, of je legt uit waarom niet. |
+| Policy | De concrete invulling van één principle in jouw FCD-‹naam›, met de keuze erin. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. In de code `Policy`. |
+| Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |
+| Stap | Eén stap in de pipeline, zoals bouwen of deployen: het hoe. Toetst nul of één policy. In de code `Step`. |
+| Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
-| Afwijking | De explain bij een policy, of bij een kader zonder policy. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
+| Afwijking | De explain bij een policy, of bij een principle zonder policy. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
-| Jouw FCD-model | Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
-| Declaratief bestand | Jouw FCD-model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
-| FCD-taal | Eén taal voor mens en machine: de woorden en regels van het FCD-model (intent, deelproduct, kader, quality gate), met de woorden die de markt al kent. Het declaratieve bestand (`*.fcd.yaml`, `apiVersion: fcd/v0`) is de FCD-taal voor de machine. |
+| Jouw FCD | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
+| FCD-‹naam› | De naam van Jouw FCD zodra je hem maakt, zoals FCD-demo. De repo heet fcd-‹naam›. |
+| Declaratief bestand | Jouw FCD vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
+| FCD-taal | Eén taal voor mens en machine: de woorden en regels van het FCD-model (intent, subproduct, principle, quality gate), met de woorden die de markt al kent. Het declaratieve bestand (`*.fcd.yaml`, `apiVersion: fcd/v0`) is de FCD-taal voor de machine. |
 | Continuous delivery | Een perspectief binnen FCD: er is altijd een werkende weg naar productie. |
 | Backlog | Wat het FCD-model vraagt en nog niet is ingevuld. Niet "gaten". |
 | FCD-criteria | Betrouwbaar, veilig, volledig, effectief, efficiënt en budget. Voor het product én voor FCD. |
@@ -32,12 +36,16 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 |---|---|
 | Intent | Wat de gebruiker wil, vanuit de persona: persona en userstory, waarom (objective), meten (key result), gedrag als scenario's. Intent is intent, geen norm. |
 | Persona | De gebruiker van het product. |
-| Product | Deelproducten vormen samen een product. Het draait op productie. |
-| Deelproduct | De eenheid van deployment en van release. Bestaat uit één of meer containers, elk met een eigen lifecycle. Een squad is eigenaar. |
+| Product | Subproducten vormen samen een product. Het draait op productie. |
+| Subproduct | De eenheid van deployment en van release. Bestaat uit één of meer containers, elk met een eigen lifecycle. Een squad is eigenaar. Nederlands en Engels hetzelfde. |
 | Container | Hierin draait een service. Gebouwd uit code en libraries. |
-| Bouwen, deployen, releasen | Bouwen levert een container, deployen zet een deelproduct op een omgeving, releasen maakt een versie van een deelproduct beschikbaar voor de gebruiker. |
-| Squad | Eigenaar van deelproducten. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. |
-| Contracten | Afspraken tussen deelproducten. Contract first; het schema is onderdeel van het contract. |
+| Bouwen, deployen, releasen | Bouwen levert een container, deployen zet een subproduct op een omgeving, releasen maakt een versie van een subproduct beschikbaar voor de gebruiker. |
+| Squad | Klein en autonoom in het hoe, eigenaar van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. |
+| Productsquad | Een squad die eigenaar is van een (sub)product, voor de gebruikers. |
+| FCD-squad | Een squad die eigenaar is van de FCD-producten (platform, FCD-pipeline, FCD-dashboard, Ops en SRE), voor de andere squads. |
+| Tribe | Een groep squads rond de persona's van een (sub)domein. Eigenaar van FCD. |
+| Contract | De afspraak tussen subproducten. Contract first; het schema is onderdeel van het contract. |
+| Registry | Waar elke container met zijn eigen versie staat. |
 | Output | De software. |
 | Outcome | Wat het voor de gebruiker oplevert. |
 
@@ -47,8 +55,9 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 |---|---|
 | People, process, product | Geldt op elk niveau. Het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. |
 | Werkproces | Het process van de gebruiker. Eigenaar: de gebruiker zelf of de business van de gebruiker. |
-| FCD-producten | De producten waarmee squads werken, zoals de pipeline en het dashboard. Draaiende FCD. |
-| Eigenaar van | Niet "maken met": wie iets maakt, blijft verantwoordelijk. De tribe is eigenaar van FCD, squads zijn eigenaar van het product. |
+| FCD-producten | De producten waarmee squads werken, zoals FCD-pipeline en FCD-dashboard. Draaiende FCD. |
+| FCD-pipeline, fcd-pipeline, pipeline | Het product, de repo, het begrip. Zo ook FCD-dashboard, fcd-dashboard, dashboard. |
+| Eigenaar van | Niet "maken met": wie iets maakt, blijft verantwoordelijk. De tribe is eigenaar van FCD, de FCD-squad van de FCD-producten, productsquads van het product. |
 | Verifiëren | Werkt het product goed? Gemeten met KPI's, voor de producten en de FCD-producten. Continu. |
 | Valideren | Is product gelijk aan intent? Gemeten met de objective en de key results. Continu. |
 | Momentopname | De status op een gekozen moment, gegenereerd uit de data. Voor de historie en trendanalyse. |
@@ -58,7 +67,12 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Term | Betekenis |
 |---|---|
 | Showcase | Laat werkend zien hoe het kan. Het opent het gesprek. |
+| Praatplaat | Het verhaal van FCD op één plaat, voor het gesprek. |
+| Werkkaart | Wat doe ik waar: van Claude via GitHub naar de producten. |
+| Checkplaat | Klopt het en is het compleet, per doel: FCD en website, policies, FCD-demo. |
 | ShowKitchen | Het product in de showcases: software as a service voor restaurants. |
 | Demo, Classic, Ideal | De drie showcases: hetzelfde product, drie manieren van werken. Elke showcase is een paar: fcd-X (de way of working) en sk-X (het product). |
 | Productplaat | Wat zit in wat, gegenereerd uit het declaratieve bestand. |
 | Full Circle Delivery-plaat | Hoe het product ontstaat en levend blijft, gegenereerd uit het declaratieve bestand. |
+
+Alle platen worden gegenereerd uit een declaratief bestand.
