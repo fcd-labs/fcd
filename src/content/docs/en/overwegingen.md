@@ -44,9 +44,9 @@ These are the considerations behind FCD. For each one: the question, my consider
 
 **Question:** does the team for the FCD products belong in the tribe, or to the whole enterprise?
 
-**Consideration:** in the tribe. My ideal organisation is a tribe for a number of personas of a (sub)domain, with squads that have autonomy in the how, and a team that provides platform, CI/CD, observability, SRE and Ops. A platform team for the whole enterprise does not work effectively and efficiently, in my view. Whether that still holds in the AI era, I do not know yet. Not an enabling team: that helps temporarily, this team remains the owner.
+**Consideration:** in the tribe. My ideal organisation is a tribe for a number of personas of a (sub)domain, with squads that have autonomy in the how, and an FCD squad that provides platform, CI/CD, observability, SRE and Ops. A platform team for the whole enterprise does not work effectively and efficiently, in my view. Whether that still holds in the AI era, I do not know yet. Not an enabling team: that helps temporarily, the FCD squad remains the owner.
 
-**For FCD:** the tribe owns FCD, the team owns the FCD products, the squads own the product.
+**For FCD:** the tribe owns FCD, the FCD squad owns the FCD products, the product squads own the product.
 
 ## Standard or custom
 

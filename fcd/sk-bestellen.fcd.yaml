@@ -1,9 +1,9 @@
-# Jouw FCD-model: ShowKitchen, showcase Demo (productkant)
+# Jouw FCD: ShowKitchen, showcase Demo (productkant)
 # Bron: showkitchen.md, sk-1dp-mvp0.md (nu sk-demo), fcd-mvp0.md, fcd-objecten.md
 # Objecten en relaties volgen fcd-objecten.md. De veldnamen zijn een voorstel.
 # Wat niet in de bronnen staat, staat hier niet. De plaat toont dat als gat.
-# Kopie uit fcd/fcd/sk-demo.fcd.yaml (20 november 2026); hier hernoemd naar sk-bestellen.fcd.yaml (22 november 2026), aangevuld met de repository van het deelproduct.
-# Besluit sim007 (22 november 2026): één repository per deelproduct, voor alle showcases: sk-bestellen (met de stubs).
+# Kopie uit fcd/fcd/sk-demo.fcd.yaml (20 november 2026); hier hernoemd naar sk-bestellen.fcd.yaml (22 november 2026), aangevuld met de repository van het subproduct.
+# Besluit sim007 (22 november 2026): één repository per subproduct, voor alle showcases: sk-bestellen (met de stubs).
 ---
 apiVersion: fcd/v0
 kind: Product
@@ -32,7 +32,7 @@ metadata:
 spec:
   product: showkitchen
   owner: claude-code
-  repository: sk-bestellen   # het deelproduct Bestellen, voor alle showcases (was sk-demo)
+  repository: sk-bestellen   # het subproduct Bestellen, voor alle showcases (was sk-demo)
 ---
 apiVersion: fcd/v0
 kind: Container

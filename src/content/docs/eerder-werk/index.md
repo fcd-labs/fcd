@@ -9,7 +9,7 @@ Voordat FCD zijn huidige vorm kreeg, werkte ik met een model van assen, scenario
 - **[Showcase practice](../showcase-practice/index.md):** één right practice als werkende code, zoals contract-based testing.
 - **[Open punten](../open-punten.md):** wat bij het model met assen nog open stond.
 
-Deze pagina's gebruiken nog de termen van toen, zoals deelsysteem en fabriek. In het FCD-model heten die deelproduct en Full Circle Delivery.
+Deze pagina's gebruiken nog de termen van toen, zoals deelsysteem en fabriek. In het FCD-model heten die subproduct en Full Circle Delivery.
 
 ## Terminologie van het model met assen
 
