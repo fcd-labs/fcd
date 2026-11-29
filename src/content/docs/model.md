@@ -100,6 +100,9 @@ erDiagram
     POLICY }o--o| WAY_OF_WORKING : "geldt voor"
     STAP }o--o| POLICY : "toetst"
     QUALITY_GATE }o--|{ POLICY : "toetst"
+    STAP }o--o| QUALITY_GATE : "hoort bij"
+    QUALITY_GATE }o--o{ STAP : "staat vóór"
+    PIPELINE ||--|{ STAP : "bevat, in volgorde"
     AFWIJKING }o--|| POLICY : "legt uit"
 ```
 

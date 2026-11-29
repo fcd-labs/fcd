@@ -100,6 +100,9 @@ erDiagram
     POLICY }o--o| WAY_OF_WORKING : "applies to"
     STEP }o--o| POLICY : "checks"
     QUALITY_GATE }o--|{ POLICY : "checks"
+    STEP }o--o| QUALITY_GATE : "belongs to"
+    QUALITY_GATE }o--o{ STEP : "comes before"
+    PIPELINE ||--|{ STEP : "contains, in order"
     DEVIATION }o--|| POLICY : "explains"
 ```
 
