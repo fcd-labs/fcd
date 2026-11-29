@@ -66,7 +66,7 @@ erDiagram
     DOMAIN ||--|{ PERSONA : "has"
     SQUAD ||--|{ TEAM : "consists of"
     SQUAD }|--|| DOMAIN : "works for"
-    DEVIATION }o--|| PRINCIPLE : "refers to"
+    DEVIATION }o--|| POLICY : "explains"
     SQUAD ||--|{ SUBPRODUCT : "owns"
     PRODUCT ||--|{ SUBPRODUCT : "consists of"
     SUBPRODUCT ||--|{ CONTAINER : "consists of"
@@ -91,7 +91,7 @@ Concept: these relationships are still to be confirmed.
 
 ```mermaid
 erDiagram
-    PRINCIPLE }|--|{ PERSPECTIVE : "belongs to"
+    POLICY }|--|{ PERSPECTIVE : "belongs to"
     PRINCIPLE }o--o{ PRINCIPLE : "is part of"
     POLICY }o--|| PRINCIPLE : "fills in"
     POLICY ||--o{ DECISION : "contains"
@@ -100,8 +100,7 @@ erDiagram
     POLICY }o--o| WAY_OF_WORKING : "applies to"
     STEP }o--o| POLICY : "checks"
     QUALITY_GATE }o--|{ POLICY : "checks"
-    DEVIATION }o--o| POLICY : "explains"
-    DEVIATION }o--o| PRINCIPLE : "explains"
+    DEVIATION }o--|| POLICY : "explains"
 ```
 
 The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD-‹name›, with the decision in it.
