@@ -85,7 +85,7 @@ erDiagram
 
 Modelkeuzes: één of meer persona's per domein, en één monorepo per subproduct of één repository per service.
 
-### Principles, perspectieven en policies
+### Policies, principles en perspectieven
 
 De basis is de policy: toetsbaar, in een stap, bij een gate of door een mens. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view).
 

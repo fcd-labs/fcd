@@ -6,9 +6,9 @@ title: "Het verhaal"
 Dit is een levend document. Pagina's groeien mee.
 :::
 
-[![Praatplaat Full Circle Delivery (FCD) 0.8.12](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Klik voor de praatplaat op ware grootte")
+[![Praatplaat Full Circle Delivery (FCD) 0.8.13](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Klik voor de praatplaat op ware grootte")
 
-*Praatplaat versie 0.8.12. Klik voor ware grootte. Bron: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), te openen in draw.io.*
+*Praatplaat versie 0.8.13. Klik voor ware grootte. Bron: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), te openen in draw.io.*
 
 ## De aanleiding
 
@@ -42,7 +42,7 @@ Dat doen we samen, en in balans.
 
 Je bekijkt de cirkel vanuit perspectieven: domein, team, agile en DevOps, continuous delivery, testen, kwaliteit, architectuur, security en operations. En AI.
 
-Elk perspectief heeft een principle. Samen zijn dat de guardrails voor AI. Het principe is comply or explain: je volgt het principle, of je legt uit waarom niet.
+De basis is de policy. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view). Samen zijn de policies de guardrails voor AI. Het principe is comply or explain: je volgt de policy, of je legt uit waarom niet.
 
 AI versterkt wat er is. Elk leeg perspectief remt de effectiviteit. Je hoeft niet te wachten met AI, maar je moet wel weten welk perspectief aandacht nodig heeft. Het lege vak op de plaat stelt die vraag: welk perspectief mist bij jou?
 
