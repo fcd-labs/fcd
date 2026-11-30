@@ -87,13 +87,15 @@ Model choices: one or more personas per domain, and one monorepo per subproduct 
 
 ### Principles, perspectives and policies
 
+The basis is the policy: testable, in a step, at a gate or by a human. A policy belongs to at least one principle (the why) and to at least one perspective (the view).
+
 Concept: these relationships are still to be confirmed.
 
 ```mermaid
 erDiagram
     POLICY }|--|{ PERSPECTIVE : "belongs to"
     PRINCIPLE }o--o{ PRINCIPLE : "is part of"
-    POLICY }o--|| PRINCIPLE : "fills in"
+    POLICY }|--|{ PRINCIPLE : "fills in"
     POLICY ||--o{ DECISION : "contains"
     POLICY }o--o| ENVIRONMENT : "applies in"
     POLICY }o--o| SUBPRODUCT : "applies to"
@@ -108,8 +110,8 @@ erDiagram
 
 The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD-‹name›, with the decision in it.
 
-1. The policy is the core. Principle and perspective are properties of the policy: a policy implements one principle and belongs to one or more perspectives (`perspectives`, a list). Labels, not a hierarchy: nothing is inherited. Agile/DevOps and AI can belong to any policy.
-2. A policy is the concrete implementation of one principle. If the same implementation belongs to two principles, they are two policies.
+1. The policy is the core. Principle and perspective are properties of the policy: a policy implements one or more principles and belongs to one or more perspectives (`perspectives`, a list). Labels, not a hierarchy: nothing is inherited. Agile/DevOps and AI can belong to any policy.
+2. A policy implements one or more principles. The same implementation for two principles is one policy with two principles (`principles`, a list).
 3. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
 4. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
 5. Comply or explain is done only on a policy: a deviation explains why a policy is not followed. Not applicable is an explain too.
@@ -159,7 +161,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | confirmed |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | confirmed |
-| Policy<br/>`Policy` | Policy (policy as code) | The core: the concrete implementation of one principle (`principle`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
 | Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, only there. Refers to that policy and to the object that deviates. With reason, approver and end date. The approver is always a human: the owner. | confirmed |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed |

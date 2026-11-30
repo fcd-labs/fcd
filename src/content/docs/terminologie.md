@@ -15,7 +15,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Perspectief | Een blik op de cirkel. Een policy hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
 | Principle | Eén richtinggevende uitspraak. Samen zijn de principles de guardrails voor AI. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
 | Comply or explain | Je volgt de policy, of je legt uit waarom niet. Alleen op een policy. |
-| Policy | De concrete invulling van één principle in jouw FCD-‹naam›, met de keuze erin. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. In de code `Policy`. |
+| Policy | De concrete invulling van één of meer principles in jouw FCD-‹naam›, met de keuze erin. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. In de code `Policy`. |
 | Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |
 | Stap | Eén stap in de pipeline, zoals bouwen of deployen: het hoe. Toetst nul of één policy. In de code `Step`. |
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
