@@ -13,7 +13,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Gebruiker | Wie het product gebruikt. Niet klant: dat is de business. |
 | Senang | Op je gemak, tevreden. Nu en later. |
 | Perspectief | Een blik op de cirkel. Een policy hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
-| Principle | Eén richtinggevende uitspraak. Samen zijn de principles de guardrails voor AI. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
+| Principle | Eén richtinggevende uitspraak: het waarom achter de policies. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
 | Comply or explain | Je volgt de policy, of je legt uit waarom niet. Alleen op een policy. |
 | Policy | De concrete invulling van één of meer principles in jouw FCD-‹naam›, met de keuze erin. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. In de code `Policy`. |
 | Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |

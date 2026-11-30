@@ -6,9 +6,9 @@ title: "The story"
 This is a living document. Pages grow along.
 :::
 
-[![Talking picture Full Circle Delivery (FCD) 0.8.12](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Click for the talking picture at full size")
+[![Talking picture Full Circle Delivery (FCD) 0.8.13](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Click for the talking picture at full size")
 
-*Talking picture version 0.8.12, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
+*Talking picture version 0.8.13, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
 
 ## The reason
 
@@ -42,7 +42,7 @@ We do this together, and in balance.
 
 You look at the circle from perspectives: domain, team, agile and DevOps, continuous delivery, testing, quality, architecture, security and operations. And AI.
 
-Each perspective has principles. Together they are the guardrails for AI. The rule of thumb is comply or explain: you follow the principle, or you explain why not.
+The basis is the policy. A policy belongs to at least one principle (the why) and to at least one perspective (the view). Together the policies are the guardrails for AI. The rule of thumb is comply or explain: you follow the policy, or you explain why not.
 
 AI amplifies what is there. Every empty perspective slows effectiveness down. You don't have to wait with AI, but you do need to know which perspective needs attention. The empty box on the picture asks that question: which perspective is missing for you?
 

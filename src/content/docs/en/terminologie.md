@@ -13,7 +13,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | User (*gebruiker*) | Who uses the product. Not customer: that is the business. |
 | Senang | At ease, satisfied. Now and later. |
 | Perspective | A view on the circle. A policy belongs to one or more perspectives: labels, not a hierarchy. In the file `perspectives`. |
-| Principle | One guiding statement. Together the principles are the guardrails for AI. Not a standard (straitjacket), not an agreement (non-committal). In the code `Principle`. |
+| Principle | One guiding statement: the why behind the policies. Not a standard (straitjacket), not an agreement (non-committal). In the code `Principle`. |
 | Comply or explain | You follow the policy, or you explain why not. Only on a policy. |
 | Policy | The concrete implementation of one or more principles in your FCD-‹name›, with the decision in it. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. In the code `Policy`. |
 | Guardrail | Collective word for the limits in the policies. Not an object. |

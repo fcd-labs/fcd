@@ -85,7 +85,7 @@ erDiagram
 
 Model choices: one or more personas per domain, and one monorepo per subproduct or one repository per service.
 
-### Principles, perspectives and policies
+### Policies, principles and perspectives
 
 The basis is the policy: testable, in a step, at a gate or by a human. A policy belongs to at least one principle (the why) and to at least one perspective (the view).
 
