@@ -87,13 +87,15 @@ Modelkeuzes: één of meer persona's per domein, en één monorepo per subproduc
 
 ### Principles, perspectieven en policies
 
+De basis is de policy: toetsbaar, in een stap, bij een gate of door een mens. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view).
+
 Concept: deze relaties zijn nog te bevestigen.
 
 ```mermaid
 erDiagram
     POLICY }|--|{ PERSPECTIEF : "hoort bij"
     PRINCIPLE }o--o{ PRINCIPLE : "is onderdeel van"
-    POLICY }o--|| PRINCIPLE : "vult in"
+    POLICY }|--|{ PRINCIPLE : "vult in"
     POLICY ||--o{ KEUZE : "bevat"
     POLICY }o--o| OMGEVING : "geldt op"
     POLICY }o--o| SUBPRODUCT : "geldt voor"
@@ -108,8 +110,8 @@ erDiagram
 
 Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD-‹naam›, met de keuze erin.
 
-1. De policy is de kern. Principle en perspectief zijn eigenschappen van de policy: een policy vult één principle in en hoort bij één of meer perspectieven (`perspectives`, een lijst). Labels, geen hiërarchie: er wordt niets overgenomen. Agile/DevOps en AI kunnen bij elke policy horen.
-2. Een policy is de concrete invulling van één principle. Hoort dezelfde invulling bij twee principles, dan zijn het twee policies.
+1. De policy is de kern. Principle en perspectief zijn eigenschappen van de policy: een policy vult één of meer principles in en hoort bij één of meer perspectieven (`perspectives`, een lijst). Labels, geen hiërarchie: er wordt niets overgenomen. Agile/DevOps en AI kunnen bij elke policy horen.
+2. Een policy vult één of meer principles in. Dezelfde invulling bij twee principles is één policy met twee principles (`principles`, een lijst).
 3. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
 4. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
 5. Comply or explain doe je alleen op een policy: een afwijking legt uit waarom een policy niet gevolgd wordt. Niet van toepassing is ook een explain.
@@ -159,7 +161,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | bevestigd |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | bevestigd |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | bevestigd |
-| Policy<br/>`Policy` | Policy (policy as code) | De kern: de concrete invulling van één principle (`principle`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
 | Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, alleen daar. Verwijst naar die policy en naar het object dat afwijkt. Met reden, goedkeurder en einddatum. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | concept |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
