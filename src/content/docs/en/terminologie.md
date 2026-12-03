@@ -20,7 +20,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Step (*stap*) | One step in the pipeline, such as building or deploying: the how. Checks zero or one policy. In the code `Step`. |
 | Quality gate | A moment where something may or may not pass. Checks one or more policies. In the code `QualityGate`. |
 | Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
-| Deviation (*afwijking*) | The explain for a policy, only there. A human approves it: the owner. In the code `Explanation`. |
+| Deviation (*afwijking*) | The explain for a policy, only there: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
 | FCD model | One language: the building blocks, placed per perspective. Not CD model. |
 | Your FCD | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
 | FCD-‹name› | The name of Your FCD once you make it, such as FCD-demo. The repo is called fcd-‹name›. |

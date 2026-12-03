@@ -20,7 +20,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Stap | Eén stap in de pipeline, zoals bouwen of deployen: het hoe. Toetst nul of één policy. In de code `Step`. |
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
-| Afwijking | De explain bij een policy, alleen daar. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
+| Afwijking | De explain bij een policy, alleen daar: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
 | Jouw FCD | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
 | FCD-‹naam› | De naam van Jouw FCD zodra je hem maakt, zoals FCD-demo. De repo heet fcd-‹naam›. |
