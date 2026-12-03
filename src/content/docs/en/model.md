@@ -114,7 +114,7 @@ The principle says what and why, for every FCD. The policy is the concrete imple
 2. A policy implements one or more principles. The same implementation for two principles is one policy with two principles (`principles`, a list).
 3. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
 4. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
-5. Comply or explain is done only on a policy: a deviation explains why a policy is not followed. Not applicable is an explain too.
+5. Comply or explain is done only on a policy: an explain explains why a policy is not followed. There are two kinds: not applicable and deviation.
 6. A quality gate checks against one or more policies. A policy can belong to more than one gate.
 
 A policy says what must hold. A step says how it happens. A step checks zero or one policy: deploying has none, unit tests checks Unit testing. A policy can also exist without a step, such as Database: PostgreSQL.
@@ -162,7 +162,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | confirmed |
 | Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
-| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, only there. Refers to that policy and to the object that deviates. With reason, approver and end date. The approver is always a human: the owner. | confirmed |
+| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, only there. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | confirmed |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed |
 | Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | confirmed |
