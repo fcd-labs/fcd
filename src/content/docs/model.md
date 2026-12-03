@@ -114,7 +114,7 @@ Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invull
 2. Een policy vult één of meer principles in. Dezelfde invulling bij twee principles is één policy met twee principles (`principles`, een lijst).
 3. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
 4. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
-5. Comply or explain doe je alleen op een policy: een afwijking legt uit waarom een policy niet gevolgd wordt. Niet van toepassing is ook een explain.
+5. Comply or explain doe je alleen op een policy: een explain legt uit waarom een policy niet gevolgd wordt. Er zijn twee soorten: niet van toepassing en afwijking.
 6. Een quality gate toetst tegen één of meer policies. Een policy kan bij meer gates horen.
 
 Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap toetst nul of één policy: deployen heeft er geen, unittests toetst Unittesten. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
@@ -162,7 +162,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | bevestigd |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | bevestigd |
 | Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
-| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, alleen daar. Verwijst naar die policy en naar het object dat afwijkt. Met reden, goedkeurder en einddatum. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
+| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, alleen daar. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | concept |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
 | Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar. Eigen versie (semantic versioning). Heeft één of meer repositories. | bevestigd |
