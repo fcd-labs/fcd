@@ -8,10 +8,10 @@ Vier showcases, op vier manieren van werken. Demo, Classic en Ideal hebben hetze
 
 | Showcase | Wat het laat zien | Status |
 |---|---|---|
-| [Demo](demo.md) | De kleinste way of working die de hele cirkel rond gaat. AI als versneller. | experiment, werkend |
 | [Classic](classic.md) | Zoals het vaak gaat: alle subproducten gaan samen naar productie. | placeholder |
 | [Ideal](ideal.md) | Zoals het kan: een subproduct gaat los naar productie. | placeholder |
 | [Startup](startup.md) | Een startup: dezelfde basis, met veel explains die een einddatum hebben. De eerste volgens de FCD-werkwijze. | placeholder |
+| [Demo](demo.md) | De kleinste way of working die de hele cirkel rond gaat. AI als versneller. | experiment, werkend |
 
 Omdat product en intent gelijk blijven, vergelijk je alleen de manier van werken.
 

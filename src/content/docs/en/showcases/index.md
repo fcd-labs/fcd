@@ -8,10 +8,10 @@ Four showcases, in four ways of working. Demo, Classic and Ideal have the same p
 
 | Showcase | What it shows | Status |
 |---|---|---|
-| [Demo](demo.md) | The smallest way of working that goes the full circle. AI as accelerator. | experiment, working |
 | [Classic](classic.md) | How it often goes: all subproducts go to production together. | placeholder |
 | [Ideal](ideal.md) | How it can go: a subproduct goes to production on its own. | placeholder |
 | [Startup](startup.md) | A startup: the same basis, with many explains that have an end date. The first built the FCD way. | placeholder |
+| [Demo](demo.md) | The smallest way of working that goes the full circle. AI as accelerator. | experiment, working |
 
 Because product and intent stay the same, you only compare the way of working.
 
