@@ -81,6 +81,7 @@ export default defineConfig({
             },
             { label: "Classic", slug: "showcases/classic" },
             { label: "Ideal", slug: "showcases/ideal" },
+            { label: "Startup", slug: "showcases/startup" },
           ],
         },
         { label: "Backlog", slug: "backlog" },
