@@ -72,6 +72,9 @@ export default defineConfig({
           label: "Showcases",
           items: [
             { label: "Overzicht", slug: "showcases", translations: { en: "Overview" } },
+            { label: "Classic", slug: "showcases/classic" },
+            { label: "Ideal", slug: "showcases/ideal" },
+            { label: "Startup", slug: "showcases/startup" },
             {
               label: "Demo",
               items: [
@@ -79,8 +82,6 @@ export default defineConfig({
                 { label: "The making of", slug: "showcases/demo/making-of" },
               ],
             },
-            { label: "Classic", slug: "showcases/classic" },
-            { label: "Ideal", slug: "showcases/ideal" },
           ],
         },
         { label: "Backlog", slug: "backlog" },
