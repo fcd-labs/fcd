@@ -94,7 +94,7 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 **Vraag:** wat toetst een test eigenlijk?
 
-**Overweging:** "test" draagt twee betekenissen. Ik leen de bekende termen. Verifiëren: werkt het product goed? Dat meet je met KPI's, voor de producten én de FCD-producten. Valideren: is product gelijk aan intent? Dat meet je met de objective en de key results. Beide continu, niet op twee momenten.
+**Overweging:** "test" draagt twee betekenissen. Ik leen de bekende termen. Verifiëren: werkt het product goed? Dat meet je met service level objectives, voor de producten én de FCD-producten. Valideren: is product gelijk aan intent? Dat meet je met de objective en de key results. Beide continu, niet op twee momenten.
 
 **Voor FCD:** zie [het FCD-model](model.md#verifiëren-en-valideren).
 

@@ -14,16 +14,16 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Senang | Op je gemak, tevreden. Nu en later. |
 | Perspectief | Een blik op de cirkel. Een policy hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
 | Principle | Eén richtinggevende uitspraak: het waarom achter de policies. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
-| Comply or explain | Je volgt de policy, of je legt uit waarom niet. Alleen op een policy. |
-| Policy | De concrete invulling van één of meer principles in jouw FCD-‹naam›, met de keuze erin. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. In de code `Policy`. |
+| Comply or explain | Je volgt de policy, of je legt uit waarom niet. Een explain kan ook bij een punt van de basis dat nog niet juist of volledig is. |
+| Policy | De concrete invulling van één of meer principles in jouw FCD-‹naam›, met de keuze erin. Passeren mag met comply or explain, tenzij jouw FCD-‹naam› de policy hard maakt: dan is geen explain mogelijk. Een quality gate toetst ertegen. In de code `Policy`. |
 | Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |
-| Stap | Eén stap in de pipeline, zoals bouwen of deployen: het hoe. Toetst nul of één policy. In de code `Step`. |
+| Stap | Eén stap in de cirkel: het hoe. Uitgevoerd door de pipeline, zoals bouwen of deployen, of door een mens, zoals samen de policies doorlopen. Toetst nul of één policy. In de code `Step`. |
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
-| Afwijking | De explain bij een policy, alleen daar: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
+| Afwijking | De explain bij een policy: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
 | Jouw FCD | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
-| FCD-‹naam› | De naam van Jouw FCD zodra je hem maakt, zoals FCD-demo. De repo heet fcd-‹naam›. |
+| FCD-‹naam› | Jouw FCD als werkende showcase: dat is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
 | Declaratief bestand | Jouw FCD vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
 | FCD-taal | Eén taal voor mens en machine: de woorden en regels van het FCD-model (intent, subproduct, principle, quality gate), met de woorden die de markt al kent. Het declaratieve bestand (`*.fcd.yaml`, `apiVersion: fcd/v0`) is de FCD-taal voor de machine. |
 | Continuous delivery | Een perspectief binnen FCD: er is altijd een werkende weg naar productie. |
@@ -34,7 +34,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 
 | Term | Betekenis |
 |---|---|
-| Intent | Wat de gebruiker wil, vanuit de persona: persona en userstory, waarom (objective), meten (key result), gedrag als scenario's. Intent is intent, geen norm. |
+| Intent | Wat de gebruiker wil, vanuit de persona: persona en userstory, waarom (objective), meten (key result), stappen. Intent is intent, geen norm. |
 | Persona | De gebruiker van het product. |
 | Product | Subproducten vormen samen een product. Het draait op productie. |
 | Subproduct | De eenheid van deployment en van release. Bestaat uit één of meer containers, elk met een eigen lifecycle. Een squad is eigenaar. Nederlands en Engels hetzelfde. |
@@ -58,7 +58,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | FCD-producten | De producten waarmee squads werken, zoals FCD-pipeline en FCD-dashboard. Draaiende FCD. |
 | FCD-pipeline, fcd-pipeline, pipeline | Het product, de repo, het begrip. Zo ook FCD-dashboard, fcd-dashboard, dashboard. |
 | Eigenaar van | Niet "maken met": wie iets maakt, blijft verantwoordelijk. De tribe is eigenaar van FCD, de FCD-squad van de FCD-producten, productsquads van het product. |
-| Verifiëren | Werkt het product goed? Gemeten met KPI's, voor de producten en de FCD-producten. Continu. |
+| Verifiëren | Werkt het product goed? Gemeten met service level objectives, voor de producten en de FCD-producten. Continu. |
 | Valideren | Is product gelijk aan intent? Gemeten met de objective en de key results. Continu. |
 | Momentopname | De status op een gekozen moment, gegenereerd uit de data. Voor de historie en trendanalyse. |
 

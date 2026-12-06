@@ -14,16 +14,16 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Senang | At ease, satisfied. Now and later. |
 | Perspective | A view on the circle. A policy belongs to one or more perspectives: labels, not a hierarchy. In the file `perspectives`. |
 | Principle | One guiding statement: the why behind the policies. Not a standard (straitjacket), not an agreement (non-committal). In the code `Principle`. |
-| Comply or explain | You follow the policy, or you explain why not. Only on a policy. |
-| Policy | The concrete implementation of one or more principles in your FCD-‹name›, with the decision in it. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. In the code `Policy`. |
+| Comply or explain | You follow the policy, or you explain why not. An explain can also be given for a point of the base that is not yet correct or complete. |
+| Policy | The concrete implementation of one or more principles in your FCD-‹name›, with the decision in it. Passing is allowed with comply or explain, unless your FCD-‹name› makes the policy hard: then no explain is possible. A quality gate checks against it. In the code `Policy`. |
 | Guardrail | Collective word for the limits in the policies. Not an object. |
-| Step (*stap*) | One step in the pipeline, such as building or deploying: the how. Checks zero or one policy. In the code `Step`. |
+| Step (*stap*) | One step in the circle: the how. Carried out by the pipeline, such as building or deploying, or by a human, such as going through the policies together. Checks zero or one policy. In the code `Step`. |
 | Quality gate | A moment where something may or may not pass. Checks one or more policies. In the code `QualityGate`. |
 | Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
-| Deviation (*afwijking*) | The explain for a policy, only there: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
+| Deviation (*afwijking*) | The explain for a policy: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
 | FCD model | One language: the building blocks, placed per perspective. Not CD model. |
 | Your FCD | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
-| FCD-‹name› | The name of Your FCD once you make it, such as FCD-demo. The repo is called fcd-‹name›. |
+| FCD-‹name› | Your FCD as a working showcase: that is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
 | Declarative file | Your FCD captured: what and why, reproducible. It produces the pictures, not the other way round. |
 | FCD language (*FCD-taal*) | One language for people and machines: the words and rules of the FCD model (intent, subproduct, principle, quality gate), using words the market already knows. The declarative file (`*.fcd.yaml`, `apiVersion: fcd/v0`) is the FCD language for machines. |
 | Continuous delivery | A perspective within FCD: there is always a working path to production. |
@@ -34,7 +34,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 
 | Term | Meaning |
 |---|---|
-| Intent | What the user wants, from the persona: persona and user story, why (objective), measure (key result), behaviour as scenarios. Intent is intent, not a norm. |
+| Intent | What the user wants, from the persona: persona and user story, why (objective), measure (key result), steps. Intent is intent, not a norm. |
 | Persona | The user of the product. |
 | Product | Subproducts together form a product. It runs in production. |
 | Subproduct | The unit of deployment and of release. Consists of one or more containers, each with its own lifecycle. A squad owns it. |
@@ -58,7 +58,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | FCD products (*FCD-producten*) | The products squads work with, such as FCD-pipeline and FCD-dashboard. Running FCD. |
 | FCD-pipeline, fcd-pipeline, pipeline | The product, the repo, the concept. Likewise FCD-dashboard, fcd-dashboard, dashboard. |
 | Owner of | Not "made with": whoever makes something remains responsible. The tribe owns FCD, the FCD squad the FCD products, product squads the product. |
-| Verify (*verifiëren*) | Does the product work well? Measured with KPIs, for the products and the FCD products. Continuously. |
+| Verify (*verifiëren*) | Does the product work well? Measured with service level objectives, for the products and the FCD products. Continuously. |
 | Validate (*valideren*) | Does the product equal the intent? Measured with the objective and the key results. Continuously. |
 | Snapshot (*momentopname*) | The status at a chosen moment, generated from the data. For history and trend analysis. |
 

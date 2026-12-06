@@ -94,7 +94,7 @@ These are the considerations behind FCD. For each one: the question, my consider
 
 **Question:** what does a test actually check?
 
-**Consideration:** "test" carries two meanings. I borrow the well-known terms. Verify: does the product work well? You measure that with KPIs, for the products and the FCD products. Validate: does the product equal the intent? You measure that with the objective and the key results. Both continuously, not at two moments.
+**Consideration:** "test" carries two meanings. I borrow the well-known terms. Verify: does the product work well? You measure that with service level objectives, for the products and the FCD products. Validate: does the product equal the intent? You measure that with the objective and the key results. Both continuously, not at two moments.
 
 **For FCD:** see [the FCD model](model.md#verify-and-validate).
 

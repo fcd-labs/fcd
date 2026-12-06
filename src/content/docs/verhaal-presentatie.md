@@ -48,7 +48,7 @@ AI versterkt wat er is. Elk leeg perspectief remt de effectiviteit. Je hoeft nie
 
 ## Transparant
 
-Het geheel is transparant. Bij de intent hoort een objective. Bij het product horen key performance indicators (KPI's). Het dashboard maakt zichtbaar hoe het gaat.
+Het geheel is transparant. Bij de intent hoort een objective. Bij het product horen service level objectives. Het dashboard maakt zichtbaar hoe het gaat.
 
 ## Wat je krijgt
 

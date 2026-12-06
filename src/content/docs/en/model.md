@@ -55,7 +55,7 @@ One principle is one statement. Comply or explain is done on the policies that i
 | Contract first: between subproducts |
 | Datamodel first: within a subproduct |
 
-An unplanned urgent release also goes through the pipeline. For now a policy has one limit: passing is allowed with comply or explain. A hard limit, which you may never pass, comes later.
+An unplanned urgent release also goes through the pipeline. A policy has one limit: passing is allowed with comply or explain. Your FCD-‹name› can make a policy hard: then no explain is possible. That is recorded in its own YAML; the base is an example.
 
 ## Entity relationship model
 
@@ -114,7 +114,7 @@ The principle says what and why, for every FCD. The policy is the concrete imple
 2. A policy implements one or more principles. The same implementation for two principles is one policy with two principles (`principles`, a list).
 3. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
 4. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
-5. Comply or explain is done only on a policy: an explain explains why a policy is not followed. There are two kinds: not applicable and deviation.
+5. Comply or explain is done on a policy: an explain explains why a policy is not followed. There are two kinds: not applicable and deviation. A point of the base that is not yet correct or complete can also get an explain; the explain then goes along in the output.
 6. A quality gate checks against one or more policies. A policy can belong to more than one gate.
 
 A policy says what must hold. A step says how it happens. A step checks zero or one policy: deploying has none, unit tests checks Unit testing. A policy can also exist without a step, such as Database: PostgreSQL.
@@ -140,7 +140,7 @@ Changeability is not an FCD criterion. The product is made again from the intent
 
 | | Checks | Measured with | Applies to |
 |---|---|---|---|
-| Verify | Does the product work well? | KPIs | The products and the FCD products |
+| Verify | Does the product work well? | Service level objectives | The products and the FCD products |
 | Validate | Does the product equal the intent? | Objective and key results | The intent |
 
 Both happen continuously, not at two moments. The evidence is created at every step: continuous compliance instead of an audit afterwards.
@@ -161,12 +161,12 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | confirmed |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | confirmed |
-| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Has one limit: passing is allowed with comply or explain. A quality gate checks against it. | concept |
-| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy, only there. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | confirmed |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless your FCD-‹name› makes the policy hard. A quality gate checks against it. | concept |
+| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | confirmed |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed |
 | Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | confirmed |
-| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step that delivers a subproduct: the how. Checks zero or one policy (`policy`). | concept |
+| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. Checks zero or one policy (`policy`). | concept |
 | Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | concept |
 | Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | concept |
 | Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. A property of the policy: in the file a list on the policy (`perspectives`), labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | concept |
@@ -182,7 +182,6 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Test type<br/>`TestType` | none; own term | A kind of test, such as unit or contract. | concept |
 | Architecture style<br/>`ArchitectureStyle` | none; own term | Such as monolith or microservices. | concept |
 | Objective<br/>`Objective` | Objective (OKR) | The goal with the intent. Validate: does the product equal the intent? | concept |
-| Key performance indicator (KPI)<br/>`KeyPerformanceIndicator` | Key result (OKR), service level indicator (OpenSLO) | A measurement with the product and with the FCD products. Verify: does the product work well? | concept |
 | Contract<br/>`Contract` | API contract (OpenAPI, Pact) | The agreement on the API between two subproducts. Tested on both sides. Contract first. | concept |
 | Registry<br/>`Registry` | Container registry (OCI) | Where every container is kept with its own version. Deploying takes the container from here. | concept |
 | Value stream<br/>`ValueStream` | Value stream (IT4IT) | The chain in which value flows to the persona. | included |
@@ -190,7 +189,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Key result<br/>`KeyResult` | Key result (OKR) | The measurable result of an objective. | included |
 | Release<br/>`Release` | Release (ITIL) | A release of a subproduct: planned or unplanned (urgent). How a release is composed is a model choice. | included |
 | Deployment<br/>`Deployment` | Deployment (Port, OpenTelemetry) | One deployment puts one version of one subproduct on one environment. | confirmed |
-| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | The agreed quality of a service. | included |
+| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | The agreed quality of a service, with the product and with the FCD products. Verify: does the product work well? | included |
 | Vulnerability<br/>`Vulnerability` | Vulnerability (CycloneDX) | A known vulnerability in a component. | included |
 | Licence<br/>`License` | License (CycloneDX) | The licence of open source software or a library. | included |
 | Incident<br/>`Incident` | Incident (ITIL) | A disruption for the persona. | included |
