@@ -1,5 +1,5 @@
 ---
-title: "Classic"
+title: "FCD-classic"
 ---
 
 :::note[Placeholder]
@@ -8,7 +8,7 @@ This showcase is still being worked out. Grow through doing.
 
 How it often goes: all subproducts go to production together.
 
-The same product as in [Demo](demo.md): ShowKitchen, with the same persona and the same intent Ordering. Only the way of working differs.
+The same product as in [FCD-demo](demo.md): ShowKitchen, with the same persona and the same intent Ordering. Only the way of working differs.
 
 | | Way of working | Product |
 |---|---|---|
