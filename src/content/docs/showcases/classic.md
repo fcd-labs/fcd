@@ -1,5 +1,5 @@
 ---
-title: "Classic"
+title: "FCD-classic"
 ---
 
 :::note[Placeholder]
@@ -8,7 +8,7 @@ Deze showcase wordt nog uitgewerkt. Grow through doing.
 
 Zoals het vaak gaat: alle subproducten gaan samen naar productie.
 
-Hetzelfde product als in [Demo](demo.md): ShowKitchen, met dezelfde persona en dezelfde intent Bestellen. Alleen de manier van werken verschilt.
+Hetzelfde product als in [FCD-demo](demo.md): ShowKitchen, met dezelfde persona en dezelfde intent Bestellen. Alleen de manier van werken verschilt.
 
 | | Way of working | Product |
 |---|---|---|
