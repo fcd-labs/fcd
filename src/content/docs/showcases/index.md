@@ -4,14 +4,14 @@ title: "Showcases"
 
 Een werkende showcase opent het gesprek. Je ziet hoe het kan werken en waar wijzigingen nodig zijn.
 
-Vier showcases, op vier manieren van werken. Demo, Classic en Ideal hebben hetzelfde product en dezelfde intent; bij Startup volgen die nog.
+Vier showcases, op vier manieren van werken. FCD-startup, FCD-classic, FCD-ideal en FCD-demo hebben hetzelfde product, ShowKitchen.
 
 | Showcase | Wat het laat zien | Status |
 |---|---|---|
-| [Classic](classic.md) | Zoals het vaak gaat: alle subproducten gaan samen naar productie. | placeholder |
-| [Ideal](ideal.md) | Zoals het kan: een subproduct gaat los naar productie. | placeholder |
-| [Startup](startup.md) | Een startup: dezelfde basis, met veel explains die een einddatum hebben. De eerste volgens de FCD-werkwijze. | placeholder |
-| [Demo](demo.md) | De kleinste way of working die de hele cirkel rond gaat. AI als versneller. | experiment, werkend |
+| [FCD-startup](startup.md) | Een startup: dezelfde basis, met veel explains die een einddatum hebben. De eerste volgens de FCD-werkwijze. | placeholder |
+| [FCD-classic](classic.md) | Zoals het vaak gaat: alle subproducten gaan samen naar productie. | placeholder |
+| [FCD-ideal](ideal.md) | Zoals het kan: een subproduct gaat los naar productie. | placeholder |
+| [FCD-demo](demo.md) | De kleinste way of working die de hele cirkel rond gaat. AI als versneller. | experiment, werkend |
 
 Omdat product en intent gelijk blijven, vergelijk je alleen de manier van werken.
 

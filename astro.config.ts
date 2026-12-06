@@ -72,13 +72,13 @@ export default defineConfig({
           label: "Showcases",
           items: [
             { label: "Overzicht", slug: "showcases", translations: { en: "Overview" } },
-            { label: "Classic", slug: "showcases/classic" },
-            { label: "Ideal", slug: "showcases/ideal" },
-            { label: "Startup", slug: "showcases/startup" },
+            { label: "FCD-startup", slug: "showcases/startup" },
+            { label: "FCD-classic", slug: "showcases/classic" },
+            { label: "FCD-ideal", slug: "showcases/ideal" },
             {
-              label: "Demo",
+              label: "FCD-demo",
               items: [
-                { label: "Demo", slug: "showcases/demo" },
+                { label: "FCD-demo", slug: "showcases/demo" },
                 { label: "The making of", slug: "showcases/demo/making-of" },
               ],
             },
