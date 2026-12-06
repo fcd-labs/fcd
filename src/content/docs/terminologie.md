@@ -22,9 +22,9 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
 | Afwijking | De explain bij een policy: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
-| Jouw FCD | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
-| FCD-‹naam› | Jouw FCD als werkende showcase: dat is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
-| Declaratief bestand | Jouw FCD vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
+| Jouw FCD-‹naam› model | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
+| FCD-‹naam› | De naam van jouw FCD, zoals FCD-startup. Jouw FCD-‹naam› showcase is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
+| Declaratief bestand | Jouw FCD-‹naam› model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
 | FCD-taal | Eén taal voor mens en machine: de woorden en regels van het FCD-model (intent, subproduct, principle, quality gate), met de woorden die de markt al kent. Het declaratieve bestand (`*.fcd.yaml`, `apiVersion: fcd/v0`) is de FCD-taal voor de machine. |
 | Continuous delivery | Een perspectief binnen FCD: er is altijd een werkende weg naar productie. |
 | Backlog | Wat het FCD-model vraagt en nog niet is ingevuld. Niet "gaten". |

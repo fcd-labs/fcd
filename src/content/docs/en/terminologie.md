@@ -22,9 +22,9 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
 | Deviation (*afwijking*) | The explain for a policy: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
 | FCD model | One language: the building blocks, placed per perspective. Not CD model. |
-| Your FCD | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
-| FCD-‹name› | Your FCD as a working showcase: that is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
-| Declarative file | Your FCD captured: what and why, reproducible. It produces the pictures, not the other way round. |
+| Your FCD-‹name› model | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
+| FCD-‹name› | The name of your FCD, such as FCD-startup. Your FCD-‹name› showcase is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
+| Declarative file | Your FCD-‹name› model captured: what and why, reproducible. It produces the pictures, not the other way round. |
 | FCD language (*FCD-taal*) | One language for people and machines: the words and rules of the FCD model (intent, subproduct, principle, quality gate), using words the market already knows. The declarative file (`*.fcd.yaml`, `apiVersion: fcd/v0`) is the FCD language for machines. |
 | Continuous delivery | A perspective within FCD: there is always a working path to production. |
 | Backlog | What the FCD model asks for and is not yet filled in. Not "gaps". |
