@@ -54,7 +54,7 @@ The whole is transparent. An objective belongs with the intent. Service level ob
 
 1. **[The FCD model](model.md).** One language: the building blocks, described and placed per perspective. Business, IT and teams talk about the same thing.
 2. **[Your FCD-‹name›](jouw-fcd-model.md).** Through questions and answers: where you are, where you want to go and which perspective needs attention. Captured in a declarative file: what and why, reproducible.
-3. **[Your FCD-‹name› as a working showcase](showcases/index.md).** You see how it can work and where changes are needed. Three examples: FCD-startup, FCD-classic and FCD-ideal. And the bottom-up experiment FCD-demo.
+3. **[Your FCD-‹name› as a working showcase](showcases/index.md).** You see how it can work and where changes are needed. There are three examples of FCD-‹name› available: FCD-startup, FCD-classic and FCD-ideal. And the bottom-up experiment FCD-demo.
 
 ## Finally
 
