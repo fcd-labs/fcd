@@ -23,6 +23,13 @@ Licentie: de tekst [CC BY 4.0](LICENSE-docs), de code [MIT](LICENSE) — zie ond
   `../model.md` — net als voorheen. Afbeeldingen staan in `public/` en beginnen
   met een schuine streep: `![De assen](/assen.svg)`.
 
+## Wijzigingen
+
+- Een kleine wijziging die sim007 al heeft gezien en goedgekeurd, zoals tekst, een plaat of een naam, gaat direct naar `main`. Eerst controleren dat de site lokaal bouwt.
+- Een pull request alleen als sim007 de wijziging nog niet heeft gezien, of als die groot is of het model raakt.
+- Het spoor staat in de git-historie. Terugdraaien kan met `git revert`.
+- Nieuwe versie van de praatplaat: zet de versie ook in de link, zoals `praatplaat-fcd.png?v=0.8.14`. Dan haalt elke browser meteen de nieuwe plaat op.
+
 ## De schuiven
 
 Regels in deze vorm worden als schuif getekend:

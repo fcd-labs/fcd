@@ -6,7 +6,7 @@ title: "The story"
 This is a living document. Pages grow along.
 :::
 
-[![Talking picture Full Circle Delivery (FCD) 0.8.14](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Click for the talking picture at full size")
+[![Talking picture Full Circle Delivery (FCD) 0.8.14](/fcd/praatplaat-fcd.png?v=0.8.14)](/fcd/praatplaat-fcd.png?v=0.8.14 "Click for the talking picture at full size")
 
 *Talking picture version 0.8.14, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
 
