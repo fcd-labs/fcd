@@ -6,9 +6,9 @@ title: "Het verhaal"
 Dit is een levend document. Pagina's groeien mee.
 :::
 
-[![Praatplaat Full Circle Delivery (FCD) 0.8.13](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Klik voor de praatplaat op ware grootte")
+[![Praatplaat Full Circle Delivery (FCD) 0.8.14](/fcd/praatplaat-fcd.png)](/fcd/praatplaat-fcd.png "Klik voor de praatplaat op ware grootte")
 
-*Praatplaat versie 0.8.13. Klik voor ware grootte. Bron: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), te openen in draw.io.*
+*Praatplaat versie 0.8.14. Klik voor ware grootte. Bron: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), te openen in draw.io.*
 
 ## De aanleiding
 
