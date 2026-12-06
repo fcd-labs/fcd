@@ -19,7 +19,7 @@ Because product and intent stay the same, you only compare the way of working.
 
 The product in every showcase is ShowKitchen: software as a service for restaurants, from a supplier. An open kitchen, where the guest sees how the cooking is done.
 
-Each showcase has its own way of working: **fcd-X**, with the configuration. The product ShowKitchen is the same in every showcase: one repository per subproduct, such as **sk-bestellen**. FCD-pipeline and FCD-dashboard are also the same for every showcase: [fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline) and [fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard).
+Each showcase is an FCD-‹name›: the working showcase is the product. It has its own repository **fcd-X**, with the configuration. The product ShowKitchen is the same in every showcase: one repository per subproduct, such as **sk-bestellen**. FCD-pipeline and FCD-dashboard are also the same for every showcase: [fcd-pipeline](https://github.com/fcd-labs/fcd-pipeline) and [fcd-dashboard](https://github.com/fcd-labs/fcd-dashboard).
 
 ## From the declarative file
 

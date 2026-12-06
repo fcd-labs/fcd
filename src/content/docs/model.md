@@ -55,7 +55,7 @@ Eén principle is één uitspraak. Comply or explain doe je op de policies die h
 | Contract first: tussen subproducten |
 | Datamodel first: binnen een subproduct |
 
-Ook een ongeplande spoedrelease gaat door de pipeline. Een policy heeft voorlopig één grens: passeren mag met comply or explain. Een harde grens, waar je nooit overheen mag, komt later.
+Ook een ongeplande spoedrelease gaat door de pipeline. Een policy heeft één grens: passeren mag met comply or explain. Jouw FCD-‹naam› kan een policy hard maken: daar is geen explain mogelijk. Dat staat in de eigen YAML; de basis is een voorbeeld.
 
 ## Entity-relationship-model
 
@@ -114,7 +114,7 @@ Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invull
 2. Een policy vult één of meer principles in. Dezelfde invulling bij twee principles is één policy met twee principles (`principles`, een lijst).
 3. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
 4. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
-5. Comply or explain doe je alleen op een policy: een explain legt uit waarom een policy niet gevolgd wordt. Er zijn twee soorten: niet van toepassing en afwijking.
+5. Comply or explain doe je op een policy: een explain legt uit waarom een policy niet gevolgd wordt. Er zijn twee soorten: niet van toepassing en afwijking. Ook een punt van de basis dat nog niet juist of volledig is, kan een explain krijgen; de explain gaat dan mee in de output.
 6. Een quality gate toetst tegen één of meer policies. Een policy kan bij meer gates horen.
 
 Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap toetst nul of één policy: deployen heeft er geen, unittests toetst Unittesten. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
@@ -140,7 +140,7 @@ Wijzigbaar is geen FCD-criterium. Het product wordt opnieuw gemaakt uit de inten
 
 | | Toetst | Meet je met | Geldt voor |
 |---|---|---|---|
-| Verifiëren | Werkt het product goed? | KPI's | De producten en de FCD-producten |
+| Verifiëren | Werkt het product goed? | Service level objectives | De producten en de FCD-producten |
 | Valideren | Is product gelijk aan intent? | Objective en key results | De intent |
 
 Beide gebeuren continu, niet op twee momenten. Het bewijs ontstaat bij elke stap: continuous compliance in plaats van een audit achteraf.
@@ -161,12 +161,12 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | bevestigd |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | bevestigd |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | bevestigd |
-| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Heeft één grens: passeren mag met comply or explain. Een quality gate toetst ertegen. | concept |
-| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy, alleen daar. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Passeren mag met comply or explain, tenzij jouw FCD-‹naam› de policy hard maakt. Een quality gate toetst ertegen. | concept |
+| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | concept |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
 | Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar. Eigen versie (semantic versioning). Heeft één of meer repositories. | bevestigd |
-| Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap waarmee een subproduct geleverd wordt: het hoe. Toetst nul of één policy (`policy`). | concept |
+| Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap in de cirkel: het hoe. Uitgevoerd door de pipeline of door een mens. Toetst nul of één policy (`policy`). | concept |
 | Omgeving<br/>`Environment` | Environment (CDEvents) | Waar een subproduct terechtkomt. | concept |
 | Quality gate<br/>`QualityGate` | geen; eigen term | Een moment waarop iets wel of niet door mag. Toetst tegen één of meer policies (`policies`). | concept |
 | Perspectief<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | Een manier van kijken, zoals domein, testen of security. Eigenschap van de policy: in het bestand een lijst bij de policy (`perspectives`), labels, geen hiërarchie. Alle perspectieven van de praatplaat, ook het lege vak. | concept |
@@ -182,7 +182,6 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Testsoort<br/>`TestType` | geen; eigen term | Een soort test, zoals unit of contract. | concept |
 | Architectuurstijl<br/>`ArchitectureStyle` | geen; eigen term | Zoals monoliet of microservices. | concept |
 | Objective<br/>`Objective` | Objective (OKR) | Het doel bij de intent. Valideren: is product gelijk aan intent? | concept |
-| Key performance indicator (KPI)<br/>`KeyPerformanceIndicator` | Key result (OKR), service level indicator (OpenSLO) | Een meting bij het product en bij de FCD-producten. Verifiëren: werkt het product goed? | concept |
 | Contract<br/>`Contract` | API contract (OpenAPI, Pact) | De afspraak over de API tussen twee subproducten. Wordt aan beide kanten getest. Contract first. | concept |
 | Registry<br/>`Registry` | Container registry (OCI) | Waar elke container met zijn eigen versie staat. Bij deployen komt de container hier vandaan. | concept |
 | Keten<br/>`ValueStream` | Value stream (IT4IT) | De keten waarin waarde naar de persona stroomt. | opgenomen |
@@ -190,7 +189,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Key result<br/>`KeyResult` | Key result (OKR) | Het meetbare resultaat bij een objective. | opgenomen |
 | Release<br/>`Release` | Release (ITIL) | Een release van een subproduct: gepland of ongepland (spoed). Hoe een release is samengesteld, is een modelkeuze. | opgenomen |
 | Deployment<br/>`Deployment` | Deployment (Port, OpenTelemetry) | Eén deployment zet één versie van één subproduct op één omgeving. | bevestigd |
-| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | De afgesproken kwaliteit van een service. | opgenomen |
+| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | De afgesproken kwaliteit van een service, bij het product en bij de FCD-producten. Verifiëren: werkt het product goed? | opgenomen |
 | Kwetsbaarheid<br/>`Vulnerability` | Vulnerability (CycloneDX) | Een bekende kwetsbaarheid in een component. | opgenomen |
 | Licentie<br/>`License` | License (CycloneDX) | De licentie van open source software of een library. | opgenomen |
 | Incident<br/>`Incident` | Incident (ITIL) | Een verstoring voor de persona. | opgenomen |

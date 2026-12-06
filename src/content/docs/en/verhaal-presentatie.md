@@ -48,7 +48,7 @@ AI amplifies what is there. Every empty perspective slows effectiveness down. Yo
 
 ## Transparent
 
-The whole is transparent. An objective belongs with the intent. Key performance indicators (KPIs) belong with the product. The dashboard shows how things are going.
+The whole is transparent. An objective belongs with the intent. Service level objectives belong with the product. The dashboard shows how things are going.
 
 ## What you get
 
