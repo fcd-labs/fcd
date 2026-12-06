@@ -67,7 +67,7 @@ export default defineConfig({
             { label: "Terminologie", slug: "terminologie", translations: { en: "Terminology" } },
           ],
         },
-        { label: "Jouw FCD", slug: "jouw-fcd-model", translations: { en: "Your FCD" } },
+        { label: "Jouw FCD-‹naam› model", slug: "jouw-fcd-model", translations: { en: "Your FCD-‹name› model" } },
         {
           label: "Showcases",
           items: [
