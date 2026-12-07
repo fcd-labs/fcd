@@ -64,7 +64,7 @@ A perspective is a view on the circle, such as domain, testing or security. A po
 
 ## Steps and quality gates
 
-A policy says what must hold. A step says how it happens. A step is carried out by the pipeline or by a human, and checks zero or one policy. A step in the intent is also a step. There are two kinds of steps:
+A policy says what must hold. A step says how it happens. A step is carried out by the pipeline or by a human, and checks zero or one policy. There are two kinds of steps:
 
 - **Steps that make.** They move the product forward and check no policy.
   - **Build:** code and open source libraries become one container.
@@ -121,14 +121,14 @@ erDiagram
     DOMAIN ||--|{ PERSONA : "has"
     SQUAD ||--|{ TEAM : "consists of"
     SQUAD }|--|| DOMAIN : "works for"
-    DEVIATION }o--|| POLICY : "explains"
+    EXPLAIN }o--|| POLICY : "explains"
     SQUAD ||--|{ SUBPRODUCT : "owns the implementation of"
     PRODUCT ||--|{ SUBPRODUCT : "consists of"
     SUBPRODUCT ||--|{ CONTAINER : "consists of"
     SERVICE }|--|| CONTAINER : "runs in"
     SQUAD ||--o{ HUMAN : "has member"
     SQUAD ||--o{ AI_AGENT : "has member"
-    HUMAN ||--o{ DEVIATION : "approves"
+    HUMAN ||--o{ EXPLAIN : "approves"
     SUBPRODUCT ||--|{ REPOSITORY : "has"
     REPOSITORY ||--|{ SERVICE : "holds the code of"
     DEPLOYMENT }o--|| SUBPRODUCT : "puts a version of"
@@ -158,7 +158,7 @@ erDiagram
     STEP }o--o| QUALITY_GATE : "belongs to"
     QUALITY_GATE }o--o{ STEP : "comes before"
     PIPELINE |o--|{ STEP : "contains, in order"
-    DEVIATION }o--|| POLICY : "explains"
+    EXPLAIN }o--|| POLICY : "explains"
 ```
 
 ## The objects
@@ -176,16 +176,16 @@ Below each object is its name in the code. The labels People, Process and Produc
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | People |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | People, Process, Product |
 | Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in an FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless the FCD-‹name› makes the policy hard. A quality gate checks against it. | People, Process, Product |
-| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | People, Process |
+| Explain<br/>`Explanation` | PolicyException (Kyverno) | Explains why a policy is not followed. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | People, Process |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | People |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | Product |
 | Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns the implementation. Own version (semantic versioning). Has one or more repositories. | Product |
-| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. A step in the intent is also a step. Checks zero or one policy (`policy`). | Process |
+| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. Checks zero or one policy (`policy`). | Process |
 | Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | Product |
 | Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | Process |
 | Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. A property of the policy: in the file a list on the policy (`perspectives`), labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | People, Process, Product |
 | Decision (*keuze*)<br/>`Decision` | Architecture Decision Record (ADR) | A decision within a policy, such as PostgreSQL or Playwright. A policy has zero or more decisions. | Process, Product |
-| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How an FCD-‹name› works: the pipeline, the policies and the deviations. Kept in its own repository fcd-‹name›, such as fcd-startup. | People, Process |
+| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How an FCD-‹name› works: the pipeline, the policies and the explains. Kept in its own repository fcd-‹name›, such as fcd-startup. | People, Process |
 | Dashboard<br/>`Dashboard` | none; own term | Shows how things are going. | Process, Product |
 | Repository<br/>`Repository` | Source (SLSA) | Where the code of one or more services of one subproduct lives. Never crosses the boundary of a subproduct. | Product |
 | Open source software (OSS)<br/>`OpenSourceComponent` | Component (CycloneDX) | Open source components in use. Your own code can be open source too. | Product |

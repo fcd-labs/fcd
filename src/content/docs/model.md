@@ -64,7 +64,7 @@ Een perspectief is een blik op de cirkel, zoals domein, testen of security. Een 
 
 ## Stappen en quality gates
 
-Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap wordt uitgevoerd door de pipeline of door een mens, en toetst nul of één policy. Ook een stap in de intent is een stap. Er zijn twee soorten stappen:
+Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap wordt uitgevoerd door de pipeline of door een mens, en toetst nul of één policy. Er zijn twee soorten stappen:
 
 - **Stappen die maken.** Ze brengen het product verder en toetsen geen policy.
   - **Bouwen:** code en open source libraries worden één container.
@@ -121,14 +121,14 @@ erDiagram
     DOMEIN ||--|{ PERSONA : "heeft"
     SQUAD ||--|{ TEAM : "bestaat uit"
     SQUAD }|--|| DOMEIN : "werkt voor"
-    AFWIJKING }o--|| POLICY : "legt uit"
+    EXPLAIN }o--|| POLICY : "legt uit"
     SQUAD ||--|{ SUBPRODUCT : "is eigenaar van de implementatie van"
     PRODUCT ||--|{ SUBPRODUCT : "bestaat uit"
     SUBPRODUCT ||--|{ CONTAINER : "bestaat uit"
     SERVICE }|--|| CONTAINER : "draait in"
     SQUAD ||--o{ MENS : "heeft als lid"
     SQUAD ||--o{ AI_AGENT : "heeft als lid"
-    MENS ||--o{ AFWIJKING : "keurt goed"
+    MENS ||--o{ EXPLAIN : "keurt goed"
     SUBPRODUCT ||--|{ REPOSITORY : "heeft"
     REPOSITORY ||--|{ SERVICE : "bevat de code van"
     DEPLOYMENT }o--|| SUBPRODUCT : "zet een versie van"
@@ -158,7 +158,7 @@ erDiagram
     STAP }o--o| QUALITY_GATE : "hoort bij"
     QUALITY_GATE }o--o{ STAP : "staat vóór"
     PIPELINE |o--|{ STAP : "bevat, in volgorde"
-    AFWIJKING }o--|| POLICY : "legt uit"
+    EXPLAIN }o--|| POLICY : "legt uit"
 ```
 
 ## De objecten
@@ -176,16 +176,16 @@ Onder elk object staat de naam in de code (Engels). De labels People, Process en
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | People |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | People, Process, Product |
 | Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in een FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Passeren mag met comply or explain, tenzij de FCD-‹naam› de policy hard maakt. Een quality gate toetst ertegen. | People, Process, Product |
-| Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | People, Process |
+| Explain<br/>`Explanation` | PolicyException (Kyverno) | Legt uit waarom een policy niet gevolgd wordt. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | People, Process |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | People |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | Product |
 | Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar van de implementatie. Eigen versie (semantic versioning). Heeft één of meer repositories. | Product |
-| Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap in de cirkel: het hoe. Uitgevoerd door de pipeline of door een mens. Ook een stap in de intent is een stap. Toetst nul of één policy (`policy`). | Process |
+| Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap in de cirkel: het hoe. Uitgevoerd door de pipeline of door een mens. Toetst nul of één policy (`policy`). | Process |
 | Omgeving<br/>`Environment` | Environment (CDEvents) | Waar een subproduct terechtkomt. | Product |
 | Quality gate<br/>`QualityGate` | geen; eigen term | Een moment waarop iets wel of niet door mag. Toetst tegen één of meer policies (`policies`). | Process |
 | Perspectief<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | Een manier van kijken, zoals domein, testen of security. Eigenschap van de policy: in het bestand een lijst bij de policy (`perspectives`), labels, geen hiërarchie. Alle perspectieven van de praatplaat, ook het lege vak. | People, Process, Product |
 | Keuze<br/>`Decision` | Architecture Decision Record (ADR) | Een besluit binnen een policy, zoals PostgreSQL of Playwright. Een policy heeft nul of meer keuzes. | Process, Product |
-| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | Hoe een FCD-‹naam› werkt: de pipeline, de policies en de afwijkingen. Staat in de eigen repository fcd-‹naam›, zoals fcd-startup. | People, Process |
+| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | Hoe een FCD-‹naam› werkt: de pipeline, de policies en de explains. Staat in de eigen repository fcd-‹naam›, zoals fcd-startup. | People, Process |
 | Dashboard<br/>`Dashboard` | geen; eigen term | Maakt zichtbaar hoe het gaat. | Process, Product |
 | Repository<br/>`Repository` | Source (SLSA) | Waar de code staat van één of meer services van één subproduct. Gaat nooit over de grens van een subproduct heen. | Product |
 | Open source software (OSS)<br/>`OpenSourceComponent` | Component (CycloneDX) | Open source componenten die worden gebruikt. Ook eigen code kan open source zijn. | Product |
