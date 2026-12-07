@@ -16,7 +16,7 @@ What the FCD model asks for and is not yet filled in is not a gap. It is backlog
 - How do organisation, tribe and squad relate to each other?
 - What does a major version of a subproduct do to the version of the product?
 - How do library and open source software attach to the container?
-- Does "build code and OSS libs into a container" become a principle?
+- Does "build code and open source libraries into a container" become a principle?
 - Confirm the descriptions of [the objects](model.md#the-objects). Policy and Service level objective have already been decided.
 
 ## Earlier work
