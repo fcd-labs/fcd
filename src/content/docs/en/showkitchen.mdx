@@ -1,0 +1,44 @@
+---
+title: "ShowKitchen"
+---
+
+import Plaat from "../../../components/Plaat.astro";
+
+ShowKitchen is the product in every showcase: software as a service for restaurants, from a supplier. An open kitchen, where the guest sees how the cooking is done. The product is the same in every showcase; the way of working differs.
+
+## The intent: Ordering
+
+1. **Persona and user story:** as a guest I want to choose from a menu, so that I can pass my order to the kitchen, bar and till, so that I get my order.
+2. **Why (objective):** deliberately functional: the guest can order. Part of the experiment: what does AI build when a deeper why is missing?
+3. **Measure (key result):** every order of the guest arrives at the kitchen, bar and till.
+4. **The steps of the user:**
+   1. The guest gets a menu.
+   2. The guest chooses.
+   3. The order goes to the kitchen, bar and till.
+
+What is not described is out of scope.
+
+## The subproduct: Ordering
+
+- **Does:** show the menu, let the guest choose, and send the order to the kitchen, bar and till.
+- **Does not:** manage the menu, or take payment. That is another subproduct.
+- **The menu** is a fixed, declarative file in the subproduct itself, in the repository. Changing the menu goes through the pipeline.
+- **Users:** the guest (external). Kitchen, bar and till are not users, but other subproducts.
+- **Interface:** Ordering sends one order, the whole order, directly to the kitchen, bar and till. The contract is in the repository: `order.openapi.yaml`.
+
+## The product picture
+
+The product picture shows what is in what: the product, the subproducts and the containers, with the verb that belongs to each level. Per subproduct it shows the owner, the repository and the version; per container the technology. Stubs, such as kitchen, bar and till, stand apart: they are not part of the subproduct. The versions come from one source, the file versions.env in the repository of the subproduct. The picture is in Dutch.
+
+<Plaat lang="en" bestand="productplaat-sk-bestellen.svg" alt="Product picture ShowKitchen: the product, the subproduct Ordering with the frontend and backend containers, the stubs kitchen, bar and till, and the versions" />
+
+## The declarative file
+
+ShowKitchen is captured in [sk-bestellen.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/sk-bestellen.fcd.yaml). The product picture is generated from it, not the other way round. The code of the subproduct is in [sk-bestellen](https://github.com/fcd-labs/sk-bestellen).
+
+## Backlog
+
+- Personas, internal and external.
+- The other intents.
+- The subproducts kitchen, bar and till. For now they are stubs.
+- Later: the menu as a subproduct of its own, with an interface to Ordering and an internal persona who manages the menu.

@@ -1,0 +1,44 @@
+---
+title: "ShowKitchen"
+---
+
+import Plaat from "../../components/Plaat.astro";
+
+ShowKitchen is het product in elke showcase: software as a service voor restaurants, van een leverancier. Een open keuken, waar de gast ziet hoe er gekookt wordt. Het product is in elke showcase hetzelfde; de manier van werken verschilt.
+
+## De intent: Bestellen
+
+1. **Persona en userstory:** als gast wil ik uit een menu kiezen, zodat ik mijn bestelling kan doorgeven aan de keuken, bar en kassa, zodat ik mijn bestelling krijg.
+2. **Waarom (objective):** bewust functioneel: de gast kan bestellen. Onderdeel van het experiment: wat bouwt AI als een dieper waarom ontbreekt?
+3. **Meten (key result):** elke bestelling van de gast komt aan bij keuken, bar en kassa.
+4. **De stappen van de gebruiker:**
+   1. De gast krijgt een menu.
+   2. De gast kiest.
+   3. De bestelling gaat naar keuken, bar en kassa.
+
+Wat niet beschreven is, is buiten scope.
+
+## Het subproduct: Bestellen
+
+- **Wel:** het menu tonen, de gast laten kiezen, en de bestelling versturen naar keuken, bar en kassa.
+- **Niet:** het menu beheren, en betalen. Dat is een ander subproduct.
+- **Het menu** is een vast, declaratief bestand in het subproduct zelf, in de repository. Een menu wijzigen gaat via de pipeline.
+- **Gebruikers:** de gast (extern). Keuken, bar en kassa zijn geen gebruikers, maar andere subproducten.
+- **Interface:** Bestellen verstuurt één bestelling, de hele bestelling, rechtstreeks naar keuken, bar en kassa. Het contract staat in de repository: `order.openapi.yaml`.
+
+## De productplaat
+
+De productplaat laat zien wat in wat zit: het product, de subproducten en de containers, met bij elk niveau het werkwoord dat erbij hoort. Per subproduct staan de eigenaar, de repository en de versie; per container de techniek. Stubs, zoals keuken, bar en kassa, staan apart: ze zijn geen onderdeel van het subproduct. De versies komen uit één bron, het bestand versions.env in de repository van het subproduct.
+
+<Plaat bestand="productplaat-sk-bestellen.svg" alt="Productplaat ShowKitchen: het product, het subproduct Bestellen met de containers frontend en backend, de stubs keuken, bar en kassa, en de versies" />
+
+## Het declaratieve bestand
+
+ShowKitchen is vastgelegd in [sk-bestellen.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/sk-bestellen.fcd.yaml). De productplaat wordt eruit gegenereerd, niet andersom. De code van het subproduct staat in [sk-bestellen](https://github.com/fcd-labs/sk-bestellen).
+
+## Backlog
+
+- Persona's, intern en extern.
+- De overige intents.
+- De subproducten keuken, bar en kassa. Nu zijn het stubs.
+- Later: het menu als eigen subproduct, met een interface naar Bestellen en een interne persona die het menu beheert.
