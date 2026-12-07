@@ -43,7 +43,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Squad | Small and autonomous in the how, owner of a (sub)product. Has its own name, not that of the product: ownership can move. Composition: humans, humans and AI agents, or AI agents only. |
 | Product squad (*productsquad*) | A squad that owns a (sub)product, for the users. |
 | FCD squad (*FCD-squad*) | A squad that owns the FCD products (platform, FCD-pipeline, FCD-dashboard, Ops and SRE), for the other squads. |
-| Tribe | A group of squads around the personas of a (sub)domain. Owns FCD. |
+| Tribe | A group of squads around the personas of a (sub)domain. Can be the owner. |
 | Contract | The agreement between subproducts. Contract first; the schema is part of the contract. |
 | Registry | Where every container is kept with its own version. |
 | Output | The software. |
@@ -57,7 +57,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Work process (*werkproces*) | The process of the user. Owner: the user or the user's business. |
 | FCD products (*FCD-producten*) | The products squads work with, such as FCD-pipeline and FCD-dashboard. Running FCD. |
 | FCD-pipeline, fcd-pipeline, pipeline | The product, the repo, the concept. Likewise FCD-dashboard, fcd-dashboard, dashboard. |
-| Owner of | Not "made with": whoever makes something remains responsible. The tribe owns FCD, the FCD squad the FCD products, product squads the product. |
+| Owner of | Not "made with": whoever makes something remains responsible. A human is the owner and can delegate the implementation to a squad. |
 | Verify (*verifiëren*) | Does the product work well? Measured with service level objectives, for the products and the FCD products. Continuously. |
 | Validate (*valideren*) | Does the product equal the intent? Measured with the objective and the key results. Continuously. |
 | Snapshot (*momentopname*) | The status at a chosen moment, generated from the data. For history and trend analysis. |
