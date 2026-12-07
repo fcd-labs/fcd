@@ -12,18 +12,18 @@ Bij elk object staan de marktterm en de naam in de code (Engels). De volledige l
 
 ## People, process, product
 
-People, process, product geldt op elk niveau. Het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. Daar doe je het voor.
+People, process, product geldt op elk niveau. Het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. Daar doe je het voor: de gebruiker staat in het midden van de [praatplaat](verhaal-presentatie.md).
 
 | Niveau | People | Process | Product (eigenaar van) |
 |---|---|---|---|
-| Gebruiker | De gebruiker | Werkproces | Gebruikt draaiende software |
-| Squads | Squads | FCD | Draaiende software |
-| FCD-producten | De FCD-squad: platform, CI/CD, observability, SRE en Ops | FCD | Draaiende FCD |
+| Gebruiker | De gebruiker | Werkproces | Gebruikt het product |
+| Productsquads | Mensen en AI-agents | FCD | Het product, draaiend |
+| FCD-squad | Mensen en AI-agents: platform, CI/CD, observability, SRE en Ops | FCD | De FCD-producten, draaiend |
 
 - **Eigenaar van, niet maken met.** Wie iets maakt, blijft verantwoordelijk.
 - **Eigenaar van het werkproces:** de gebruiker zelf, of de business van de gebruiker. Dat hangt af van de context.
 - **Eigenaar van FCD:** de tribe. De squads hebben autonomie in het hoe, binnen de principles.
-- **Twee soorten product:** de FCD-producten (zoals FCD-pipeline en FCD-dashboard) en het product voor de gebruiker. Daar doe je het voor.
+- **Twee soorten product:** de FCD-producten (zoals FCD-pipeline en FCD-dashboard) en het product voor de gebruiker.
 - **Process is meer dan FCD:** het werkproces van de gebruiker hoort er ook bij.
 
 ## Van code tot product

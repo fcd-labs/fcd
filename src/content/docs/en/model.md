@@ -12,18 +12,18 @@ Each object lists its market term and its name in the code (English). The full l
 
 ## People, process, product
 
-People, process, product applies at every level. The product of one level carries the process of the next, up to the work process of the user. That is what you do it for.
+People, process, product applies at every level. The product of one level carries the process of the next, up to the work process of the user. That is what you do it for: the user is at the centre of the [talking picture](verhaal-presentatie.md).
 
 | Level | People | Process | Product (owner of) |
 |---|---|---|---|
-| User | The user | Work process | Uses running software |
-| Squads | Squads | FCD | Running software |
-| FCD products | The FCD squad: platform, CI/CD, observability, SRE and Ops | FCD | Running FCD |
+| User | The user | Work process | Uses the product |
+| Product squads | Humans and AI agents | FCD | The product, running |
+| FCD squad | Humans and AI agents: platform, CI/CD, observability, SRE and Ops | FCD | The FCD products, running |
 
 - **Owner of, not made with.** Whoever makes something remains responsible.
 - **Owner of the work process:** the user, or the user's business. That depends on the context.
 - **Owner of FCD:** the tribe. The squads have autonomy in the how, within the principles.
-- **Two kinds of product:** the FCD products (such as FCD-pipeline and FCD-dashboard) and the product for the user. That is what you do it for.
+- **Two kinds of product:** the FCD products (such as FCD-pipeline and FCD-dashboard) and the product for the user.
 - **Process is more than FCD:** the work process of the user is part of it too.
 
 ## From code to product
