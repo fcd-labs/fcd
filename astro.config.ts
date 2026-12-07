@@ -65,9 +65,9 @@ export default defineConfig({
           items: [
             { label: "Het FCD-model", slug: "model", translations: { en: "The FCD model" } },
             { label: "Terminologie", slug: "terminologie", translations: { en: "Terminology" } },
-            { label: "ShowKitchen", slug: "showkitchen" },
           ],
         },
+        { label: "ShowKitchen", slug: "showkitchen" },
         { label: "Jouw FCD model", slug: "jouw-fcd-model", translations: { en: "Your FCD model" } },
         {
           label: "Showcases",
