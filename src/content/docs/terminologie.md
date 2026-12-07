@@ -43,7 +43,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Squad | Klein en autonoom in het hoe, eigenaar van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. |
 | Productsquad | Een squad die eigenaar is van een (sub)product, voor de gebruikers. |
 | FCD-squad | Een squad die eigenaar is van de FCD-producten (platform, FCD-pipeline, FCD-dashboard, Ops en SRE), voor de andere squads. |
-| Tribe | Een groep squads rond de persona's van een (sub)domein. Eigenaar van FCD. |
+| Tribe | Een groep squads rond de persona's van een (sub)domein. Kan eigenaar zijn. |
 | Contract | De afspraak tussen subproducten. Contract first; het schema is onderdeel van het contract. |
 | Registry | Waar elke container met zijn eigen versie staat. |
 | Output | De software. |
@@ -57,7 +57,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Werkproces | Het process van de gebruiker. Eigenaar: de gebruiker zelf of de business van de gebruiker. |
 | FCD-producten | De producten waarmee squads werken, zoals FCD-pipeline en FCD-dashboard. Draaiende FCD. |
 | FCD-pipeline, fcd-pipeline, pipeline | Het product, de repo, het begrip. Zo ook FCD-dashboard, fcd-dashboard, dashboard. |
-| Eigenaar van | Niet "maken met": wie iets maakt, blijft verantwoordelijk. De tribe is eigenaar van FCD, de FCD-squad van de FCD-producten, productsquads van het product. |
+| Eigenaar van | Niet "maken met": wie iets maakt, blijft verantwoordelijk. Een mens is eigenaar en kan de implementatie delegeren aan een squad. |
 | Verifiëren | Werkt het product goed? Gemeten met service level objectives, voor de producten en de FCD-producten. Continu. |
 | Valideren | Is product gelijk aan intent? Gemeten met de objective en de key results. Continu. |
 | Momentopname | De status op een gekozen moment, gegenereerd uit de data. Voor de historie en trendanalyse. |

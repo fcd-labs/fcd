@@ -22,7 +22,7 @@ People, process, product applies at every level. The product of one level carrie
 
 - **Owner of, not made with.** Whoever makes something remains responsible.
 - **Owner of the work process:** the user, or the user's business. That depends on the context.
-- **Owner of FCD:** the tribe. The squads have autonomy in the how, within the principles.
+- **A human is the owner.** They can delegate the implementation to a squad; that squad has autonomy in the how, within the policies. In fcd-labs sim007 is the owner, the FCD squad does the implementation.
 - **Two kinds of product:** the FCD products (such as FCD-pipeline and FCD-dashboard) and the product for the user.
 - **Process is more than FCD:** the work process of the user is part of it too.
 
@@ -156,7 +156,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Persona<br/>`Persona` | Person (C4) | The user of the product, who must be at ease. | confirmed |
 | Domain<br/>`Domain` | Domain (Backstage) | The domain of the persona. | confirmed |
 | Organisation<br/>`Organization` | Group (Backstage) | The organisation, such as tribe and squad. | confirmed |
-| Tribe<br/>`Group` (type: tribe) | Group of teams, tribe (Spotify model) | A group of squads around the personas of a (sub)domain. Owns FCD. | confirmed |
+| Tribe<br/>`Group` (type: tribe) | Group of teams, tribe (Spotify model) | A group of squads around the personas of a (sub)domain. Can be the owner. | confirmed |
 | Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, owner of a (sub)product for the users; or FCD squad, owner of the FCD products for the other squads. Composition: humans, humans and AI agents, or AI agents only. | confirmed |
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | confirmed |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed |

@@ -22,7 +22,7 @@ People, process, product geldt op elk niveau. Het product van het ene niveau dra
 
 - **Eigenaar van, niet maken met.** Wie iets maakt, blijft verantwoordelijk.
 - **Eigenaar van het werkproces:** de gebruiker zelf, of de business van de gebruiker. Dat hangt af van de context.
-- **Eigenaar van FCD:** de tribe. De squads hebben autonomie in het hoe, binnen de principles.
+- **Een mens is eigenaar.** Die kan de implementatie delegeren aan een squad; die heeft autonomie in het hoe, binnen de policies. In fcd-labs is sim007 eigenaar, de FCD-squad doet de implementatie.
 - **Twee soorten product:** de FCD-producten (zoals FCD-pipeline en FCD-dashboard) en het product voor de gebruiker.
 - **Process is meer dan FCD:** het werkproces van de gebruiker hoort er ook bij.
 
@@ -156,7 +156,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Persona<br/>`Persona` | Person (C4) | De gebruiker van het product. Die moet senang zijn. | bevestigd |
 | Domein<br/>`Domain` | Domain (Backstage) | Het domein van de persona. | bevestigd |
 | Organisatie<br/>`Organization` | Group (Backstage) | De organisatie, zoals tribe en squad. | bevestigd |
-| Tribe<br/>`Group` (type: tribe) | Groep teams, tribe (Spotify-model) | Een groep squads rond de persona's van een (sub)domein. Eigenaar van FCD. | bevestigd |
+| Tribe<br/>`Group` (type: tribe) | Groep teams, tribe (Spotify-model) | Een groep squads rond de persona's van een (sub)domein. Kan eigenaar zijn. | bevestigd |
 | Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify-model) | Klein en autonoom in het hoe. Bestaat uit teams die werken aan maatwerksoftware van één domein. Is eigenaar (`owner`) van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Soort (`kind`): productsquad, eigenaar van een (sub)product voor de gebruikers; of FCD-squad, eigenaar van de FCD-producten voor de andere squads. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. | bevestigd |
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | bevestigd |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | bevestigd |
