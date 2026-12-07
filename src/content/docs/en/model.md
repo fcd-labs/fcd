@@ -12,7 +12,7 @@ Each object lists its market term and its name in the code (English). The full l
 
 ## Context
 
-Context is not an object, but how the whole is filled in: what you are and what you want. You look along three axes: people, process and product. Every object belongs to one of the three.
+Context is not an object, but how the whole is filled in: what you are and what you want. You look along three axes: people, process and product. Every object has one or more of these labels: labels, not a hierarchy, just like the perspectives of a policy.
 
 | Axis | Examples |
 |---|---|

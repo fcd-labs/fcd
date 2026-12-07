@@ -12,7 +12,7 @@ Bij elk object staan de marktterm en de naam in de code (Engels). De volledige l
 
 ## Context
 
-Context is geen object, maar de invulling van het geheel: wat ben je en wat wil je. Je kijkt langs drie assen: people, process en product. Elk object hoort bij één van de drie.
+Context is geen object, maar de invulling van het geheel: wat ben je en wat wil je. Je kijkt langs drie assen: people, process en product. Elk object heeft één of meer van deze labels: labels, geen hiërarchie, net als de perspectieven bij een policy.
 
 | As | Voorbeelden |
 |---|---|
