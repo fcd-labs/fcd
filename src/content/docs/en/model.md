@@ -6,7 +6,7 @@ title: "The FCD model"
 Inventory, far from complete. Grow through doing.
 :::
 
-The FCD model is one language: the building blocks of your FCD, described and placed per perspective. Business, IT and teams talk about the same thing.
+The FCD model is one language for humans and machines: the objects of FCD and how they relate, using the words the market already knows. It is the starting point for your FCD-‹name› model.
 
 Borrow words where the market has them, only add what the market lacks. That is why each object lists its market term. The Dutch name is on the [talking picture](verhaal-presentatie.md); the code is English. The full list of objects is [at the bottom](#the-objects).
 

@@ -21,7 +21,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
 | Afwijking | De explain bij een policy: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
-| FCD-model | Eén taal: de bouwstenen, per perspectief geplaatst. Niet CD-model. |
+| FCD-model | Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen. Het startpunt voor jouw FCD-‹naam› model. Niet CD-model. |
 | Jouw FCD-‹naam› model | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
 | FCD-‹naam› | De naam van jouw FCD, zoals FCD-startup. Jouw FCD-‹naam› showcase is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
 | Declaratief bestand | Jouw FCD-‹naam› model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |

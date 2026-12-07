@@ -21,7 +21,7 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Quality gate | A moment where something may or may not pass. Checks one or more policies. In the code `QualityGate`. |
 | Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
 | Deviation (*afwijking*) | The explain for a policy: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
-| FCD model | One language: the building blocks, placed per perspective. Not CD model. |
+| FCD model | One language for humans and machines: the objects of FCD and how they relate. The starting point for your FCD-‹name› model. Not CD model. |
 | Your FCD-‹name› model | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
 | FCD-‹name› | The name of your FCD, such as FCD-startup. Your FCD-‹name› showcase is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
 | Declarative file | Your FCD-‹name› model captured: what and why, reproducible. It produces the pictures, not the other way round. |

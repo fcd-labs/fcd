@@ -6,9 +6,9 @@ title: "The story"
 This is a living document. Pages grow along.
 :::
 
-[![Talking picture Full Circle Delivery (FCD) 0.8.14](/fcd/praatplaat-fcd.png?v=0.8.14)](/fcd/praatplaat-fcd.png?v=0.8.14 "Click for the talking picture at full size")
+[![Talking picture Full Circle Delivery (FCD) 0.8.15](/fcd/praatplaat-fcd.png?v=0.8.15)](/fcd/praatplaat-fcd.png?v=0.8.15 "Click for the talking picture at full size")
 
-*Talking picture version 0.8.14, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
+*Talking picture version 0.8.15, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
 
 ## The reason
 
@@ -52,7 +52,7 @@ The whole is transparent. An objective belongs with the intent. Service level ob
 
 ## What you get
 
-1. **[The FCD model](model.md).** One language: the building blocks, described and placed per perspective. Business, IT and teams talk about the same thing.
+1. **[The FCD model](model.md).** One language for humans and machines: the objects of FCD and how they relate, using the words the market already knows. It is the starting point for your FCD-‹name› model.
 2. **[Your FCD-‹name› model](jouw-fcd-model.md).** Through questions and answers: where you are, where you want to go and which perspective needs attention. Captured in a declarative file: what and why, reproducible.
 3. **[Your FCD-‹name› showcase](showcases/index.md).** You see how it can work and where changes are needed.
 
