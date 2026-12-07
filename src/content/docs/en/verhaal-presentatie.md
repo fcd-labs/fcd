@@ -6,9 +6,9 @@ title: "The story"
 This is a living document. Pages grow along.
 :::
 
-[![Talking picture Full Circle Delivery (FCD) 0.8.15](/fcd/praatplaat-fcd.png?v=0.8.15)](/fcd/praatplaat-fcd.png?v=0.8.15 "Click for the talking picture at full size")
+[![Talking picture Full Circle Delivery (FCD) 0.8.16](/fcd/praatplaat-fcd.png?v=0.8.16)](/fcd/praatplaat-fcd.png?v=0.8.16 "Click for the talking picture at full size")
 
-*Talking picture version 0.8.15, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
+*Talking picture version 0.8.16, in Dutch. Click for full size. Source: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), to open in draw.io.*
 
 ## The reason
 
@@ -52,11 +52,11 @@ The whole is transparent. An objective belongs with the intent. Service level ob
 
 ## What you get
 
-1. **[The FCD model](model.md).** One language for humans and machines: the objects of FCD and how they relate, using the words the market already knows. It is the starting point for your FCD-‹name› model.
-2. **[Your FCD-‹name› model](jouw-fcd-model.md).** Through questions and answers: where you are, where you want to go and which perspective needs attention. Captured in a declarative file: what and why, reproducible.
-3. **[Your FCD-‹name› showcase](showcases/index.md).** You see how it can work and where changes are needed.
+1. **[The FCD model](model.md).** One language for humans and machines: the objects of FCD and how they relate, using the words the market already knows. It is the starting point for your FCD.
+2. **[Your FCD model](jouw-fcd-model.md).** Through questions and answers: where you are, where you want to go and which perspective needs attention. Captured in a declarative file: what and why, reproducible.
+3. **[Your FCD showcase](showcases/index.md).** You see how it can work and where changes are needed.
 
-There are three examples of FCD-‹name› available: [FCD-startup](/fcd/en/showcases/startup/), [FCD-classic](/fcd/en/showcases/classic/) and [FCD-ideal](/fcd/en/showcases/ideal/). And the bottom-up experiment [FCD-demo](/fcd/en/showcases/demo/).
+There are three examples of an FCD available: [FCD-startup](/fcd/en/showcases/startup/), [FCD-classic](/fcd/en/showcases/classic/) and [FCD-ideal](/fcd/en/showcases/ideal/). And the bottom-up experiment [FCD-demo](/fcd/en/showcases/demo/).
 
 ## Finally
 

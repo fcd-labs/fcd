@@ -6,9 +6,9 @@ title: "Het verhaal"
 Dit is een levend document. Pagina's groeien mee.
 :::
 
-[![Praatplaat Full Circle Delivery (FCD) 0.8.15](/fcd/praatplaat-fcd.png?v=0.8.15)](/fcd/praatplaat-fcd.png?v=0.8.15 "Klik voor de praatplaat op ware grootte")
+[![Praatplaat Full Circle Delivery (FCD) 0.8.16](/fcd/praatplaat-fcd.png?v=0.8.16)](/fcd/praatplaat-fcd.png?v=0.8.16 "Klik voor de praatplaat op ware grootte")
 
-*Praatplaat versie 0.8.15. Klik voor ware grootte. Bron: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), te openen in draw.io.*
+*Praatplaat versie 0.8.16. Klik voor ware grootte. Bron: [praatplaat-fcd.drawio](/fcd/praatplaat-fcd.drawio), te openen in draw.io.*
 
 ## De aanleiding
 
@@ -52,11 +52,11 @@ Het geheel is transparant. Bij de intent hoort een objective. Bij het product ho
 
 ## Wat je krijgt
 
-1. **[Het FCD-model](model.md).** Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen, met de woorden die de markt al kent. Het is het startpunt voor jouw FCD-‹naam› model.
-2. **[Jouw FCD-‹naam› model](jouw-fcd-model.md).** Door vraag en antwoord: waar je staat, waar je heen wilt en welk perspectief aandacht nodig heeft. Vastgelegd in een declaratief bestand: wat en waarom, reproduceerbaar.
-3. **[Jouw FCD-‹naam› showcase](showcases/index.md).** Je ziet hoe het kan werken en waar wijzigingen nodig zijn.
+1. **[Het FCD-model](model.md).** Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen, met de woorden die de markt al kent. Het is het startpunt voor jouw FCD.
+2. **[Jouw FCD model](jouw-fcd-model.md).** Door vraag en antwoord: waar je staat, waar je heen wilt en welk perspectief aandacht nodig heeft. Vastgelegd in een declaratief bestand: wat en waarom, reproduceerbaar.
+3. **[Jouw FCD showcase](showcases/index.md).** Je ziet hoe het kan werken en waar wijzigingen nodig zijn.
 
-Er zijn drie voorbeelden van FCD-‹naam› beschikbaar: [FCD-startup](/fcd/showcases/startup/), [FCD-classic](/fcd/showcases/classic/) en [FCD-ideal](/fcd/showcases/ideal/). En het bottom-up experiment [FCD-demo](/fcd/showcases/demo/).
+Er zijn drie voorbeelden van een FCD beschikbaar: [FCD-startup](/fcd/showcases/startup/), [FCD-classic](/fcd/showcases/classic/) en [FCD-ideal](/fcd/showcases/ideal/). En het bottom-up experiment [FCD-demo](/fcd/showcases/demo/).
 
 ## Tot slot
 

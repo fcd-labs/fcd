@@ -15,16 +15,16 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Perspectief | Een blik op de cirkel. Een policy hoort bij één of meer perspectieven: labels, geen hiërarchie. In het bestand `perspectives`. |
 | Principle | Eén richtinggevende uitspraak: het waarom achter de policies. Niet standaard (keurslijf), niet afspraak (vrijblijvend). Vervangt kader. In de code `Principle`. |
 | Comply or explain | Je volgt de policy, of je legt uit waarom niet. Een explain kan ook bij een punt van de basis dat nog niet juist of volledig is. |
-| Policy | De concrete invulling van één of meer principles in jouw FCD-‹naam›, met de keuze erin. Passeren mag met comply or explain, tenzij jouw FCD-‹naam› de policy hard maakt: dan is geen explain mogelijk. Een quality gate toetst ertegen. In de code `Policy`. |
+| Policy | De concrete invulling van één of meer principles in een FCD-‹naam›, met de keuze erin. Passeren mag met comply or explain, tenzij de FCD-‹naam› de policy hard maakt: dan is geen explain mogelijk. Een quality gate toetst ertegen. In de code `Policy`. |
 | Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |
 | Stap | Eén stap in de cirkel: het hoe. Uitgevoerd door de pipeline, zoals bouwen of deployen, of door een mens, zoals samen de policies doorlopen. Toetst nul of één policy. In de code `Step`. |
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
 | Afwijking | De explain bij een policy: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
-| FCD-model | Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen. Het startpunt voor jouw FCD-‹naam› model. Niet CD-model. |
-| Jouw FCD-‹naam› model | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
-| FCD-‹naam› | De naam van jouw FCD, zoals FCD-startup. Jouw FCD-‹naam› showcase is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
-| Declaratief bestand | Jouw FCD-‹naam› model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
+| FCD-model | Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen. Het startpunt voor elke FCD-‹naam›. Niet CD-model. |
+| Jouw FCD model | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
+| FCD-‹naam› | Eén ingevulde FCD met een eigen naam, zoals FCD-startup. In de lopende tekst heet hij jouw FCD. Jouw FCD showcase is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
+| Declaratief bestand | Jouw FCD model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
 | FCD-taal | Eén taal voor mens en machine: de woorden en regels van het FCD-model (intent, subproduct, principle, quality gate), met de woorden die de markt al kent. Het declaratieve bestand (`*.fcd.yaml`, `apiVersion: fcd/v0`) is de FCD-taal voor de machine. |
 | Continuous delivery | Een perspectief binnen FCD: er is altijd een werkende weg naar productie. |
 | Backlog | Wat het FCD-model vraagt en nog niet is ingevuld. Niet "gaten". |

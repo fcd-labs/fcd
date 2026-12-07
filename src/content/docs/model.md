@@ -6,11 +6,21 @@ title: "Het FCD-model"
 Inventaris, verre van compleet. Grow through doing.
 :::
 
-Het FCD-model is één taal voor mens en machine: de objecten van FCD en hoe ze samenhangen, met de woorden die de markt al kent. Het is het startpunt voor jouw FCD-‹naam› model.
+Het FCD-model is één taal voor mens en machine: de objecten van FCD en hoe ze samenhangen, met de woorden die de markt al kent. Het is het startpunt voor jouw FCD.
 
 Bij elk object staan de marktterm en de naam in de code (Engels). De volledige lijst staat [onderaan](#de-objecten).
 
-## People, process, product
+## Context
+
+Context is geen object, maar de invulling van het geheel: wat ben je en wat wil je. Je kijkt langs drie assen: people, process en product. Elk object hoort bij één van de drie.
+
+| As | Voorbeelden |
+|---|---|
+| People | startup, mkb, enterprise; tribe, squads, teams |
+| Process | geen proces, waterval, agile, scrum, CI/CD |
+| Product | architectuur, platform, containers, requirements |
+
+Je antwoorden staan als eigenschappen van jouw FCD in het declaratieve bestand. Hoe je ze samen invult, staat bij [jouw FCD model](jouw-fcd-model.md).
 
 People, process, product geldt op elk niveau. Het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. Daar doe je het voor: de gebruiker staat in het midden van de [praatplaat](verhaal-presentatie.md).
 
@@ -20,104 +30,59 @@ People, process, product geldt op elk niveau. Het product van het ene niveau dra
 | Productsquads | Mensen en AI-agents | FCD | Het product, draaiend |
 | FCD-squad | Mensen en AI-agents: platform, CI/CD, observability, SRE en Ops | FCD | De FCD-producten, draaiend |
 
-- **Eigenaar van, niet maken met.** Wie iets maakt, blijft verantwoordelijk.
-- **Eigenaar van het werkproces:** de gebruiker zelf, of de business van de gebruiker. Dat hangt af van de context.
-- **Een mens is eigenaar.** Die kan de implementatie delegeren aan een squad; die heeft autonomie in het hoe, binnen de policies. In fcd-labs is sim007 eigenaar, de FCD-squad doet de implementatie.
 - **Twee soorten product:** de FCD-producten (zoals FCD-pipeline en FCD-dashboard) en het product voor de gebruiker.
 - **Process is meer dan FCD:** het werkproces van de gebruiker hoort er ook bij.
 
-## Van code tot product
+## Eigenaarschap
 
-Vijf bouwstenen: code, OSS libs, container, subproduct, product. Drie werkwoorden:
+- **Eigenaar van, niet maken met.** Wie iets maakt, blijft verantwoordelijk.
+- **Een mens is eigenaar.** Die kan de implementatie delegeren aan een squad; die heeft autonomie in het hoe, binnen de policies. In fcd-labs is sim007 eigenaar, de FCD-squad doet de implementatie.
+- **Eigenaar van het werkproces:** de gebruiker zelf, of de business van de gebruiker. Dat hangt af van de context.
 
-- **Bouwen:** code en OSS libs worden één container.
-- **Deployen:** per subproduct. Eén deployment zet één versie van één subproduct op één omgeving.
-- **Releasen:** per subproduct. Eén versie van een subproduct komt beschikbaar voor de gebruiker.
-
-Containers hebben binnen het subproduct een eigen lifecycle.
-
-Container, subproduct en product hebben elk een eigen versie, in semantic versioning. Een repository gaat nooit over de grens van een subproduct heen.
-
-## Principles
-
-Eén principle is één uitspraak. Comply or explain doe je op de policies die het principle invullen. De grenzen staan in de policies; samen zijn dat de guardrails voor AI.
-
-| Principle |
-|---|
-| Containerization |
-| Kubernetes |
-| Automate everything |
-| Single source of truth |
-| Everything as code |
-| Declarative |
-| GitOps (declarative, single source of truth, automatisch uitrollen) |
-| CI/CD – the only way to production |
-| Contract first: tussen subproducten |
-| Datamodel first: binnen een subproduct |
-
-Ook een ongeplande spoedrelease gaat door de pipeline. Een policy heeft één grens: passeren mag met comply or explain. Jouw FCD-‹naam› kan een policy hard maken: daar is geen explain mogelijk. Dat staat in de eigen YAML; de basis is een voorbeeld.
-
-## Entity-relationship-model
-
-Alleen bevestigde relaties.
-
-```mermaid
-erDiagram
-    DOMEIN ||--|{ PERSONA : "heeft"
-    SQUAD ||--|{ TEAM : "bestaat uit"
-    SQUAD }|--|| DOMEIN : "werkt voor"
-    AFWIJKING }o--|| POLICY : "legt uit"
-    SQUAD ||--|{ SUBPRODUCT : "is eigenaar van"
-    PRODUCT ||--|{ SUBPRODUCT : "bestaat uit"
-    SUBPRODUCT ||--|{ CONTAINER : "bestaat uit"
-    SERVICE }|--|| CONTAINER : "draait in"
-    SQUAD ||--o{ MENS : "heeft als lid"
-    SQUAD ||--o{ AI_AGENT : "heeft als lid"
-    MENS ||--o{ AFWIJKING : "keurt goed"
-    SUBPRODUCT ||--|{ REPOSITORY : "heeft"
-    REPOSITORY ||--|{ SERVICE : "bevat de code van"
-    DEPLOYMENT }o--|| SUBPRODUCT : "zet een versie van"
-    DEPLOYMENT }o--|| OMGEVING : "op"
-    RELEASE }o--|| SUBPRODUCT : "is een release van"
-    CONTRACT }o--|{ SUBPRODUCT : "is een afspraak tussen"
-    REGISTRY ||--o{ CONTAINER : "bewaart elke versie van"
-```
-
-Modelkeuzes: één of meer persona's per domein, en één monorepo per subproduct of één repository per service.
-
-### Policies, principles en perspectieven
+## Policies
 
 De basis is de policy: toetsbaar, in een stap, bij een gate of door een mens. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view).
 
-Concept: deze relaties zijn nog te bevestigen.
+1. De policy is de kern. Principle en perspectief zijn eigenschappen van de policy. Labels, geen hiërarchie: er wordt niets overgenomen.
+2. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
+3. Comply or explain doe je op een policy: een explain legt uit waarom een policy niet gevolgd wordt. Er zijn twee soorten: niet van toepassing en afwijking. Ook een punt van de basis dat nog niet juist of volledig is, kan een explain krijgen; de explain gaat dan mee in de output.
 
-```mermaid
-erDiagram
-    POLICY }|--|{ PERSPECTIEF : "hoort bij"
-    PRINCIPLE }o--o{ PRINCIPLE : "is onderdeel van"
-    POLICY }|--|{ PRINCIPLE : "vult in"
-    POLICY ||--o{ KEUZE : "bevat"
-    POLICY }o--o| OMGEVING : "geldt op"
-    POLICY }o--o| SUBPRODUCT : "geldt voor"
-    POLICY }o--o| WAY_OF_WORKING : "geldt voor"
-    STAP }o--o| POLICY : "toetst"
-    QUALITY_GATE }o--|{ POLICY : "toetst"
-    STAP }o--o| QUALITY_GATE : "hoort bij"
-    QUALITY_GATE }o--o{ STAP : "staat vóór"
-    PIPELINE ||--|{ STAP : "bevat, in volgorde"
-    AFWIJKING }o--|| POLICY : "legt uit"
-```
+Een policy heeft één grens: passeren mag met comply or explain. Jouw FCD kan een policy hard maken: daar is geen explain mogelijk. Dat staat in de eigen YAML; de basis is een voorbeeld. Ook een ongeplande spoedrelease gaat door de pipeline.
 
-Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD-‹naam›, met de keuze erin.
+## Principles
 
-1. De policy is de kern. Principle en perspectief zijn eigenschappen van de policy: een policy vult één of meer principles in en hoort bij één of meer perspectieven (`perspectives`, een lijst). Labels, geen hiërarchie: er wordt niets overgenomen. Agile/DevOps en AI kunnen bij elke policy horen.
-2. Een policy vult één of meer principles in. Dezelfde invulling bij twee principles is één policy met twee principles (`principles`, een lijst).
-3. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
-4. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
-5. Comply or explain doe je op een policy: een explain legt uit waarom een policy niet gevolgd wordt. Er zijn twee soorten: niet van toepassing en afwijking. Ook een punt van de basis dat nog niet juist of volledig is, kan een explain krijgen; de explain gaat dan mee in de output.
-6. Een quality gate toetst tegen één of meer policies. Een policy kan bij meer gates horen.
+Eén principle is één uitspraak: het waarom achter de policies. Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD, met de keuze erin.
 
-Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap toetst nul of één policy: deployen heeft er geen, unittests toetst Unittesten. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
+1. Een policy vult één of meer principles in. Dezelfde invulling bij twee principles is één policy met twee principles (`principles`, een lijst).
+2. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
+
+Comply or explain doe je op de policies die het principle invullen. De grenzen staan in de policies; samen zijn dat de guardrails voor AI. De principles van de basis staan bij [de basis als voorbeeld](#de-basis-als-voorbeeld).
+
+## Perspectieven
+
+Een perspectief is een blik op de cirkel, zoals domein, testen of security. Een policy hoort bij één of meer perspectieven (`perspectives`, een lijst): labels, geen hiërarchie. Agile/DevOps en AI kunnen bij elke policy horen. Alle perspectieven van de praatplaat tellen mee, ook het lege vak: welk perspectief mist bij jou?
+
+## Stappen en quality gates
+
+Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap wordt uitgevoerd door de pipeline of door een mens, en toetst nul of één policy. Er zijn twee soorten stappen:
+
+- **Stappen die maken.** Ze brengen het product verder en toetsen geen policy.
+  - **Bouwen:** code en open source libraries worden één container.
+  - **Deployen:** per subproduct. Eén deployment zet één versie van één subproduct op één omgeving.
+  - **Releasen:** per subproduct. Eén versie van een subproduct komt beschikbaar voor de gebruiker.
+- **Stappen die toetsen.** Elke stap toetst één policy, zoals unittests tegen Unittesten.
+
+Een quality gate is een moment waarop iets wel of niet door mag. Hij toetst tegen één of meer policies; een policy kan bij meer gates horen. Een policy kan ook zonder stap bestaan, zoals Database: PostgreSQL.
+
+Containers hebben binnen het subproduct een eigen lifecycle. Container, subproduct en product hebben elk een eigen versie, in semantic versioning. Een repository gaat nooit over de grens van een subproduct heen.
+
+## De basis als voorbeeld
+
+:::note[Volgt]
+Hier komt de plaat van de basis, gegenereerd uit `fcd.fcd.yaml` in FCD-policy: de perspectieven, principles, policies, quality gates en stappen in één beeld.
+:::
+
+De basis is een voorbeeld, onderhouden in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Jouw FCD begint ermee en kiest per policy comply or explain.
 
 ## FCD-criteria
 
@@ -147,6 +112,55 @@ Beide gebeuren continu, niet op twee momenten. Het bewijs ontstaat bij elke stap
 
 Voor de mens is er een momentopname op een gekozen moment, voor de historie en trendanalyse. De data levert de momentopname, niet andersom.
 
+## Entity-relationship-model
+
+Alles in één beeld, als samenvatting van deze pagina. Eerst de bevestigde relaties.
+
+```mermaid
+erDiagram
+    DOMEIN ||--|{ PERSONA : "heeft"
+    SQUAD ||--|{ TEAM : "bestaat uit"
+    SQUAD }|--|| DOMEIN : "werkt voor"
+    AFWIJKING }o--|| POLICY : "legt uit"
+    SQUAD ||--|{ SUBPRODUCT : "is eigenaar van"
+    PRODUCT ||--|{ SUBPRODUCT : "bestaat uit"
+    SUBPRODUCT ||--|{ CONTAINER : "bestaat uit"
+    SERVICE }|--|| CONTAINER : "draait in"
+    SQUAD ||--o{ MENS : "heeft als lid"
+    SQUAD ||--o{ AI_AGENT : "heeft als lid"
+    MENS ||--o{ AFWIJKING : "keurt goed"
+    SUBPRODUCT ||--|{ REPOSITORY : "heeft"
+    REPOSITORY ||--|{ SERVICE : "bevat de code van"
+    DEPLOYMENT }o--|| SUBPRODUCT : "zet een versie van"
+    DEPLOYMENT }o--|| OMGEVING : "op"
+    RELEASE }o--|| SUBPRODUCT : "is een release van"
+    CONTRACT }o--|{ SUBPRODUCT : "is een afspraak tussen"
+    REGISTRY ||--o{ CONTAINER : "bewaart elke versie van"
+```
+
+Modelkeuzes: één of meer persona's per domein, en één monorepo per subproduct of één repository per service.
+
+### Policies, principles en perspectieven
+
+Concept: deze relaties zijn nog te bevestigen.
+
+```mermaid
+erDiagram
+    POLICY }|--|{ PERSPECTIEF : "hoort bij"
+    PRINCIPLE }o--o{ PRINCIPLE : "is onderdeel van"
+    POLICY }|--|{ PRINCIPLE : "vult in"
+    POLICY ||--o{ KEUZE : "bevat"
+    POLICY }o--o| OMGEVING : "geldt op"
+    POLICY }o--o| SUBPRODUCT : "geldt voor"
+    POLICY }o--o| WAY_OF_WORKING : "geldt voor"
+    STAP }o--o| POLICY : "toetst"
+    QUALITY_GATE }o--|{ POLICY : "toetst"
+    STAP }o--o| QUALITY_GATE : "hoort bij"
+    QUALITY_GATE }o--o{ STAP : "staat vóór"
+    PIPELINE ||--|{ STAP : "bevat, in volgorde"
+    AFWIJKING }o--|| POLICY : "legt uit"
+```
+
 ## De objecten
 
 Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog te bevestigen. Status *opgenomen*: als object opgenomen, beschrijving nog te bevestigen. Onder elk object staat de naam in de code (Engels).
@@ -161,7 +175,7 @@ Status *bevestigd*: beschrijving bevestigd. Status *concept*: beschrijving nog t
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | bevestigd |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | bevestigd |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | bevestigd |
-| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in jouw FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Passeren mag met comply or explain, tenzij jouw FCD-‹naam› de policy hard maakt. Een quality gate toetst ertegen. | concept |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in een FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Passeren mag met comply or explain, tenzij de FCD-‹naam› de policy hard maakt. Een quality gate toetst ertegen. | concept |
 | Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | bevestigd |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | concept |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | bevestigd |
