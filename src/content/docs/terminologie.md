@@ -17,13 +17,13 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Comply or explain | Je volgt de policy, of je legt uit waarom niet. Een explain kan ook bij een punt van de basis dat nog niet juist of volledig is. |
 | Policy | De concrete invulling van één of meer principles in een FCD-‹naam›, met de keuze erin. Passeren mag met comply or explain, tenzij de FCD-‹naam› de policy hard maakt: dan is geen explain mogelijk. Een quality gate toetst ertegen. In de code `Policy`. |
 | Guardrail | Verzamelwoord voor de grenzen in de policies. Geen object. |
-| Stap | Eén stap in de cirkel: het hoe. Uitgevoerd door de pipeline, zoals bouwen of deployen, of door een mens, zoals samen de policies doorlopen. Ook een stap in de intent is een stap. Toetst nul of één policy. In de code `Step`. |
+| Stap | Eén stap in de cirkel: het hoe. Uitgevoerd door de pipeline, zoals bouwen of deployen, of door een mens, zoals samen de policies doorlopen. Toetst nul of één policy. In de code `Step`. |
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
-| Afwijking | De explain bij een policy: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
+| Explain | Legt uit waarom een policy niet gevolgd wordt: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
 | Basis | Het voorbeeld met alle policies: fcd.fcd.yaml, onderhouden in FCD-policy. Een FCD-‹naam› begint ermee. |
 | FCD-model | Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen. Het startpunt voor elke FCD-‹naam›. Niet CD-model. |
-| Jouw FCD model | Jouw invulling van het FCD-model: principles met policies, keuzes en afwijkingen. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
+| Jouw FCD model | Jouw invulling van het FCD-model: principles met policies, keuzes en explains. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
 | FCD-‹naam› | Eén ingevulde FCD met een eigen naam, zoals FCD-startup. In de lopende tekst heet hij jouw FCD. Jouw FCD showcase is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
 | Declaratief bestand | Jouw FCD model vastgelegd: wat en waarom, reproduceerbaar. Het levert de platen, niet andersom. |
 | FCD-taal | Eén taal voor mens en machine: de woorden en regels van het FCD-model (intent, subproduct, principle, quality gate), met de woorden die de markt al kent. Het declaratieve bestand (`*.fcd.yaml`, `apiVersion: fcd/v0`) is de FCD-taal voor de machine. |
@@ -35,7 +35,7 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 
 | Term | Betekenis |
 |---|---|
-| Intent | Wat de gebruiker wil, vanuit de persona: persona en userstory, waarom (objective), meten (key result), stappen. Intent is intent, geen norm. |
+| Intent | Wat de gebruiker wil, vanuit de persona: persona en userstory, waarom (objective), meten (key result), de stappen van de gebruiker. Intent is intent, geen norm. |
 | Persona | De gebruiker van het product. |
 | Product | Subproducten vormen samen een product. Het draait op productie. |
 | Subproduct | De eenheid van deployment en van release. Bestaat uit één of meer containers, elk met een eigen lifecycle. Een squad is eigenaar van de implementatie. Nederlands en Engels hetzelfde. |
