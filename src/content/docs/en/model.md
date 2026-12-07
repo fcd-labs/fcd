@@ -24,13 +24,13 @@ Your answers are recorded as properties of your FCD in the declarative file. How
 
 People, Process, Product applies at every level. The product of one level carries the process of the next, up to the work process of the user. That is what you do it for: the user is at the centre of the [talking picture](verhaal-presentatie.md).
 
-| Level | People | Process | Product (owner of) |
+| Level | People | Process | Product |
 |---|---|---|---|
 | User | The user | Work process | Uses the product |
 | Product squads | Humans and AI agents | FCD | The product, running |
-| FCD squad | Humans and AI agents: platform, CI/CD, observability, SRE and Ops | FCD | The FCD products, running |
+| FCD squad | Humans and AI agents: platform, CI/CD, observability, SRE and Ops | FCD | The FCD subproducts, running |
 
-- **Two kinds of product:** the FCD products (such as FCD-pipeline and FCD-dashboard) and the product for the user.
+- **Two kinds of product:** the product FCD, with the FCD subproducts (such as FCD-pipeline and FCD-dashboard), and the product for the user.
 - **Process is more than FCD:** the work process of the user is part of it too.
 
 ## Ownership
@@ -41,7 +41,7 @@ People, Process, Product applies at every level. The product of one level carrie
 
 ## Policies
 
-The basis is the policy: testable, in a step, at a gate or by a human. A policy belongs to at least one principle (the why) and to at least one perspective (the view).
+The core is the policy: testable, in a step, at a gate or by a human. A policy belongs to at least one principle (the why) and to at least one perspective (the view).
 
 1. The policy is the core. Principle and perspective are properties of the policy. Labels, not a hierarchy: nothing is inherited.
 2. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
@@ -64,7 +64,7 @@ A perspective is a view on the circle, such as domain, testing or security. A po
 
 ## Steps and quality gates
 
-A policy says what must hold. A step says how it happens. A step is carried out by the pipeline or by a human, and checks zero or one policy. There are two kinds of steps:
+A policy says what must hold. A step says how it happens. A step is carried out by the pipeline or by a human, and checks zero or one policy. A step in the intent is also a step. There are two kinds of steps:
 
 - **Steps that make.** They move the product forward and check no policy.
   - **Build:** code and open source libraries become one container.
@@ -82,7 +82,7 @@ Containers have their own lifecycle within the subproduct. Container, subproduct
 This is where the picture of the base will go, generated from `fcd.fcd.yaml` in FCD-policy: the perspectives, principles, policies, quality gates and steps in one view.
 :::
 
-The base is an example, maintained in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Your FCD starts from it and chooses comply or explain per policy.
+The base is the example with all policies, maintained in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Your FCD starts from it and chooses comply or explain per policy.
 
 ## FCD criteria
 
@@ -105,7 +105,7 @@ Changeability is not an FCD criterion. The product is made again from the intent
 
 | | Checks | Measured with | Applies to |
 |---|---|---|---|
-| Verify | Does the product work well? | Service level objectives | The products and the FCD products |
+| Verify | Does the product work well? | Service level objectives | The products and the FCD subproducts |
 | Validate | Does the product equal the intent? | Objective and key results | The intent |
 
 Both happen continuously, not at two moments. The evidence is created at every step: continuous compliance instead of an audit afterwards.
@@ -122,7 +122,7 @@ erDiagram
     SQUAD ||--|{ TEAM : "consists of"
     SQUAD }|--|| DOMAIN : "works for"
     DEVIATION }o--|| POLICY : "explains"
-    SQUAD ||--|{ SUBPRODUCT : "owns"
+    SQUAD ||--|{ SUBPRODUCT : "owns the implementation of"
     PRODUCT ||--|{ SUBPRODUCT : "consists of"
     SUBPRODUCT ||--|{ CONTAINER : "consists of"
     SERVICE }|--|| CONTAINER : "runs in"
@@ -157,7 +157,7 @@ erDiagram
     QUALITY_GATE }o--|{ POLICY : "checks"
     STEP }o--o| QUALITY_GATE : "belongs to"
     QUALITY_GATE }o--o{ STEP : "comes before"
-    PIPELINE ||--|{ STEP : "contains, in order"
+    PIPELINE |o--|{ STEP : "contains, in order"
     DEVIATION }o--|| POLICY : "explains"
 ```
 
@@ -170,8 +170,8 @@ Below each object is its name in the code. The labels People, Process and Produc
 | Persona<br/>`Persona` | Person (C4) | The user of the product, who must be at ease. | People |
 | Domain<br/>`Domain` | Domain (Backstage) | The domain of the persona. | People, Product |
 | Organisation<br/>`Organization` | Group (Backstage) | The organisation, such as tribe and squad. | People |
-| Tribe<br/>`Group` (type: tribe) | Group of teams, tribe (Spotify model) | A group of squads around the personas of a (sub)domain. Can be the owner. | People |
-| Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, owner of a (sub)product for the users; or FCD squad, owner of the FCD products for the other squads. Composition: humans, humans and AI agents, or AI agents only. | People |
+| Tribe<br/>`Group` (type: tribe) | Group of teams, tribe (Spotify model) | A group of squads around the personas of a (sub)domain. Can own the implementation. | People |
+| Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) the implementation of a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, for a (sub)product for the users; or FCD squad, for the FCD subproducts for the other squads. Composition: humans, humans and AI agents, or AI agents only. | People |
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | People |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | People |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | People, Process, Product |
@@ -179,13 +179,13 @@ Below each object is its name in the code. The labels People, Process and Produc
 | Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | People, Process |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | People |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | Product |
-| Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | Product |
-| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. Checks zero or one policy (`policy`). | Process |
+| Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns the implementation. Own version (semantic versioning). Has one or more repositories. | Product |
+| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. A step in the intent is also a step. Checks zero or one policy (`policy`). | Process |
 | Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | Product |
 | Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | Process |
 | Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. A property of the policy: in the file a list on the policy (`perspectives`), labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | People, Process, Product |
 | Decision (*keuze*)<br/>`Decision` | Architecture Decision Record (ADR) | A decision within a policy, such as PostgreSQL or Playwright. A policy has zero or more decisions. | Process, Product |
-| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How your FCD works: the pipeline, the policies and the deviations. FCD-demo is a way of working. | People, Process |
+| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How an FCD-‹name› works: the pipeline, the policies and the deviations. Kept in its own repository fcd-‹name›, such as fcd-startup. | People, Process |
 | Dashboard<br/>`Dashboard` | none; own term | Shows how things are going. | Process, Product |
 | Repository<br/>`Repository` | Source (SLSA) | Where the code of one or more services of one subproduct lives. Never crosses the boundary of a subproduct. | Product |
 | Open source software (OSS)<br/>`OpenSourceComponent` | Component (CycloneDX) | Open source components in use. Your own code can be open source too. | Product |
@@ -203,7 +203,7 @@ Below each object is its name in the code. The labels People, Process and Produc
 | Key result<br/>`KeyResult` | Key result (OKR) | The measurable result of an objective. | People, Product |
 | Release<br/>`Release` | Release (ITIL) | A release of a subproduct: planned or unplanned (urgent). How a release is composed is a model choice. | Process |
 | Deployment<br/>`Deployment` | Deployment (Port, OpenTelemetry) | One deployment puts one version of one subproduct on one environment. | Process |
-| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | The agreed quality of a service, with the product and with the FCD products. Verify: does the product work well? | Process, Product |
+| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | The agreed quality of a service, with the product and with the FCD subproducts. Verify: does the product work well? | Process, Product |
 | Vulnerability<br/>`Vulnerability` | Vulnerability (CycloneDX) | A known vulnerability in a component. | Product |
 | Licence<br/>`License` | License (CycloneDX) | The licence of open source software or a library. | Product |
 | Incident<br/>`Incident` | Incident (ITIL) | A disruption for the persona. | Process, Product |

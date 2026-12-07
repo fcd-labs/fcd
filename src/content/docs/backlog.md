@@ -16,7 +16,7 @@ Wat het FCD-model vraagt en nog niet is ingevuld, is geen gat. Het is backlog: w
 - Hoe verhouden organisatie, tribe en squad zich tot elkaar?
 - Wat doet een major van een subproduct met de versie van het product?
 - Hoe hangen library en open source software aan de container?
-- Wordt "bouwen van code en OSS libs in een container" een principle?
+- Wordt "bouwen van code en open source libraries in een container" een principle?
 - De beschrijvingen van [de objecten](model.md#de-objecten) bevestigen. Policy en Service level objective zijn al besloten.
 
 ## Eerder werk

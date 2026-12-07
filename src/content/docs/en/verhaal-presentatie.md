@@ -42,7 +42,7 @@ We do this together, and in balance.
 
 You look at the circle from perspectives: domain, team, agile and DevOps, continuous delivery, testing, quality, architecture, security and operations. And AI.
 
-The basis is the policy. A policy belongs to at least one principle (the why) and to at least one perspective (the view). Together the policies are the guardrails for AI. The rule of thumb is comply or explain: you follow the policy, or you explain why not.
+The core is the policy. A policy belongs to at least one principle (the why) and to at least one perspective (the view). Together the policies are the guardrails for AI. The rule of thumb is comply or explain: you follow the policy, or you explain why not.
 
 AI amplifies what is there. Every empty perspective slows effectiveness down. You don't have to wait with AI, but you do need to know which perspective needs attention. The empty box on the picture asks that question: which perspective is missing for you?
 

@@ -42,11 +42,11 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 *28 november 2026*
 
-**Vraag:** hoort het team voor de FCD-producten in de tribe, of bij de hele enterprise?
+**Vraag:** hoort het team voor de FCD-subproducten in de tribe, of bij de hele enterprise?
 
 **Overweging:** in de tribe. Mijn ideale organisatie is een tribe voor een aantal persona's van een (sub)domein, met squads die autonomie hebben in het hoe, en een FCD-squad die platform, CI/CD, observability, SRE en Ops levert. Een platformteam voor de hele enterprise werkt volgens mij niet effectief en efficiënt. Of dat in het AI-tijdperk blijft gelden, weet ik nog niet. Geen enabling team: dat helpt tijdelijk, de FCD-squad blijft eigenaar.
 
-**Voor FCD:** de tribe is eigenaar van FCD, de FCD-squad is eigenaar van de FCD-producten, de productsquads zijn eigenaar van het product.
+**Voor FCD:** een mens is eigenaar en kan de implementatie delegeren. In een tribe gaat de implementatie van de FCD-subproducten naar de FCD-squad, en die van het product naar de productsquads. Zie [het FCD-model](model.md#eigenaarschap).
 
 ## Standaard of maatwerk
 
@@ -94,7 +94,7 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 **Vraag:** wat toetst een test eigenlijk?
 
-**Overweging:** "test" draagt twee betekenissen. Ik leen de bekende termen. Verifiëren: werkt het product goed? Dat meet je met service level objectives, voor de producten én de FCD-producten. Valideren: is product gelijk aan intent? Dat meet je met de objective en de key results. Beide continu, niet op twee momenten.
+**Overweging:** "test" draagt twee betekenissen. Ik leen de bekende termen. Verifiëren: werkt het product goed? Dat meet je met service level objectives, voor de producten én de FCD-subproducten. Valideren: is product gelijk aan intent? Dat meet je met de objective en de key results. Beide continu, niet op twee momenten.
 
 **Voor FCD:** zie [het FCD-model](model.md#verifiëren-en-valideren).
 

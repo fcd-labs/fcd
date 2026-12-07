@@ -24,13 +24,13 @@ Je antwoorden staan als eigenschappen van jouw FCD in het declaratieve bestand. 
 
 People, Process, Product geldt op elk niveau. Het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. Daar doe je het voor: de gebruiker staat in het midden van de [praatplaat](verhaal-presentatie.md).
 
-| Niveau | People | Process | Product (eigenaar van) |
+| Niveau | People | Process | Product |
 |---|---|---|---|
 | Gebruiker | De gebruiker | Werkproces | Gebruikt het product |
 | Productsquads | Mensen en AI-agents | FCD | Het product, draaiend |
-| FCD-squad | Mensen en AI-agents: platform, CI/CD, observability, SRE en Ops | FCD | De FCD-producten, draaiend |
+| FCD-squad | Mensen en AI-agents: platform, CI/CD, observability, SRE en Ops | FCD | De FCD-subproducten, draaiend |
 
-- **Twee soorten product:** de FCD-producten (zoals FCD-pipeline en FCD-dashboard) en het product voor de gebruiker.
+- **Twee soorten product:** het product FCD, met de FCD-subproducten (zoals FCD-pipeline en FCD-dashboard), en het product voor de gebruiker.
 - **Process is meer dan FCD:** het werkproces van de gebruiker hoort er ook bij.
 
 ## Eigenaarschap
@@ -41,7 +41,7 @@ People, Process, Product geldt op elk niveau. Het product van het ene niveau dra
 
 ## Policies
 
-De basis is de policy: toetsbaar, in een stap, bij een gate of door een mens. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view).
+De kern is de policy: toetsbaar, in een stap, bij een gate of door een mens. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view).
 
 1. De policy is de kern. Principle en perspectief zijn eigenschappen van de policy. Labels, geen hiërarchie: er wordt niets overgenomen.
 2. Een policy hangt ook aan een plek. End-to-end testen op Test en op Acceptatie zijn twee policies. De omgeving in de policy is optioneel: elke FCD kiest of hij die gebruikt.
@@ -64,7 +64,7 @@ Een perspectief is een blik op de cirkel, zoals domein, testen of security. Een 
 
 ## Stappen en quality gates
 
-Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap wordt uitgevoerd door de pipeline of door een mens, en toetst nul of één policy. Er zijn twee soorten stappen:
+Een policy zegt wat moet gelden. Een stap zegt hoe het gebeurt. Een stap wordt uitgevoerd door de pipeline of door een mens, en toetst nul of één policy. Ook een stap in de intent is een stap. Er zijn twee soorten stappen:
 
 - **Stappen die maken.** Ze brengen het product verder en toetsen geen policy.
   - **Bouwen:** code en open source libraries worden één container.
@@ -82,7 +82,7 @@ Containers hebben binnen het subproduct een eigen lifecycle. Container, subprodu
 Hier komt de plaat van de basis, gegenereerd uit `fcd.fcd.yaml` in FCD-policy: de perspectieven, principles, policies, quality gates en stappen in één beeld.
 :::
 
-De basis is een voorbeeld, onderhouden in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Jouw FCD begint ermee en kiest per policy comply or explain.
+De basis is het voorbeeld met alle policies, onderhouden in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Jouw FCD begint ermee en kiest per policy comply or explain.
 
 ## FCD-criteria
 
@@ -105,7 +105,7 @@ Wijzigbaar is geen FCD-criterium. Het product wordt opnieuw gemaakt uit de inten
 
 | | Toetst | Meet je met | Geldt voor |
 |---|---|---|---|
-| Verifiëren | Werkt het product goed? | Service level objectives | De producten en de FCD-producten |
+| Verifiëren | Werkt het product goed? | Service level objectives | De producten en de FCD-subproducten |
 | Valideren | Is product gelijk aan intent? | Objective en key results | De intent |
 
 Beide gebeuren continu, niet op twee momenten. Het bewijs ontstaat bij elke stap: continuous compliance in plaats van een audit achteraf.
@@ -122,7 +122,7 @@ erDiagram
     SQUAD ||--|{ TEAM : "bestaat uit"
     SQUAD }|--|| DOMEIN : "werkt voor"
     AFWIJKING }o--|| POLICY : "legt uit"
-    SQUAD ||--|{ SUBPRODUCT : "is eigenaar van"
+    SQUAD ||--|{ SUBPRODUCT : "is eigenaar van de implementatie van"
     PRODUCT ||--|{ SUBPRODUCT : "bestaat uit"
     SUBPRODUCT ||--|{ CONTAINER : "bestaat uit"
     SERVICE }|--|| CONTAINER : "draait in"
@@ -157,7 +157,7 @@ erDiagram
     QUALITY_GATE }o--|{ POLICY : "toetst"
     STAP }o--o| QUALITY_GATE : "hoort bij"
     QUALITY_GATE }o--o{ STAP : "staat vóór"
-    PIPELINE ||--|{ STAP : "bevat, in volgorde"
+    PIPELINE |o--|{ STAP : "bevat, in volgorde"
     AFWIJKING }o--|| POLICY : "legt uit"
 ```
 
@@ -170,8 +170,8 @@ Onder elk object staat de naam in de code (Engels). De labels People, Process en
 | Persona<br/>`Persona` | Person (C4) | De gebruiker van het product. Die moet senang zijn. | People |
 | Domein<br/>`Domain` | Domain (Backstage) | Het domein van de persona. | People, Product |
 | Organisatie<br/>`Organization` | Group (Backstage) | De organisatie, zoals tribe en squad. | People |
-| Tribe<br/>`Group` (type: tribe) | Groep teams, tribe (Spotify-model) | Een groep squads rond de persona's van een (sub)domein. Kan eigenaar zijn. | People |
-| Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify-model) | Klein en autonoom in het hoe. Bestaat uit teams die werken aan maatwerksoftware van één domein. Is eigenaar (`owner`) van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Soort (`kind`): productsquad, eigenaar van een (sub)product voor de gebruikers; of FCD-squad, eigenaar van de FCD-producten voor de andere squads. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. | People |
+| Tribe<br/>`Group` (type: tribe) | Groep teams, tribe (Spotify-model) | Een groep squads rond de persona's van een (sub)domein. Kan eigenaar zijn van de implementatie. | People |
+| Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify-model) | Klein en autonoom in het hoe. Bestaat uit teams die werken aan maatwerksoftware van één domein. Is eigenaar (`owner`) van de implementatie van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Soort (`kind`): productsquad, voor een (sub)product voor de gebruikers; of FCD-squad, voor de FCD-subproducten voor de andere squads. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. | People |
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | People |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | People |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | People, Process, Product |
@@ -179,13 +179,13 @@ Onder elk object staat de naam in de code (Engels). De labels People, Process en
 | Afwijking<br/>`Explanation` | PolicyException (Kyverno) | De explain bij een policy. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | People, Process |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | People |
 | Product<br/>`Product` | System | Subproducten vormen samen een product. Eigen versie (semantic versioning). | Product |
-| Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar. Eigen versie (semantic versioning). Heeft één of meer repositories. | Product |
-| Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap in de cirkel: het hoe. Uitgevoerd door de pipeline of door een mens. Toetst nul of één policy (`policy`). | Process |
+| Subproduct<br/>`SubProduct` | System | De eenheid van deployment en van release. Bestaat uit één of meer containers. Een squad is eigenaar van de implementatie. Eigen versie (semantic versioning). Heeft één of meer repositories. | Product |
+| Stap<br/>`Step` | Step, stage (CI/CD); TaskRun binnen PipelineRun (CDEvents) | Een stap in de cirkel: het hoe. Uitgevoerd door de pipeline of door een mens. Ook een stap in de intent is een stap. Toetst nul of één policy (`policy`). | Process |
 | Omgeving<br/>`Environment` | Environment (CDEvents) | Waar een subproduct terechtkomt. | Product |
 | Quality gate<br/>`QualityGate` | geen; eigen term | Een moment waarop iets wel of niet door mag. Toetst tegen één of meer policies (`policies`). | Process |
 | Perspectief<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | Een manier van kijken, zoals domein, testen of security. Eigenschap van de policy: in het bestand een lijst bij de policy (`perspectives`), labels, geen hiërarchie. Alle perspectieven van de praatplaat, ook het lege vak. | People, Process, Product |
 | Keuze<br/>`Decision` | Architecture Decision Record (ADR) | Een besluit binnen een policy, zoals PostgreSQL of Playwright. Een policy heeft nul of meer keuzes. | Process, Product |
-| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | Hoe jouw FCD werkt: de pipeline, de policies en de afwijkingen. FCD-demo is een way of working. | People, Process |
+| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | Hoe een FCD-‹naam› werkt: de pipeline, de policies en de afwijkingen. Staat in de eigen repository fcd-‹naam›, zoals fcd-startup. | People, Process |
 | Dashboard<br/>`Dashboard` | geen; eigen term | Maakt zichtbaar hoe het gaat. | Process, Product |
 | Repository<br/>`Repository` | Source (SLSA) | Waar de code staat van één of meer services van één subproduct. Gaat nooit over de grens van een subproduct heen. | Product |
 | Open source software (OSS)<br/>`OpenSourceComponent` | Component (CycloneDX) | Open source componenten die worden gebruikt. Ook eigen code kan open source zijn. | Product |
@@ -203,7 +203,7 @@ Onder elk object staat de naam in de code (Engels). De labels People, Process en
 | Key result<br/>`KeyResult` | Key result (OKR) | Het meetbare resultaat bij een objective. | People, Product |
 | Release<br/>`Release` | Release (ITIL) | Een release van een subproduct: gepland of ongepland (spoed). Hoe een release is samengesteld, is een modelkeuze. | Process |
 | Deployment<br/>`Deployment` | Deployment (Port, OpenTelemetry) | Eén deployment zet één versie van één subproduct op één omgeving. | Process |
-| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | De afgesproken kwaliteit van een service, bij het product en bij de FCD-producten. Verifiëren: werkt het product goed? | Process, Product |
+| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | De afgesproken kwaliteit van een service, bij het product en bij de FCD-subproducten. Verifiëren: werkt het product goed? | Process, Product |
 | Kwetsbaarheid<br/>`Vulnerability` | Vulnerability (CycloneDX) | Een bekende kwetsbaarheid in een component. | Product |
 | Licentie<br/>`License` | License (CycloneDX) | De licentie van open source software of een library. | Product |
 | Incident<br/>`Incident` | Incident (ITIL) | Een verstoring voor de persona. | Process, Product |

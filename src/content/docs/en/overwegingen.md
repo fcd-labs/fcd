@@ -42,11 +42,11 @@ These are the considerations behind FCD. For each one: the question, my consider
 
 *28 November 2026*
 
-**Question:** does the team for the FCD products belong in the tribe, or to the whole enterprise?
+**Question:** does the team for the FCD subproducts belong in the tribe, or to the whole enterprise?
 
 **Consideration:** in the tribe. My ideal organisation is a tribe for a number of personas of a (sub)domain, with squads that have autonomy in the how, and an FCD squad that provides platform, CI/CD, observability, SRE and Ops. A platform team for the whole enterprise does not work effectively and efficiently, in my view. Whether that still holds in the AI era, I do not know yet. Not an enabling team: that helps temporarily, the FCD squad remains the owner.
 
-**For FCD:** the tribe owns FCD, the FCD squad owns the FCD products, the product squads own the product.
+**For FCD:** a human is the owner and can delegate the implementation. In a tribe, the implementation of the FCD subproducts goes to the FCD squad, and that of the product to the product squads. See [the FCD model](model.md#ownership).
 
 ## Standard or custom
 
@@ -94,7 +94,7 @@ These are the considerations behind FCD. For each one: the question, my consider
 
 **Question:** what does a test actually check?
 
-**Consideration:** "test" carries two meanings. I borrow the well-known terms. Verify: does the product work well? You measure that with service level objectives, for the products and the FCD products. Validate: does the product equal the intent? You measure that with the objective and the key results. Both continuously, not at two moments.
+**Consideration:** "test" carries two meanings. I borrow the well-known terms. Verify: does the product work well? You measure that with service level objectives, for the products and the FCD subproducts. Validate: does the product equal the intent? You measure that with the objective and the key results. Both continuously, not at two moments.
 
 **For FCD:** see [the FCD model](model.md#verify-and-validate).
 

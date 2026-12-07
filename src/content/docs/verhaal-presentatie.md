@@ -42,7 +42,7 @@ Dat doen we samen, en in balans.
 
 Je bekijkt de cirkel vanuit perspectieven: domein, team, agile en DevOps, continuous delivery, testen, kwaliteit, architectuur, security en operations. En AI.
 
-De basis is de policy. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view). Samen zijn de policies de guardrails voor AI. Het principe is comply or explain: je volgt de policy, of je legt uit waarom niet.
+De kern is de policy. Een policy hoort bij minimaal één principle (het waarom) en bij minimaal één perspectief (de view). Samen zijn de policies de guardrails voor AI. Het principe is comply or explain: je volgt de policy, of je legt uit waarom niet.
 
 AI versterkt wat er is. Elk leeg perspectief remt de effectiviteit. Je hoeft niet te wachten met AI, maar je moet wel weten welk perspectief aandacht nodig heeft. Het lege vak op de plaat stelt die vraag: welk perspectief mist bij jou?
 
