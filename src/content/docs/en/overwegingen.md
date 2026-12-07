@@ -36,7 +36,7 @@ These are the considerations behind FCD. For each one: the question, my consider
 
 **Consideration:** people, process, product applies at every level. The user has a work process and uses running software for it. The squads own running software, made with FCD. The team that provides platform, CI/CD, observability, SRE and Ops owns running FCD. Not "made with", but "owner of". Process is more than FCD.
 
-**For FCD:** the product of one level carries the process of the next, up to the work process of the user. That is what you do it for. See [the FCD model](model.md#people-process-product).
+**For FCD:** the product of one level carries the process of the next, up to the work process of the user. That is what you do it for. See [the FCD model](model.md#context).
 
 ## The platform: within the tribe
 

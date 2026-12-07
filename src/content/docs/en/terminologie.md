@@ -15,16 +15,16 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Perspective | A view on the circle. A policy belongs to one or more perspectives: labels, not a hierarchy. In the file `perspectives`. |
 | Principle | One guiding statement: the why behind the policies. Not a standard (straitjacket), not an agreement (non-committal). In the code `Principle`. |
 | Comply or explain | You follow the policy, or you explain why not. An explain can also be given for a point of the base that is not yet correct or complete. |
-| Policy | The concrete implementation of one or more principles in your FCD-‹name›, with the decision in it. Passing is allowed with comply or explain, unless your FCD-‹name› makes the policy hard: then no explain is possible. A quality gate checks against it. In the code `Policy`. |
+| Policy | The concrete implementation of one or more principles in an FCD-‹name›, with the decision in it. Passing is allowed with comply or explain, unless the FCD-‹name› makes the policy hard: then no explain is possible. A quality gate checks against it. In the code `Policy`. |
 | Guardrail | Collective word for the limits in the policies. Not an object. |
 | Step (*stap*) | One step in the circle: the how. Carried out by the pipeline, such as building or deploying, or by a human, such as going through the policies together. Checks zero or one policy. In the code `Step`. |
 | Quality gate | A moment where something may or may not pass. Checks one or more policies. In the code `QualityGate`. |
 | Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
 | Deviation (*afwijking*) | The explain for a policy: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
-| FCD model | One language for humans and machines: the objects of FCD and how they relate. The starting point for your FCD-‹name› model. Not CD model. |
-| Your FCD-‹name› model | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
-| FCD-‹name› | The name of your FCD, such as FCD-startup. Your FCD-‹name› showcase is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
-| Declarative file | Your FCD-‹name› model captured: what and why, reproducible. It produces the pictures, not the other way round. |
+| FCD model | One language for humans and machines: the objects of FCD and how they relate. The starting point for every FCD-‹name›. Not CD model. |
+| Your FCD model | Your implementation of the FCD model: principles with policies, decisions and deviations. Where you are, where you want to go, which perspective needs attention. |
+| FCD-‹name› | One filled-in FCD with its own name, such as FCD-startup. In running text it is called your FCD. Your FCD showcase is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
+| Declarative file | Your FCD model captured: what and why, reproducible. It produces the pictures, not the other way round. |
 | FCD language (*FCD-taal*) | One language for people and machines: the words and rules of the FCD model (intent, subproduct, principle, quality gate), using words the market already knows. The declarative file (`*.fcd.yaml`, `apiVersion: fcd/v0`) is the FCD language for machines. |
 | Continuous delivery | A perspective within FCD: there is always a working path to production. |
 | Backlog | What the FCD model asks for and is not yet filled in. Not "gaps". |

@@ -6,11 +6,21 @@ title: "The FCD model"
 Inventory, far from complete. Grow through doing.
 :::
 
-The FCD model is one language for humans and machines: the objects of FCD and how they relate, using the words the market already knows. It is the starting point for your FCD-‹name› model.
+The FCD model is one language for humans and machines: the objects of FCD and how they relate, using the words the market already knows. It is the starting point for your FCD.
 
 Each object lists its market term and its name in the code (English). The full list is [at the bottom](#the-objects).
 
-## People, process, product
+## Context
+
+Context is not an object, but how the whole is filled in: what you are and what you want. You look along three axes: people, process and product. Every object belongs to one of the three.
+
+| Axis | Examples |
+|---|---|
+| People | startup, SME, enterprise; tribe, squads, teams |
+| Process | no process, waterfall, agile, scrum, CI/CD |
+| Product | architecture, platform, containers, requirements |
+
+Your answers are recorded as properties of your FCD in the declarative file. How you fill them in together is described in [your FCD model](jouw-fcd-model.md).
 
 People, process, product applies at every level. The product of one level carries the process of the next, up to the work process of the user. That is what you do it for: the user is at the centre of the [talking picture](verhaal-presentatie.md).
 
@@ -20,104 +30,59 @@ People, process, product applies at every level. The product of one level carrie
 | Product squads | Humans and AI agents | FCD | The product, running |
 | FCD squad | Humans and AI agents: platform, CI/CD, observability, SRE and Ops | FCD | The FCD products, running |
 
-- **Owner of, not made with.** Whoever makes something remains responsible.
-- **Owner of the work process:** the user, or the user's business. That depends on the context.
-- **A human is the owner.** They can delegate the implementation to a squad; that squad has autonomy in the how, within the policies. In fcd-labs sim007 is the owner, the FCD squad does the implementation.
 - **Two kinds of product:** the FCD products (such as FCD-pipeline and FCD-dashboard) and the product for the user.
 - **Process is more than FCD:** the work process of the user is part of it too.
 
-## From code to product
+## Ownership
 
-Five building blocks: code, OSS libs, container, subproduct, product. Three verbs:
+- **Owner of, not made with.** Whoever makes something remains responsible.
+- **A human is the owner.** They can delegate the implementation to a squad; that squad has autonomy in the how, within the policies. In fcd-labs sim007 is the owner, the FCD squad does the implementation.
+- **Owner of the work process:** the user, or the user's business. That depends on the context.
 
-- **Build:** code and OSS libs become one container.
-- **Deploy:** per subproduct. One deployment puts one version of one subproduct on one environment.
-- **Release:** per subproduct. One version of a subproduct becomes available to the user.
-
-Containers have their own lifecycle within the subproduct.
-
-Container, subproduct and product each have their own version, in semantic versioning. A repository never crosses the boundary of a subproduct.
-
-## Principles
-
-One principle is one statement. Comply or explain is done on the policies that implement the principle. The limits are in the policies; together they are the guardrails for AI.
-
-| Principle |
-|---|
-| Containerization |
-| Kubernetes |
-| Automate everything |
-| Single source of truth |
-| Everything as code |
-| Declarative |
-| GitOps (declarative, single source of truth, automatic rollout) |
-| CI/CD – the only way to production |
-| Contract first: between subproducts |
-| Datamodel first: within a subproduct |
-
-An unplanned urgent release also goes through the pipeline. A policy has one limit: passing is allowed with comply or explain. Your FCD-‹name› can make a policy hard: then no explain is possible. That is recorded in its own YAML; the base is an example.
-
-## Entity relationship model
-
-Confirmed relationships only.
-
-```mermaid
-erDiagram
-    DOMAIN ||--|{ PERSONA : "has"
-    SQUAD ||--|{ TEAM : "consists of"
-    SQUAD }|--|| DOMAIN : "works for"
-    DEVIATION }o--|| POLICY : "explains"
-    SQUAD ||--|{ SUBPRODUCT : "owns"
-    PRODUCT ||--|{ SUBPRODUCT : "consists of"
-    SUBPRODUCT ||--|{ CONTAINER : "consists of"
-    SERVICE }|--|| CONTAINER : "runs in"
-    SQUAD ||--o{ HUMAN : "has member"
-    SQUAD ||--o{ AI_AGENT : "has member"
-    HUMAN ||--o{ DEVIATION : "approves"
-    SUBPRODUCT ||--|{ REPOSITORY : "has"
-    REPOSITORY ||--|{ SERVICE : "holds the code of"
-    DEPLOYMENT }o--|| SUBPRODUCT : "puts a version of"
-    DEPLOYMENT }o--|| ENVIRONMENT : "on"
-    RELEASE }o--|| SUBPRODUCT : "is a release of"
-    CONTRACT }o--|{ SUBPRODUCT : "is an agreement between"
-    REGISTRY ||--o{ CONTAINER : "keeps every version of"
-```
-
-Model choices: one or more personas per domain, and one monorepo per subproduct or one repository per service.
-
-### Policies, principles and perspectives
+## Policies
 
 The basis is the policy: testable, in a step, at a gate or by a human. A policy belongs to at least one principle (the why) and to at least one perspective (the view).
 
-Concept: these relationships are still to be confirmed.
+1. The policy is the core. Principle and perspective are properties of the policy. Labels, not a hierarchy: nothing is inherited.
+2. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
+3. Comply or explain is done on a policy: an explain explains why a policy is not followed. There are two kinds: not applicable and deviation. A point of the base that is not yet correct or complete can also get an explain; the explain then goes along in the output.
 
-```mermaid
-erDiagram
-    POLICY }|--|{ PERSPECTIVE : "belongs to"
-    PRINCIPLE }o--o{ PRINCIPLE : "is part of"
-    POLICY }|--|{ PRINCIPLE : "fills in"
-    POLICY ||--o{ DECISION : "contains"
-    POLICY }o--o| ENVIRONMENT : "applies in"
-    POLICY }o--o| SUBPRODUCT : "applies to"
-    POLICY }o--o| WAY_OF_WORKING : "applies to"
-    STEP }o--o| POLICY : "checks"
-    QUALITY_GATE }o--|{ POLICY : "checks"
-    STEP }o--o| QUALITY_GATE : "belongs to"
-    QUALITY_GATE }o--o{ STEP : "comes before"
-    PIPELINE ||--|{ STEP : "contains, in order"
-    DEVIATION }o--|| POLICY : "explains"
-```
+A policy has one limit: passing is allowed with comply or explain. Your FCD can make a policy hard: then no explain is possible. That is recorded in its own YAML; the base is an example. An unplanned urgent release also goes through the pipeline.
 
-The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD-‹name›, with the decision in it.
+## Principles
 
-1. The policy is the core. Principle and perspective are properties of the policy: a policy implements one or more principles and belongs to one or more perspectives (`perspectives`, a list). Labels, not a hierarchy: nothing is inherited. Agile/DevOps and AI can belong to any policy.
-2. A policy implements one or more principles. The same implementation for two principles is one policy with two principles (`principles`, a list).
-3. A policy also belongs to a place. End-to-end testing on Test and on Acceptance are two policies. The environment in the policy is optional: each FCD chooses whether to use it.
-4. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
-5. Comply or explain is done on a policy: an explain explains why a policy is not followed. There are two kinds: not applicable and deviation. A point of the base that is not yet correct or complete can also get an explain; the explain then goes along in the output.
-6. A quality gate checks against one or more policies. A policy can belong to more than one gate.
+One principle is one statement: the why behind the policies. The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD, with the decision in it.
 
-A policy says what must hold. A step says how it happens. A step checks zero or one policy: deploying has none, unit tests checks Unit testing. A policy can also exist without a step, such as Database: PostgreSQL.
+1. A policy implements one or more principles. The same implementation for two principles is one policy with two principles (`principles`, a list).
+2. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
+
+Comply or explain is done on the policies that implement the principle. The limits are in the policies; together they are the guardrails for AI. The principles of the base are shown in [the base as an example](#the-base-as-an-example).
+
+## Perspectives
+
+A perspective is a view on the circle, such as domain, testing or security. A policy belongs to one or more perspectives (`perspectives`, a list): labels, not a hierarchy. Agile/DevOps and AI can belong to any policy. All perspectives of the talking picture count, including the empty box: which perspective is missing for you?
+
+## Steps and quality gates
+
+A policy says what must hold. A step says how it happens. A step is carried out by the pipeline or by a human, and checks zero or one policy. There are two kinds of steps:
+
+- **Steps that make.** They move the product forward and check no policy.
+  - **Build:** code and open source libraries become one container.
+  - **Deploy:** per subproduct. One deployment puts one version of one subproduct on one environment.
+  - **Release:** per subproduct. One version of a subproduct becomes available to the user.
+- **Steps that check.** Each step checks one policy, such as unit tests against Unit testing.
+
+A quality gate is a moment where something may or may not pass. It checks against one or more policies; a policy can belong to more than one gate. A policy can also exist without a step, such as Database: PostgreSQL.
+
+Containers have their own lifecycle within the subproduct. Container, subproduct and product each have their own version, in semantic versioning. A repository never crosses the boundary of a subproduct.
+
+## The base as an example
+
+:::note[To come]
+This is where the picture of the base will go, generated from `fcd.fcd.yaml` in FCD-policy: the perspectives, principles, policies, quality gates and steps in one view.
+:::
+
+The base is an example, maintained in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Your FCD starts from it and chooses comply or explain per policy.
 
 ## FCD criteria
 
@@ -147,6 +112,55 @@ Both happen continuously, not at two moments. The evidence is created at every s
 
 For people there is a snapshot at a chosen moment, for history and trend analysis. The data produces the snapshot, not the other way round.
 
+## Entity relationship model
+
+Everything in one view, as a summary of this page. First the confirmed relationships.
+
+```mermaid
+erDiagram
+    DOMAIN ||--|{ PERSONA : "has"
+    SQUAD ||--|{ TEAM : "consists of"
+    SQUAD }|--|| DOMAIN : "works for"
+    DEVIATION }o--|| POLICY : "explains"
+    SQUAD ||--|{ SUBPRODUCT : "owns"
+    PRODUCT ||--|{ SUBPRODUCT : "consists of"
+    SUBPRODUCT ||--|{ CONTAINER : "consists of"
+    SERVICE }|--|| CONTAINER : "runs in"
+    SQUAD ||--o{ HUMAN : "has member"
+    SQUAD ||--o{ AI_AGENT : "has member"
+    HUMAN ||--o{ DEVIATION : "approves"
+    SUBPRODUCT ||--|{ REPOSITORY : "has"
+    REPOSITORY ||--|{ SERVICE : "holds the code of"
+    DEPLOYMENT }o--|| SUBPRODUCT : "puts a version of"
+    DEPLOYMENT }o--|| ENVIRONMENT : "on"
+    RELEASE }o--|| SUBPRODUCT : "is a release of"
+    CONTRACT }o--|{ SUBPRODUCT : "is an agreement between"
+    REGISTRY ||--o{ CONTAINER : "keeps every version of"
+```
+
+Model choices: one or more personas per domain, and one monorepo per subproduct or one repository per service.
+
+### Policies, principles and perspectives
+
+Concept: these relationships are still to be confirmed.
+
+```mermaid
+erDiagram
+    POLICY }|--|{ PERSPECTIVE : "belongs to"
+    PRINCIPLE }o--o{ PRINCIPLE : "is part of"
+    POLICY }|--|{ PRINCIPLE : "fills in"
+    POLICY ||--o{ DECISION : "contains"
+    POLICY }o--o| ENVIRONMENT : "applies in"
+    POLICY }o--o| SUBPRODUCT : "applies to"
+    POLICY }o--o| WAY_OF_WORKING : "applies to"
+    STEP }o--o| POLICY : "checks"
+    QUALITY_GATE }o--|{ POLICY : "checks"
+    STEP }o--o| QUALITY_GATE : "belongs to"
+    QUALITY_GATE }o--o{ STEP : "comes before"
+    PIPELINE ||--|{ STEP : "contains, in order"
+    DEVIATION }o--|| POLICY : "explains"
+```
+
 ## The objects
 
 Status *confirmed*: description confirmed. Status *concept*: description still to be confirmed. Status *included*: included as an object, description still to be confirmed. Below each object is its name in the code.
@@ -161,7 +175,7 @@ Status *confirmed*: description confirmed. Status *concept*: description still t
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | confirmed |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed |
 | Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | confirmed |
-| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in your FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless your FCD-‹name› makes the policy hard. A quality gate checks against it. | concept |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in an FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless the FCD-‹name› makes the policy hard. A quality gate checks against it. | concept |
 | Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | confirmed |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept |
 | Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed |

@@ -36,7 +36,7 @@ Hier staan overwegingen achter FCD. Per overweging: de vraag, mijn overweging en
 
 **Overweging:** people, process, product geldt op elk niveau. De gebruiker heeft een werkproces en gebruikt daarvoor draaiende software. De squads zijn eigenaar van draaiende software, gemaakt met FCD. Het team dat platform, CI/CD, observability, SRE en Ops levert, is eigenaar van draaiende FCD. Niet "maken met", maar "eigenaar van". Process is meer dan FCD.
 
-**Voor FCD:** het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. Daar doe je het voor. Zie [het FCD-model](model.md#people-process-product).
+**Voor FCD:** het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. Daar doe je het voor. Zie [het FCD-model](model.md#context).
 
 ## Het platform: in de tribe
 

@@ -8,7 +8,7 @@ Wat het FCD-model vraagt en nog niet is ingevuld, is geen gat. Het is backlog: w
 
 - **Issues:** het werk aan FCD staat als issues in [fcd-labs/fcd](https://github.com/fcd-labs/fcd/issues). Het fcd board volgt.
 - **Showcases:** op elke plaat staat de backlog van die showcase. In [FCD-demo](showcases/demo.md) staan er nu 5 op de productplaat en 4 op de Full Circle Delivery-plaat. [FCD-classic](showcases/classic.md) en [FCD-ideal](showcases/ideal.md) zijn nog placeholders.
-- **[Jouw FCD-‹naam› model](jouw-fcd-model.md):** de vragen per perspectief.
+- **[Jouw FCD model](jouw-fcd-model.md):** de vragen per perspectief.
 - **Het model:** de objecten zijn een inventaris, verre van compleet. Zie [het FCD-model](model.md).
 
 ## Open in het model
