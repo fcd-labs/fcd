@@ -13,3 +13,7 @@ mkdir -p public/platen
 
 python3 generators/fcd_plaat.py fcd/sk-bestellen.fcd.yaml public/platen/productplaat-sk-bestellen.svg "${FCD_VERSIONS:-../sk-bestellen/versions.env}"
 python3 generators/fcd_fcdplaat.py fcd/fcd-demo.fcd.yaml public/platen/fcdplaat-fcd-demo.svg
+
+# De basis: kopie uit FCD-policy (FCD_POLICY, standaard ../fcd-policy), dan de plaat.
+generators/kopieer-basis.sh
+python3 generators/fcd_basisplaat.py fcd/fcd.fcd.yaml public/platen/basisplaat-fcd.svg

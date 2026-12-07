@@ -2,6 +2,8 @@
 title: "Het FCD-model"
 ---
 
+import Plaat from "../../components/Plaat.astro";
+
 :::note[In ontwikkeling]
 Inventaris, verre van compleet. Grow through doing.
 :::
@@ -78,9 +80,7 @@ Containers hebben binnen het subproduct een eigen lifecycle. Container, subprodu
 
 ## De basis als voorbeeld
 
-:::note[Volgt]
-Hier komt de plaat van de basis, gegenereerd uit `fcd.fcd.yaml` in FCD-policy: de perspectieven, principles, policies, quality gates en stappen in één beeld.
-:::
+<Plaat bestand="basisplaat-fcd.svg" alt="Plaat van de basis: de perspectieven, de pipeline met stappen en quality gates, en alle policies per quality gate met hun principle en perspectieven" />
 
 De basis is het voorbeeld met alle policies, onderhouden in [FCD-policy](https://github.com/fcd-labs/fcd-policy). Jouw FCD begint ermee en kiest per policy comply or explain.
 
