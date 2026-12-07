@@ -6,7 +6,7 @@ title: "Het FCD-model"
 Inventaris, verre van compleet. Grow through doing.
 :::
 
-Het FCD-model is één taal: de bouwstenen van jouw FCD, beschreven en per perspectief geplaatst. Business, IT en teams praten over hetzelfde.
+Het FCD-model is één taal voor mens en machine: de objecten van FCD en hoe ze samenhangen, met de woorden die de markt al kent. Het is het startpunt voor jouw FCD-‹naam› model.
 
 Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. Daarom staat bij elk object de marktterm. De Nederlandse naam staat op de [praatplaat](verhaal-presentatie.md); de code is Engels. De volledige lijst objecten staat [onderaan](#de-objecten).
 
