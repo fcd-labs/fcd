@@ -163,57 +163,57 @@ erDiagram
 
 ## The objects
 
-Status *confirmed*: description confirmed. Status *concept*: description still to be confirmed. Status *included*: included as an object, description still to be confirmed. Below each object is its name in the code. The labels People, Process and Product are explained under [Context](#context).
+Below each object is its name in the code. The labels People, Process and Product are explained under [Context](#context).
 
-| Object | Market term | Description | Status | Labels |
-|---|---|---|---|---|
-| Persona<br/>`Persona` | Person (C4) | The user of the product, who must be at ease. | confirmed | People |
-| Domain<br/>`Domain` | Domain (Backstage) | The domain of the persona. | confirmed | People, Product |
-| Organisation<br/>`Organization` | Group (Backstage) | The organisation, such as tribe and squad. | confirmed | People |
-| Tribe<br/>`Group` (type: tribe) | Group of teams, tribe (Spotify model) | A group of squads around the personas of a (sub)domain. Can be the owner. | confirmed | People |
-| Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, owner of a (sub)product for the users; or FCD squad, owner of the FCD products for the other squads. Composition: humans, humans and AI agents, or AI agents only. | confirmed | People |
-| Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | confirmed | People |
-| AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | confirmed | People |
-| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | confirmed | People, Process, Product |
-| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in an FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless the FCD-‹name› makes the policy hard. A quality gate checks against it. | concept | People, Process, Product |
-| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | confirmed | People, Process |
-| Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | concept | People |
-| Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | confirmed | Product |
-| Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | confirmed | Product |
-| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. Checks zero or one policy (`policy`). | concept | Process |
-| Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | concept | Product |
-| Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | concept | Process |
-| Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. A property of the policy: in the file a list on the policy (`perspectives`), labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | concept | People, Process, Product |
-| Decision (*keuze*)<br/>`Decision` | Architecture Decision Record (ADR) | A decision within a policy, such as PostgreSQL or Playwright. A policy has zero or more decisions. | concept | Process, Product |
-| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How your FCD works: the pipeline, the policies and the deviations. FCD-demo is a way of working. | concept | People, Process |
-| Dashboard<br/>`Dashboard` | none; own term | Shows how things are going. | concept | Process, Product |
-| Repository<br/>`Repository` | Source (SLSA) | Where the code of one or more services of one subproduct lives. Never crosses the boundary of a subproduct. | confirmed | Product |
-| Open source software (OSS)<br/>`OpenSourceComponent` | Component (CycloneDX) | Open source components in use. Your own code can be open source too. | concept | Product |
-| Library<br/>`Library` | Component, kind library (CycloneDX) | A library a subproduct uses. Can be open source. | concept | Product |
-| Container<br/>`Container` | Container; de facto standard | A service runs in it. Own version (semantic versioning). Built from code and libraries. | confirmed | Product |
-| Service<br/>`Service` | Service (CDEvents) | Runs in a container. | confirmed | Product |
-| Kubernetes cluster<br/>`KubernetesCluster` | Kubernetes cluster; de facto standard | Where containers run. | concept | Product |
-| Test type<br/>`TestType` | none; own term | A kind of test, such as unit or contract. | concept | Process |
-| Architecture style<br/>`ArchitectureStyle` | none; own term | Such as monolith or microservices. | concept | Product |
-| Objective<br/>`Objective` | Objective (OKR) | The goal with the intent. Validate: does the product equal the intent? | concept | People, Product |
-| Contract<br/>`Contract` | API contract (OpenAPI, Pact) | The agreement on the API between two subproducts. Tested on both sides. Contract first. | concept | Process, Product |
-| Registry<br/>`Registry` | Container registry (OCI) | Where every container is kept with its own version. Deploying takes the container from here. | concept | Product |
-| Value stream<br/>`ValueStream` | Value stream (IT4IT) | The chain in which value flows to the persona. | included | People, Process |
-| Work item type<br/>`WorkItemType` | Flow item (Flow Framework) | Such as feature, defect, risk or debt. | included | Process |
-| Key result<br/>`KeyResult` | Key result (OKR) | The measurable result of an objective. | included | People, Product |
-| Release<br/>`Release` | Release (ITIL) | A release of a subproduct: planned or unplanned (urgent). How a release is composed is a model choice. | included | Process |
-| Deployment<br/>`Deployment` | Deployment (Port, OpenTelemetry) | One deployment puts one version of one subproduct on one environment. | confirmed | Process |
-| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | The agreed quality of a service, with the product and with the FCD products. Verify: does the product work well? | included | Process, Product |
-| Vulnerability<br/>`Vulnerability` | Vulnerability (CycloneDX) | A known vulnerability in a component. | included | Product |
-| Licence<br/>`License` | License (CycloneDX) | The licence of open source software or a library. | included | Product |
-| Incident<br/>`Incident` | Incident (ITIL) | A disruption for the persona. | included | Process, Product |
-| Change<br/>`Change` | Change (ITIL) | A change in production. | included | Process |
-| Role<br/>`Role` | Business role (ArchiMate) | Such as product owner or platform engineer. Can belong to a human or an AI agent. | included | People |
-| Target group<br/>`TargetGroup` | none; own term | A group of personas. | included | People |
-| Factory (*fabriek*)<br/>`Factory` | none; own term | The standard the FCD squad provides, such as the golden pipeline. | included | Process, Product |
-| Branching strategy<br/>`BranchingStrategy` | none; own term | Such as trunk-based or GitFlow. | included | Process |
-| Event<br/>`Event` | Event (CDEvents) | Such as a started pipeline or a new vulnerability. | included | Process |
-| Artefact<br/>`Artifact` | Artifact (SLSA, CDEvents) | What the pipeline builds, such as a container image. | included | Product |
-| Pipeline<br/>`Pipeline` | Pipeline, PipelineRun (CDEvents) | A group of steps in a fixed order, such as the golden pipeline. | included | Process |
-| Backlog<br/>`Backlog` | Product backlog (Scrum, IT4IT) | Where the intent lands before it becomes work. | included | Process |
+| Object | Market term | Description | Labels |
+|---|---|---|---|
+| Persona<br/>`Persona` | Person (C4) | The user of the product, who must be at ease. | People |
+| Domain<br/>`Domain` | Domain (Backstage) | The domain of the persona. | People, Product |
+| Organisation<br/>`Organization` | Group (Backstage) | The organisation, such as tribe and squad. | People |
+| Tribe<br/>`Group` (type: tribe) | Group of teams, tribe (Spotify model) | A group of squads around the personas of a (sub)domain. Can be the owner. | People |
+| Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, owner of a (sub)product for the users; or FCD squad, owner of the FCD products for the other squads. Composition: humans, humans and AI agents, or AI agents only. | People |
+| Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | People |
+| AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | People |
+| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | People, Process, Product |
+| Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in an FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless the FCD-‹name› makes the policy hard. A quality gate checks against it. | People, Process, Product |
+| Deviation<br/>`Explanation` | PolicyException (Kyverno) | The explain for a policy. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | People, Process |
+| Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | People |
+| Product<br/>`Product` | System | Subproducts together form a product. Own version (semantic versioning). | Product |
+| Subproduct<br/>`SubProduct` | System | The unit of deployment and of release. Consists of one or more containers. A squad owns it. Own version (semantic versioning). Has one or more repositories. | Product |
+| Step<br/>`Step` | Step, stage (CI/CD); TaskRun within PipelineRun (CDEvents) | A step in the circle: the how. Carried out by the pipeline or by a human. Checks zero or one policy (`policy`). | Process |
+| Environment<br/>`Environment` | Environment (CDEvents) | Where a subproduct lands. | Product |
+| Quality gate<br/>`QualityGate` | none; own term | A moment where something may or may not pass. Checks against one or more policies (`policies`). | Process |
+| Perspective (*perspectief*)<br/>`Perspective` | Viewpoint (ISO/IEC/IEEE 42010) | A way of looking, such as domain, testing or security. A property of the policy: in the file a list on the policy (`perspectives`), labels, not a hierarchy. All perspectives of the talking picture, including the empty box. | People, Process, Product |
+| Decision (*keuze*)<br/>`Decision` | Architecture Decision Record (ADR) | A decision within a policy, such as PostgreSQL or Playwright. A policy has zero or more decisions. | Process, Product |
+| Way of working<br/>`WayOfWorking` | Way of Working (OMG Essence) | How your FCD works: the pipeline, the policies and the deviations. FCD-demo is a way of working. | People, Process |
+| Dashboard<br/>`Dashboard` | none; own term | Shows how things are going. | Process, Product |
+| Repository<br/>`Repository` | Source (SLSA) | Where the code of one or more services of one subproduct lives. Never crosses the boundary of a subproduct. | Product |
+| Open source software (OSS)<br/>`OpenSourceComponent` | Component (CycloneDX) | Open source components in use. Your own code can be open source too. | Product |
+| Library<br/>`Library` | Component, kind library (CycloneDX) | A library a subproduct uses. Can be open source. | Product |
+| Container<br/>`Container` | Container; de facto standard | A service runs in it. Own version (semantic versioning). Built from code and libraries. | Product |
+| Service<br/>`Service` | Service (CDEvents) | Runs in a container. | Product |
+| Kubernetes cluster<br/>`KubernetesCluster` | Kubernetes cluster; de facto standard | Where containers run. | Product |
+| Test type<br/>`TestType` | none; own term | A kind of test, such as unit or contract. | Process |
+| Architecture style<br/>`ArchitectureStyle` | none; own term | Such as monolith or microservices. | Product |
+| Objective<br/>`Objective` | Objective (OKR) | The goal with the intent. Validate: does the product equal the intent? | People, Product |
+| Contract<br/>`Contract` | API contract (OpenAPI, Pact) | The agreement on the API between two subproducts. Tested on both sides. Contract first. | Process, Product |
+| Registry<br/>`Registry` | Container registry (OCI) | Where every container is kept with its own version. Deploying takes the container from here. | Product |
+| Value stream<br/>`ValueStream` | Value stream (IT4IT) | The chain in which value flows to the persona. | People, Process |
+| Work item type<br/>`WorkItemType` | Flow item (Flow Framework) | Such as feature, defect, risk or debt. | Process |
+| Key result<br/>`KeyResult` | Key result (OKR) | The measurable result of an objective. | People, Product |
+| Release<br/>`Release` | Release (ITIL) | A release of a subproduct: planned or unplanned (urgent). How a release is composed is a model choice. | Process |
+| Deployment<br/>`Deployment` | Deployment (Port, OpenTelemetry) | One deployment puts one version of one subproduct on one environment. | Process |
+| Service level objective<br/>`ServiceLevelObjective` | SLO (OpenSLO) | The agreed quality of a service, with the product and with the FCD products. Verify: does the product work well? | Process, Product |
+| Vulnerability<br/>`Vulnerability` | Vulnerability (CycloneDX) | A known vulnerability in a component. | Product |
+| Licence<br/>`License` | License (CycloneDX) | The licence of open source software or a library. | Product |
+| Incident<br/>`Incident` | Incident (ITIL) | A disruption for the persona. | Process, Product |
+| Change<br/>`Change` | Change (ITIL) | A change in production. | Process |
+| Role<br/>`Role` | Business role (ArchiMate) | Such as product owner or platform engineer. Can belong to a human or an AI agent. | People |
+| Target group<br/>`TargetGroup` | none; own term | A group of personas. | People |
+| Factory (*fabriek*)<br/>`Factory` | none; own term | The standard the FCD squad provides, such as the golden pipeline. | Process, Product |
+| Branching strategy<br/>`BranchingStrategy` | none; own term | Such as trunk-based or GitFlow. | Process |
+| Event<br/>`Event` | Event (CDEvents) | Such as a started pipeline or a new vulnerability. | Process |
+| Artefact<br/>`Artifact` | Artifact (SLSA, CDEvents) | What the pipeline builds, such as a container image. | Product |
+| Pipeline<br/>`Pipeline` | Pipeline, PipelineRun (CDEvents) | A group of steps in a fixed order, such as the golden pipeline. | Process |
+| Backlog<br/>`Backlog` | Product backlog (Scrum, IT4IT) | Where the intent lands before it becomes work. | Process |
 
