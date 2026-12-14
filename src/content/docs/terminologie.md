@@ -84,9 +84,9 @@ Zes platen vormen de route, één is naslag. Zie [Platen](platen.md).
 |---|---|
 | Praatplaat FCD | Waarom FCD? Het verhaal, voor het gesprek. Met de hand gemaakt. |
 | Productplaat ShowKitchen | Waarvoor doe je het? Wat de gebruiker krijgt. Hoort bij het product. |
-| Overzichtsplaat FCD-basis | Wat kan er allemaal? De hele basis, volledig. Nu de plaat van de basis bij [het FCD-model](model.md). |
-| Stappenplaat naar FCD-‹naam› | Komt. Hoe kom ik er? De route voor de eigenaar. Vervangt de werkkaart. |
-| Overzichtsplaat FCD-‹naam› | Komt. Wat kies ik? De keuzes van de eigenaar. Dezelfde soort plaat als de Overzichtsplaat FCD-basis. Vervangt de Full Circle Delivery-plaat. |
+| Overzichtsplaat FCD-basis | Komt. Wat kan er allemaal? De hele basis, volledig. Een voorbeeld: de plaat van de basis bij [het FCD-model](model.md). |
+| Stappenplaat naar FCD-‹naam› | Komt. Hoe kom ik er? De route voor de eigenaar, ook voor sim007. |
+| Overzichtsplaat FCD-‹naam› | Komt. Wat kies ik? De keuzes van de eigenaar. Dezelfde soort plaat als de Overzichtsplaat FCD-basis. Voor FCD-demo was dat de Full Circle Delivery-plaat. |
 | Checkplaat FCD-‹naam› | Komt. Klopt het en is het compleet? Plaat of status volgt uit de intent van FCD-studio. |
 | Productplaat FCD | Komt. Naslag: wat zit waar? Eén product FCD, met de subproducten, de repo's en de flow. |
 

@@ -84,9 +84,9 @@ Six pictures form the route, one is for reference. See [Pictures](platen.md).
 |---|---|
 | Talking picture FCD (*Praatplaat FCD*) | Why FCD? The story, for the conversation. Made by hand. |
 | Product picture ShowKitchen (*Productplaat ShowKitchen*) | What do you do it for? What the user gets. Belongs to the product. |
-| Overview picture FCD-basis (*Overzichtsplaat FCD-basis*) | What is possible? The whole base, complete. Now the picture of the base in [the FCD model](model.md). |
-| Steps picture to FCD-‹name› (*Stappenplaat naar FCD-‹naam›*) | Coming. How do I get there? The route for the owner. Replaces the work map. |
-| Overview picture FCD-‹name› (*Overzichtsplaat FCD-‹naam›*) | Coming. What do I choose? The choices of the owner. The same kind of picture as the Overview picture FCD-basis. Replaces the Full Circle Delivery picture. |
+| Overview picture FCD-basis (*Overzichtsplaat FCD-basis*) | Coming. What is possible? The whole base, complete. An example: the picture of the base in [the FCD model](model.md). |
+| Steps picture to FCD-‹name› (*Stappenplaat naar FCD-‹naam›*) | Coming. How do I get there? The route for the owner, also for sim007. |
+| Overview picture FCD-‹name› (*Overzichtsplaat FCD-‹naam›*) | Coming. What do I choose? The choices of the owner. The same kind of picture as the Overview picture FCD-basis. For FCD-demo that was the Full Circle Delivery picture. |
 | Check picture FCD-‹name› (*Checkplaat FCD-‹naam›*) | Coming. Is it right and complete? Picture or status follows from the intent of FCD-studio. |
 | Product picture FCD (*Productplaat FCD*) | Coming. Reference: what is where? One product FCD, with the subproducts, the repos and the flow. |
 
