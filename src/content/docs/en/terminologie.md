@@ -21,7 +21,9 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Quality gate | A moment where something may or may not pass. Checks one or more policies. In the code `QualityGate`. |
 | Decision (*keuze*) | A decision within a policy, such as PostgreSQL or Playwright. In the code `Decision`. |
 | Explain | Explains why a policy is not followed: a separate object that refers to exactly one policy. Two kinds: not applicable and deviation. A human approves it: the owner. In the code `Explanation`. |
-| Base (*basis*) | The example with all policies: fcd.fcd.yaml, maintained in FCD-policy. An FCD-‹name› starts from it. |
+| Base (*basis*) | The base is FCD-basis: all master data, such as perspectives, principles, policies, steps and quality gates. Maintained in FCD-studio (coming) by sim007, the owner. An FCD-‹name› starts from it. |
+| FCD-basis | The showcase with the whole base, so all policies. Owner: sim007. Lives in FCD-studio (coming). |
+| Owner of FCD-‹name› | The person who owns an FCD-‹name›. Makes it together with sim007 first, then maintains it on their own. |
 | FCD model | One language for humans and machines: the objects of FCD and how they relate. The starting point for every FCD-‹name›. Not CD model. |
 | Your FCD model | Your implementation of the FCD model: principles with policies, decisions and explains. Where you are, where you want to go, which perspective needs attention. |
 | FCD-‹name› | One filled-in FCD with its own name, such as FCD-startup. In running text it is called your FCD. Your FCD showcase is the product. Starts from the base, which is an example, and records in its own YAML comply or explain per policy, and which policies are hard. Examples: FCD-startup, FCD-classic and FCD-ideal. The repo is called fcd-‹name›. |
@@ -58,7 +60,8 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Label | People, Process or Product. An object has one or more labels: not a hierarchy. |
 | People, Process, Product | Applies at every level. The product of one level carries the process of the next, up to the work process of the user. |
 | Work process (*werkproces*) | The process of the user. Owner: the user or the user's business. |
-| FCD subproducts (*FCD-subproducten*) | The subproducts of the product FCD, such as FCD-policy, FCD-pipeline and FCD-dashboard. Squads work with them. Running FCD. |
+| FCD subproducts (*FCD-subproducten*) | The subproducts of the product FCD: FCD-studio (coming), FCD-pipeline and FCD-dashboard. Squads work with them. Running FCD. |
+| FCD-studio | Coming. The subproduct of FCD in which sim007 maintains FCD-basis, and in which an owner makes and maintains their FCD-‹name›. Also makes the pictures. Replaces FCD-policy, its predecessor. |
 | FCD-pipeline, fcd-pipeline, pipeline | The product, the repo, the concept. Likewise FCD-dashboard, fcd-dashboard, dashboard. |
 | Owner of | Not "made with": whoever makes something remains responsible. A human is the owner and can delegate the implementation to a squad. |
 | Verify (*verifiëren*) | Does the product work well? Measured with service level objectives, for the products and the FCD subproducts. Continuously. |
@@ -70,12 +73,21 @@ Borrow words where the market has them, only add what the market lacks. The mark
 | Term | Meaning |
 |---|---|
 | Showcase | Shows working how it can be done. It opens the conversation. |
-| Talking picture (*praatplaat*) | The story of FCD on one picture, for the conversation. |
-| Work map (*werkkaart*) | What do I do where: from Claude via GitHub to the products. |
-| Check picture (*checkplaat*) | Is it right and complete, per goal: FCD and website, policies, FCD-demo. |
 | ShowKitchen | The product in the showcases: software as a service for restaurants. |
-| FCD-startup, FCD-classic, FCD-ideal, FCD-demo | The four showcases: the same product, ShowKitchen, in four ways of working. Each showcase has its own repository fcd-X; the product is in sk-*, such as sk-bestellen. FCD-demo is the bottom-up experiment. |
-| Product picture (*productplaat*) | What is in what, generated from the declarative file. |
-| Full Circle Delivery picture (*Full Circle Delivery-plaat*) | How the product comes into being and stays alive, generated from the declarative file. |
+| FCD-basis, FCD-startup, FCD-classic, FCD-ideal, FCD-demo | The five showcases: the same product, ShowKitchen, in different ways of working. FCD-basis has all policies and lives in FCD-studio (coming). The others have their own repository fcd-X; the product is in sk-*, such as sk-bestellen. FCD-demo is the bottom-up experiment: frozen, and it keeps its old pictures. |
 
-All pictures are generated from a declarative file.
+## Pictures
+
+Six pictures form the route, one is for reference. See [Pictures](platen.md).
+
+| Picture | Meaning |
+|---|---|
+| Talking picture FCD (*Praatplaat FCD*) | Why FCD? The story, for the conversation. Made by hand. |
+| Product picture ShowKitchen (*Productplaat ShowKitchen*) | What do you do it for? What the user gets. Belongs to the product. |
+| Overview picture FCD-basis (*Overzichtsplaat FCD-basis*) | What is possible? The whole base, complete. Now the picture of the base in [the FCD model](model.md). |
+| Steps picture to FCD-‹name› (*Stappenplaat naar FCD-‹naam›*) | Coming. How do I get there? The route for the owner. Replaces the work map. |
+| Overview picture FCD-‹name› (*Overzichtsplaat FCD-‹naam›*) | Coming. What do I choose? The choices of the owner. The same kind of picture as the Overview picture FCD-basis. Replaces the Full Circle Delivery picture. |
+| Check picture FCD-‹name› (*Checkplaat FCD-‹naam›*) | Coming. Is it right and complete? Picture or status follows from the intent of FCD-studio. |
+| Product picture FCD (*Productplaat FCD*) | Coming. Reference: what is where? One product FCD, with the subproducts, the repos and the flow. |
+
+All pictures except the Talking picture FCD are generated from a declarative file. The product makes the Product picture ShowKitchen; FCD-studio (coming) makes the others.

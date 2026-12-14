@@ -23,11 +23,11 @@ Pipeline and Dashboard read the same files: the configuration is the model.
 
 ## The pictures
 
-The declarative file of your FCD produces the Full Circle Delivery picture: how the product comes into being and stays alive. The product picture belongs to the product and is shown under [ShowKitchen](/fcd/en/showkitchen/). The pictures are in Dutch.
+The declarative file of your FCD produces the Overview picture FCD-‹name› (coming): the choices of the owner. It is the same kind of picture as the Overview picture FCD-basis. The Product picture ShowKitchen belongs to the product and is shown under [ShowKitchen](/fcd/en/showkitchen/). All pictures and their order are under [Pictures](/fcd/en/platen/). The pictures are in Dutch.
 
-### The Full Circle Delivery picture
+### Example: the picture of FCD-demo
 
-The Full Circle Delivery picture shows how the product comes into being and stays alive. The circle: intent, build, deploy, release, use and learn. The pipeline, with the steps and the quality gates, and what has been shortened for the demo. The principles per perspective, with for each gate the principle it is checked against, and the deviations: comply or explain, with an approver and an end date. And who does the work.
+FCD-demo is the frozen experiment and keeps its old picture, the Full Circle Delivery picture. It shows how the product comes into being and stays alive. The circle: intent, build, deploy, release, use and learn. The pipeline, with the steps and the quality gates, and what has been shortened for the demo. The principles per perspective, with for each gate the principle it is checked against, and the deviations: comply or explain, with an approver and an end date. And who does the work.
 
 <Plaat lang="en" bestand="fcdplaat-fcd-demo.svg" alt="Full Circle Delivery picture FCD-demo: the circle, the pipeline with steps and quality gates, the principles and the deviations, and who does the work" />
 
@@ -37,7 +37,7 @@ Nobody draws these pictures. A generator reads the declarative file and makes th
 
 That has consequences. If you change the file, you generate the picture again, so picture and file never drift apart. File and picture both live in git, so you see how your FCD grows: it is never finished. And what is on the picture is what Pipeline and Dashboard read too: the picture is not a drawing of reality, it comes from the same source.
 
-The generators live in fcd: [fcd_plaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_plaat.py) for the product picture, [fcd_fcdplaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_fcdplaat.py) for the Full Circle Delivery picture, and [genereer.sh](https://github.com/fcd-labs/fcd/blob/main/generators/genereer.sh) makes both.
+The generators now live in fcd: [fcd_plaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_plaat.py) for the Product picture ShowKitchen, [fcd_fcdplaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_fcdplaat.py) for the picture of FCD-demo, and [genereer.sh](https://github.com/fcd-labs/fcd/blob/main/generators/genereer.sh) makes them. The generators of the FCD pictures move to FCD-studio (coming); the one for the Product picture ShowKitchen belongs to the product.
 
 ## The backlog on the picture
 
