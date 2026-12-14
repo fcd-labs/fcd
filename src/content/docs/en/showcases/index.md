@@ -4,10 +4,11 @@ title: "Showcases"
 
 A working showcase opens the conversation. You see how it can work and where changes are needed.
 
-Four showcases, in four ways of working. FCD-startup, FCD-classic, FCD-ideal and FCD-demo have the same product, ShowKitchen.
+Five showcases, in different ways of working. FCD-basis, FCD-startup, FCD-classic, FCD-ideal and FCD-demo have the same product, ShowKitchen.
 
 | Showcase | What it shows | Status |
 |---|---|---|
+| [FCD-basis](basis.md) | The whole base: all policies. Owner sim007; lives in FCD-studio. | coming |
 | [FCD-startup](startup.md) | A startup: the same basis, with many explains that have an end date. The first built the FCD way. | placeholder |
 | [FCD-classic](classic.md) | How it often goes: all subproducts go to production together. | placeholder |
 | [FCD-ideal](ideal.md) | How it can go: a subproduct goes to production on its own. | placeholder |

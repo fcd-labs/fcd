@@ -4,10 +4,11 @@ title: "Showcases"
 
 Een werkende showcase opent het gesprek. Je ziet hoe het kan werken en waar wijzigingen nodig zijn.
 
-Vier showcases, op vier manieren van werken. FCD-startup, FCD-classic, FCD-ideal en FCD-demo hebben hetzelfde product, ShowKitchen.
+Vijf showcases, op verschillende manieren van werken. FCD-basis, FCD-startup, FCD-classic, FCD-ideal en FCD-demo hebben hetzelfde product, ShowKitchen.
 
 | Showcase | Wat het laat zien | Status |
 |---|---|---|
+| [FCD-basis](basis.md) | De hele basis: alle policies. Eigenaar sim007; woont in FCD-studio. | komt |
 | [FCD-startup](startup.md) | Een startup: dezelfde basis, met veel explains die een einddatum hebben. De eerste volgens de FCD-werkwijze. | placeholder |
 | [FCD-classic](classic.md) | Zoals het vaak gaat: alle subproducten gaan samen naar productie. | placeholder |
 | [FCD-ideal](ideal.md) | Zoals het kan: een subproduct gaat los naar productie. | placeholder |

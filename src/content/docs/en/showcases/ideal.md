@@ -18,4 +18,4 @@ The same product as in [FCD-demo](demo.md): ShowKitchen, with the same persona a
 ## Backlog
 
 - The declarative file of the way of working and of the product.
-- The product picture and the Full Circle Delivery picture.
+- The Overview picture FCD-ideal (coming).

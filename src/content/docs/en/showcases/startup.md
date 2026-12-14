@@ -8,7 +8,7 @@ This showcase is still being worked out. Grow through doing.
 
 A startup: one small team and one product. Learning comes before perfection, with few rules and little legacy. The risk: what is fast now becomes debt later.
 
-FCD-startup is the first FCD-‹name› built the FCD way: first the intent, then comply or explain per policy in its own instance of FCD-policy.
+FCD-startup is the first FCD-‹name› built the FCD way: first the intent, then comply or explain per policy, with FCD-studio (coming).
 
 ## Same basis, different choices
 
@@ -24,5 +24,5 @@ FCD-startup is the first FCD-‹name› built the FCD way: first the intent, the
 ## Backlog
 
 - The intent of FCD-startup.
-- Comply or explain per policy, in its own instance of FCD-policy.
+- Comply or explain per policy, with FCD-studio (coming).
 - The pictures.

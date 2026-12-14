@@ -18,4 +18,4 @@ Hetzelfde product als in [FCD-demo](demo.md): ShowKitchen, met dezelfde persona 
 ## Backlog
 
 - Het declaratieve bestand van de way of working en van het product.
-- De productplaat en de Full Circle Delivery-plaat.
+- De Overzichtsplaat FCD-classic (komt).
