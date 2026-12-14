@@ -2,8 +2,6 @@
 title: "Your FCD model"
 ---
 
-import Plaat from "../../../components/Plaat.astro";
-
 :::note[Placeholder]
 This page is still being worked out. Grow through doing.
 :::
@@ -12,24 +10,11 @@ Your FCD model shows where you are, where you want to go and which perspective n
 
 It is captured in a **declarative file**: what and why, reproducible. The pictures come from that file. What the [FCD model](/fcd/en/model/) asks for and is not yet filled in, the picture shows as backlog.
 
-## Example
-
-The showcase [FCD-demo](/fcd/en/showcases/demo/) is captured in two declarative files:
-
-- [sk-bestellen.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/sk-bestellen.fcd.yaml): the product ShowKitchen, with the subproduct Ordering.
-- [fcd-demo.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/fcd-demo.fcd.yaml): the way of working that brings the product into being, with the steps, quality gates and deviations.
-
-Pipeline and Dashboard read the same files: the configuration is the model.
+FCD-pipeline and FCD-dashboard read the same files: the configuration is the model.
 
 ## The pictures
 
 The declarative file of your FCD produces the Overview picture FCD-‹name› (coming): the choices of the owner. It is the same kind of picture as the Overview picture FCD-basis. The Product picture ShowKitchen belongs to the product and is shown under [ShowKitchen](/fcd/en/showkitchen/). All pictures and their order are under [Pictures](/fcd/en/platen/). The pictures are in Dutch.
-
-### Example: the picture of FCD-demo
-
-FCD-demo is the frozen experiment and keeps its old picture, the Full Circle Delivery picture. It shows how the product comes into being and stays alive. The circle: intent, build, deploy, release, use and learn. The pipeline, with the steps and the quality gates, and what has been shortened for the demo. The principles per perspective, with for each gate the principle it is checked against, and the deviations: comply or explain, with an approver and an end date. And who does the work.
-
-<Plaat lang="en" bestand="fcdplaat-fcd-demo.svg" alt="Full Circle Delivery picture FCD-demo: the circle, the pipeline with steps and quality gates, the principles and the deviations, and who does the work" />
 
 ## Generated, not drawn
 
@@ -37,13 +22,13 @@ Nobody draws these pictures. A generator reads the declarative file and makes th
 
 That has consequences. If you change the file, you generate the picture again, so picture and file never drift apart. File and picture both live in git, so you see how your FCD grows: it is never finished. And what is on the picture is what Pipeline and Dashboard read too: the picture is not a drawing of reality, it comes from the same source.
 
-The generators now live in fcd: [fcd_plaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_plaat.py) for the Product picture ShowKitchen, [fcd_fcdplaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_fcdplaat.py) for the picture of FCD-demo, and [genereer.sh](https://github.com/fcd-labs/fcd/blob/main/generators/genereer.sh) makes them. The generators of the FCD pictures move to FCD-studio (coming); the one for the Product picture ShowKitchen belongs to the product.
+The generators now live in fcd: [fcd_plaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_plaat.py) for the Product picture ShowKitchen and [genereer.sh](https://github.com/fcd-labs/fcd/blob/main/generators/genereer.sh) makes them. The generators of the FCD pictures move to FCD-studio (coming); the one for the Product picture ShowKitchen belongs to the product.
 
 ## The backlog on the picture
 
 The generator checks the file against the FCD model. What the model asks for and is still missing, or what does not add up, it can put on the picture as backlog. On the site you then turn it on or off with the **Show the backlog** button.
 
-Whether the backlog appears on the picture is decided in the file itself, with the switch `plateBacklog`. For the pictures of FCD-demo it is off: there the point is what is there, not what is still missing.
+Whether the backlog appears on the picture is decided in the file itself, with the switch `plateBacklog`.
 
 The generator spots, for example, a product or container without a version, a principle without a perspective or where it is unknown whether explain is allowed, and a deviation without an approver or end date. It also spots contradictions, such as a deviation on a principle where explain is not allowed, a quality gate without a principle, or a deviation on a principle that is not in the file.
 

@@ -2,8 +2,6 @@
 title: "Jouw FCD model"
 ---
 
-import Plaat from "../../components/Plaat.astro";
-
 :::note[Placeholder]
 Deze pagina wordt nog uitgewerkt. Grow through doing.
 :::
@@ -12,24 +10,11 @@ Jouw FCD model laat zien waar je staat, waar je heen wilt en welk perspectief aa
 
 Het wordt vastgelegd in een **declaratief bestand**: wat en waarom, reproduceerbaar. Uit dat bestand komen de platen. Wat het [FCD-model](/fcd/model/) vraagt en nog niet is ingevuld, toont de plaat als backlog.
 
-## Voorbeeld
-
-De showcase [FCD-demo](/fcd/showcases/demo/) is vastgelegd in twee declaratieve bestanden:
-
-- [sk-bestellen.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/sk-bestellen.fcd.yaml): het product ShowKitchen, met het subproduct Bestellen.
-- [fcd-demo.fcd.yaml](https://github.com/fcd-labs/fcd/blob/main/fcd/fcd-demo.fcd.yaml): de way of working die het product voortbrengt, met de stappen, quality gates en afwijkingen.
-
-Pipeline en Dashboard lezen dezelfde bestanden: de configuratie is het model.
+FCD-pipeline en FCD-dashboard lezen dezelfde bestanden: de configuratie is het model.
 
 ## De platen
 
 Het declaratieve bestand van jouw FCD levert de Overzichtsplaat FCD-‹naam› (komt): de keuzes van de eigenaar. Het is dezelfde soort plaat als de Overzichtsplaat FCD-basis. De Productplaat ShowKitchen hoort bij het product en staat bij [ShowKitchen](/fcd/showkitchen/). Alle platen en de volgorde staan bij [Platen](/fcd/platen/).
-
-### Voorbeeld: de plaat van FCD-demo
-
-FCD-demo is het bevroren experiment en houdt zijn oude plaat, de Full Circle Delivery-plaat. Die laat zien hoe het product ontstaat en levend blijft. De cirkel: intent, bouwen, deployen, releasen, gebruiken en leren. De pipeline, met de stappen en de quality gates, en wat voor de demo is ingekort. De principles per perspectief, met bij elke gate het principle waartegen getoetst wordt, en de afwijkingen: comply or explain, met een goedkeurder en een einddatum. En wie het werk doet.
-
-<Plaat bestand="fcdplaat-fcd-demo.svg" alt="Full Circle Delivery-plaat FCD-demo: de cirkel, de pipeline met stappen en quality gates, de principles en de afwijkingen, en wie het werk doet" />
 
 ## Gegenereerd, niet getekend
 
@@ -37,13 +22,13 @@ Niemand tekent deze platen. Een generator leest het declaratieve bestand en maak
 
 Dat heeft gevolgen. Wijzig je het bestand, dan genereer je de plaat opnieuw, zodat plaat en bestand nooit uit elkaar lopen. Bestand en plaat staan allebei in git, dus je ziet hoe jouw FCD groeit: het is nooit af. En wat op de plaat staat, is wat Pipeline en Dashboard ook lezen: de plaat is geen tekening van de werkelijkheid, maar komt uit dezelfde bron.
 
-De generatoren staan nu in fcd: [fcd_plaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_plaat.py) voor de Productplaat ShowKitchen, [fcd_fcdplaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_fcdplaat.py) voor de plaat van FCD-demo, en [genereer.sh](https://github.com/fcd-labs/fcd/blob/main/generators/genereer.sh) maakt ze. De generatoren van de platen van FCD gaan naar FCD-studio (komt); die van de Productplaat ShowKitchen hoort bij het product.
+De generatoren staan nu in fcd: [fcd_plaat.py](https://github.com/fcd-labs/fcd/blob/main/generators/fcd_plaat.py) voor de Productplaat ShowKitchen en [genereer.sh](https://github.com/fcd-labs/fcd/blob/main/generators/genereer.sh) maakt ze. De generatoren van de platen van FCD gaan naar FCD-studio (komt); die van de Productplaat ShowKitchen hoort bij het product.
 
 ## De backlog op de plaat
 
 De generator controleert het bestand tegen het FCD-model. Wat het model vraagt en nog ontbreekt, of wat niet klopt, kan hij als backlog op de plaat zetten. Op de site zet je die dan met de knop **Toon de backlog** aan of uit.
 
-Of de backlog op de plaat komt, bepaal je in het bestand zelf, met de schakelaar `plateBacklog`. Voor de platen van FCD-demo staat die uit: daar gaat het om wat er is, niet om wat er nog mist.
+Of de backlog op de plaat komt, bepaal je in het bestand zelf, met de schakelaar `plateBacklog`.
 
 De generator ziet bijvoorbeeld een product of container zonder versie, een principle zonder perspectief of waarvan niet bekend is of explain mag, en een afwijking zonder goedkeurder of einddatum. Hij ziet ook tegenspraak, zoals een afwijking op een principle waarbij explain niet mag, een quality gate zonder principle, of een afwijking op een principle dat niet in het bestand staat.
 
