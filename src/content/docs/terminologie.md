@@ -21,7 +21,9 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Quality gate | Een moment waarop iets wel of niet door mag. Toetst één of meer policies. In de code `QualityGate`. |
 | Keuze | Een besluit binnen een policy, zoals PostgreSQL of Playwright. In de code `Decision`. |
 | Explain | Legt uit waarom een policy niet gevolgd wordt: een los object dat naar precies één policy verwijst. Twee soorten: niet van toepassing en afwijking. Een mens keurt hem goed: de eigenaar. In de code `Explanation`. |
-| Basis | Het voorbeeld met alle policies: fcd.fcd.yaml, onderhouden in FCD-policy. Een FCD-‹naam› begint ermee. |
+| Basis | De basis is FCD-basis: alle stamgegevens, zoals perspectieven, principles, policies, stappen en quality gates. Onderhouden in FCD-studio (komt) door sim007, de eigenaar. Een FCD-‹naam› begint ermee. |
+| FCD-basis | De showcase met de hele basis, dus alle policies. Eigenaar: sim007. Woont in FCD-studio (komt). |
+| Eigenaar van FCD-‹naam› | De mens die eigenaar is van een FCD-‹naam›. Maakt die eerst samen met sim007 en onderhoudt hem daarna zelf. |
 | FCD-model | Eén taal voor mens en machine: de objecten van FCD en hoe ze samenhangen. Het startpunt voor elke FCD-‹naam›. Niet CD-model. |
 | Jouw FCD model | Jouw invulling van het FCD-model: principles met policies, keuzes en explains. Waar je staat, waar je heen wilt, welk perspectief aandacht nodig heeft. |
 | FCD-‹naam› | Eén ingevulde FCD met een eigen naam, zoals FCD-startup. In de lopende tekst heet hij jouw FCD. Jouw FCD showcase is het product. Begint met de basis, die een voorbeeld is, en legt in een eigen YAML per policy comply or explain vast, en welke policies hard zijn. Voorbeelden: FCD-startup, FCD-classic en FCD-ideal. De repo heet fcd-‹naam›. |
@@ -58,7 +60,8 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Label | People, Process of Product. Een object heeft één of meer labels: geen hiërarchie. |
 | People, Process, Product | Geldt op elk niveau. Het product van het ene niveau draagt het process van het volgende, tot aan het werkproces van de gebruiker. |
 | Werkproces | Het process van de gebruiker. Eigenaar: de gebruiker zelf of de business van de gebruiker. |
-| FCD-subproducten | De subproducten van het product FCD, zoals FCD-policy, FCD-pipeline en FCD-dashboard. Squads werken ermee. Draaiende FCD. |
+| FCD-subproducten | De subproducten van het product FCD: FCD-studio (komt), FCD-pipeline en FCD-dashboard. Squads werken ermee. Draaiende FCD. |
+| FCD-studio | Komt. Het subproduct van FCD waarmee sim007 FCD-basis onderhoudt, en waarmee een eigenaar zijn FCD-‹naam› maakt en onderhoudt. Maakt ook de platen. Vervangt FCD-policy, de voorganger. |
 | FCD-pipeline, fcd-pipeline, pipeline | Het product, de repo, het begrip. Zo ook FCD-dashboard, fcd-dashboard, dashboard. |
 | Eigenaar van | Niet "maken met": wie iets maakt, blijft verantwoordelijk. Een mens is eigenaar en kan de implementatie delegeren aan een squad. |
 | Verifiëren | Werkt het product goed? Gemeten met service level objectives, voor de producten en de FCD-subproducten. Continu. |
@@ -70,12 +73,21 @@ Woorden lenen waar de markt ze heeft, alleen toevoegen wat de markt mist. De mar
 | Term | Betekenis |
 |---|---|
 | Showcase | Laat werkend zien hoe het kan. Het opent het gesprek. |
-| Praatplaat | Het verhaal van FCD op één plaat, voor het gesprek. |
-| Werkkaart | Wat doe ik waar: van Claude via GitHub naar de producten. |
-| Checkplaat | Klopt het en is het compleet, per doel: FCD en website, policies, FCD-demo. |
 | ShowKitchen | Het product in de showcases: software as a service voor restaurants. |
-| FCD-startup, FCD-classic, FCD-ideal, FCD-demo | De vier showcases: hetzelfde product, ShowKitchen, op vier manieren van werken. Elke showcase heeft een eigen repository fcd-X; het product staat in sk-*, zoals sk-bestellen. FCD-demo is het bottom-up experiment. |
-| Productplaat | Wat zit in wat, gegenereerd uit het declaratieve bestand. |
-| Full Circle Delivery-plaat | Hoe het product ontstaat en levend blijft, gegenereerd uit het declaratieve bestand. |
+| FCD-basis, FCD-startup, FCD-classic, FCD-ideal, FCD-demo | De vijf showcases: hetzelfde product, ShowKitchen, op verschillende manieren van werken. FCD-basis heeft alle policies en woont in FCD-studio (komt). De andere hebben een eigen repository fcd-X; het product staat in sk-*, zoals sk-bestellen. FCD-demo is het bottom-up experiment: bevroren, en het houdt zijn oude platen. |
 
-Alle platen worden gegenereerd uit een declaratief bestand.
+## Platen
+
+Zes platen vormen de route, één is naslag. Zie [Platen](platen.md).
+
+| Plaat | Betekenis |
+|---|---|
+| Praatplaat FCD | Waarom FCD? Het verhaal, voor het gesprek. Met de hand gemaakt. |
+| Productplaat ShowKitchen | Waarvoor doe je het? Wat de gebruiker krijgt. Hoort bij het product. |
+| Overzichtsplaat FCD-basis | Wat kan er allemaal? De hele basis, volledig. Nu de plaat van de basis bij [het FCD-model](model.md). |
+| Stappenplaat naar FCD-‹naam› | Komt. Hoe kom ik er? De route voor de eigenaar. Vervangt de werkkaart. |
+| Overzichtsplaat FCD-‹naam› | Komt. Wat kies ik? De keuzes van de eigenaar. Dezelfde soort plaat als de Overzichtsplaat FCD-basis. Vervangt de Full Circle Delivery-plaat. |
+| Checkplaat FCD-‹naam› | Komt. Klopt het en is het compleet? Plaat of status volgt uit de intent van FCD-studio. |
+| Productplaat FCD | Komt. Naslag: wat zit waar? Eén product FCD, met de subproducten, de repo's en de flow. |
+
+Alle platen behalve de Praatplaat FCD worden gegenereerd uit een declaratief bestand. De Productplaat ShowKitchen maakt het product, de andere maakt FCD-studio (komt).

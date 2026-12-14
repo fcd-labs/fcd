@@ -8,7 +8,7 @@ Deze showcase wordt nog uitgewerkt. Grow through doing.
 
 Een startup: één klein team en één product. Leren gaat boven perfectie, met weinig regels en weinig erfenis. Het risico: wat nu snel is, wordt later schuld.
 
-FCD-startup is de eerste FCD-‹naam› die volgens de FCD-werkwijze ontstaat: eerst de intent, dan per policy comply or explain in een eigen exemplaar van FCD-policy.
+FCD-startup is de eerste FCD-‹naam› die volgens de FCD-werkwijze ontstaat: eerst de intent, dan per policy comply or explain, met FCD-studio (komt).
 
 ## Dezelfde basis, andere keuzes
 
@@ -24,5 +24,5 @@ FCD-startup is de eerste FCD-‹naam› die volgens de FCD-werkwijze ontstaat: e
 ## Backlog
 
 - De intent van FCD-startup.
-- Per policy comply or explain, in het eigen exemplaar van FCD-policy.
+- Per policy comply or explain, met FCD-studio (komt).
 - De platen.
