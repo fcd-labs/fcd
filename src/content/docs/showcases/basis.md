@@ -12,7 +12,7 @@ De basis is FCD-basis: alle stamgegevens die nodig zijn, zoals perspectieven, pr
 
 FCD-basis woont in FCD-studio, en niet in een eigen repository zoals de andere showcases. Zo legt een FCD-‹naam› met één versie van FCD-studio ook de versie van de basis vast.
 
-Nu staat de basis nog in [FCD-policy](https://github.com/fcd-labs/fcd-policy), de voorganger van FCD-studio. De plaat van de basis staat bij [Het FCD-model](../model.md).
+Nu staat de basis nog in [FCD-policy](https://github.com/fcd-labs/fcd-policy), de voorganger van FCD-studio. Een voorbeeld van de plaat van de basis staat bij [Het FCD-model](../model.md).
 
 ## Backlog
 
