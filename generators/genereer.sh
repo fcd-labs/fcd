@@ -17,3 +17,6 @@ python3 generators/fcd_fcdplaat.py fcd/fcd-demo.fcd.yaml public/platen/fcdplaat-
 # De basis: kopie uit FCD-policy (FCD_POLICY, standaard ../fcd-policy), dan de plaat.
 generators/kopieer-basis.sh
 python3 generators/fcd_basisplaat.py fcd/fcd.fcd.yaml public/platen/basisplaat-fcd.svg
+
+# De guideline: welke platen er zijn, in welke volgorde, en wie ze maakt.
+python3 generators/fcd_platen.py fcd/platen.fcd.yaml public/platen/platen-fcd.svg

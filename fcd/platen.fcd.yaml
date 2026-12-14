@@ -1,0 +1,32 @@
+# Platen van FCD: welke platen er zijn, in welke volgorde, en wie ze maakt.
+# De plaat wordt gegenereerd uit dit bestand (generators/fcd_platen.py). Nooit andersom.
+apiVersion: fcd/v0
+kind: PlateGuide
+metadata:
+  name: platen-fcd
+  title: "Platen van FCD"
+  version: 0.1.0
+  status: concept
+  owner: sim007
+  date: 2026-12-14
+spec:
+  subtitle: "Guideline: zes platen als route, één als naslag"
+  makers:
+    hand: {label: "Met de hand", color: "#5B6472"}
+    product: {label: "Het product", color: "#239B45"}
+    studio: {label: "FCD-studio", color: "#6F2DBD"}
+  route:
+    - {nr: 1, name: "Praatplaat FCD", question: "Waarom FCD?", text: "Het verhaal, voor het gesprek", maker: hand}
+    - {nr: 2, name: "Productplaat ShowKitchen", question: "Waarvoor doe je het?", text: "Wat de gebruiker krijgt", maker: product}
+    - {nr: 3, name: "Overzichtsplaat FCD-basis", question: "Wat kan er allemaal?", text: "De hele basis, volledig", maker: studio}
+    - {nr: 4, name: "Stappenplaat naar FCD-‹naam›", question: "Hoe kom ik er?", text: "De route voor de eigenaar, ook voor sim007", maker: studio}
+    - {nr: 5, name: "Overzichtsplaat FCD-‹naam›", question: "Wat kies ik?", text: "De keuzes van de eigenaar", maker: studio}
+    - {nr: 6, name: "Checkplaat FCD-‹naam›", question: "Klopt het?", text: "Juist en compleet; plaat of status volgt uit de intent", maker: studio}
+  reference:
+    - {nr: 7, name: "Productplaat FCD", question: "Wat zit waar?", text: "Eén product FCD: subproducten, repo's en flow", maker: studio}
+  rules:
+    - "Overzichtsplaat FCD-basis en Overzichtsplaat FCD-‹naam› zijn dezelfde soort plaat: één canvas, andere inhoud."
+    - "De basis is FCD-basis; sim007 is de eigenaar."
+    - "De platen 3 tot en met 7 komen uit FCD-studio. De site toont ze."
+    - "Op de site: de Overzichtsplaat van FCD-basis, FCD-startup, FCD-classic en FCD-ideal."
+    - "FCD-demo is bevroren en houdt zijn oude plaat."

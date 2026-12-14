@@ -65,6 +65,7 @@ export default defineConfig({
           items: [
             { label: "Het FCD-model", slug: "model", translations: { en: "The FCD model" } },
             { label: "Terminologie", slug: "terminologie", translations: { en: "Terminology" } },
+            { label: "Platen", slug: "platen", translations: { en: "Pictures" } },
           ],
         },
         { label: "ShowKitchen", slug: "showkitchen" },
@@ -73,6 +74,7 @@ export default defineConfig({
           label: "Showcases",
           items: [
             { label: "Overzicht", slug: "showcases", translations: { en: "Overview" } },
+            { label: "FCD-basis", slug: "showcases/basis" },
             { label: "FCD-startup", slug: "showcases/startup" },
             { label: "FCD-classic", slug: "showcases/classic" },
             { label: "FCD-ideal", slug: "showcases/ideal" },
