@@ -33,6 +33,10 @@ export default defineConfig({
       },
       description:
         "AI needs delivery. Delivery needs AI. Full Circle Delivery: het FCD-model, jouw FCD-model in een declaratief bestand, en een werkende showcase.",
+      logo: {
+        src: "./src/assets/fcd-icoon.svg",
+        alt: "FCD",
+      },
       defaultLocale: "root",
       locales: {
         root: { label: "Nederlands", lang: "nl" },
