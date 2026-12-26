@@ -34,6 +34,7 @@ Zoek het hier op en neem het niet over:
 | `.github` | organisatiepagina | actief |
 
 De volgende showcase is FCD-startup; die heeft nog geen repository.
+Een nieuwe repository maak je met `scripts/repository.sh create` in `fcd`, nooit met de hand; `scripts/repository.sh check` controleert ze allemaal (skill `nieuwe-repository`).
 Een repository gaat nooit over de grens van een subproduct heen.
 
 ## Werkwijze
