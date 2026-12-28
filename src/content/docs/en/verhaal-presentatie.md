@@ -38,6 +38,8 @@ That is why the product is never finished. And that is why it is called Full Cir
 
 We do this together, and in balance.
 
+FCD helps owners and users to make software together that makes and keeps the user *senang*, with speed and quality in balance.
+
 ## The perspectives
 
 You look at the circle from perspectives: domain, team, agile and DevOps, continuous delivery, testing, quality, architecture, security and operations. And AI.

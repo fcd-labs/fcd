@@ -38,6 +38,8 @@ Daarom is het product nooit af. En daarom heet het Full Circle Delivery (FCD): n
 
 Dat doen we samen, en in balans.
 
+FCD helpt eigenaren en gebruikers om samen software te maken waar de gebruiker senang van wordt en blijft, met snelheid en kwaliteit in balans.
+
 ## De perspectieven
 
 Je bekijkt de cirkel vanuit perspectieven: domein, team, agile en DevOps, continuous delivery, testen, kwaliteit, architectuur, security en operations. En AI.
