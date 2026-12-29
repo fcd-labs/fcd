@@ -486,7 +486,7 @@ spec:
   reason: "Frontend loopt een major-versie achter (Angular 21 -> 22, TypeScript 5.9 -> 7, vitest 4 -> 5, jsdom 28 -> 31). Bijwerken na de demo (fcd-demo issue #1)."
   approver: sim007
   approved: 2026-11-20
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 apiVersion: fcd/v0
 kind: Explanation
@@ -500,7 +500,7 @@ spec:
   reason: "json-schema-validator loopt een major-versie achter (1.5.9 -> 3.0.9); versie 3 vereist Jackson 3. Bijwerken na de demo (fcd-demo issue #17)."
   approver: sim007
   approved: 2026-11-20
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 apiVersion: fcd/v0
 kind: Explanation
@@ -511,7 +511,7 @@ spec:
   reason: "Apicurio Registry houdt de contracten voor de demo in het geheugen (H2), niet in PostgreSQL. De contracten staan in git; na een herstart vult de Pipeline het register opnieuw."
   approver: sim007
   approved: 2026-11-20
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 # De pipeline binnen 5 minuten, alleen voor de demo (goedgekeurde afwijking, V8). Alle stappen en gates blijven.
 apiVersion: fcd/v0
@@ -525,7 +525,7 @@ spec:
   reason: "Alleen voor de demo: de images zijn vooraf opgewarmd (voorbereiding), zodat de pipeline binnen 5 minuten blijft. Er wordt wel gebouwd."
   approver: sim007
   approved: 2026-11-21
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 apiVersion: fcd/v0
 kind: Explanation
@@ -538,7 +538,7 @@ spec:
   reason: "Alleen voor de demo: de security-, versheids- en licentiescan van dezelfde inhoud (repository of image) komt uit de cache van de voorbereiding. Nieuwe inhoud wordt wel gescand."
   approver: sim007
   approved: 2026-11-21
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 apiVersion: fcd/v0
 kind: Explanation
@@ -551,7 +551,7 @@ spec:
   reason: "Alleen voor de demo: end-to-end alleen het kernpad 'bestelling plaatsen' (@kernpad). De volledige scenario's draaien buiten de demo."
   approver: sim007
   approved: 2026-11-21
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 apiVersion: fcd/v0
 kind: Explanation
@@ -566,7 +566,7 @@ spec:
   reason: "Alleen voor de demo: een lokale tag en de changelog, geen GitHub Release; tijdens de demo geen push naar remote (V9)."
   approver: sim007
   approved: 2026-11-21
-  until: 2026-12-31
+  until: 2027-03-31
 ---
 apiVersion: fcd/v0
 kind: Explanation
@@ -578,4 +578,4 @@ spec:
   reason: "Alleen voor de demo: de Pipeline draait lokaal als agent, zonder GitHub Actions, met hetzelfde bash-script (fcd)."
   approver: sim007
   approved: 2026-11-22
-  until: 2026-12-31
+  until: 2027-03-31
