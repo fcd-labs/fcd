@@ -11,7 +11,7 @@ Een blijvende afspraak komt hier of in de `CLAUDE.md` van de repository, niet in
 - **Begin** met de laatste `main` ophalen. Staat er nog werk dat niet gepusht is, meld dat eerst.
 - **Eindig** met een voorstel om te committen en te pushen. Zeg wat nog niet op GitHub staat.
 - Nooit een force-push. Is `main` op GitHub verder, haal die dan eerst op.
-- Een tag zetten kan niet vanuit de cloud. Meld dat dan aan sim007.
+- **Versietags** (`v<versie>`) zet een GitHub Action zodra de versie op `main` verandert, ook vanaf mobiel (`.github/workflows/tag.yml` in `fcd`). Een versie vraagt een kop in `CHANGELOG.md`. Een andere tag zetten kan niet vanuit de cloud. Meld dat dan aan sim007.
 - **Geen prompts kopiëren.** Een opdracht voor later of voor de andere werkplek staat in `doc/changes/` van de repository, of in een issue. sim007 noemt alleen de naam of het nummer.
 
 ## Bronnen

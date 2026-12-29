@@ -1,0 +1,37 @@
+# Shared by the repositories of fcd-labs that have a version: sets the tag v<version> when the version on main changes.
+# A repository calls it from its own .github/workflows/tag.yml; the rules are in scripts/tag-version.sh.
+name: Versie taggen
+on:
+  workflow_call:
+    inputs:
+      version-file:
+        description: File with SUBPRODUCT_VERSION
+        type: string
+        default: versions.env
+permissions:
+  contents: read
+jobs:
+  tag:
+    # Only main: never code from a pull request.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      # Pinned to a commit; the version is behind it.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: repository
+          fetch-depth: 0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: fcd-labs/fcd
+          ref: main
+          path: fcd
+          persist-credentials: false
+      - working-directory: repository
+        env:
+          VERSION_FILE: ${{ inputs.version-file }}
+          BEFORE: ${{ github.event.before }}
+        run: ../fcd/scripts/tag-version.sh "$VERSION_FILE"
