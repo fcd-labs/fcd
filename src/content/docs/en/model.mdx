@@ -53,10 +53,10 @@ A policy has one limit: passing is allowed with comply or explain. Your FCD can 
 
 ## Principles
 
-One principle is one statement: the why behind the policies. The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD, with the decision in it.
+One principle is one statement: the why behind the policies. It stays valid, even when the technology changes. The principle says what and why, for every FCD. The policy is the concrete implementation in your FCD, with the decision in it.
 
 1. A policy implements one or more principles. The same implementation for two principles is one policy with two principles (`principles`, a list).
-2. Every principle has at least one policy. If you do not follow a principle, such as Kubernetes, it has a policy with an explain.
+2. Every principle has at least one policy. If you do not follow a principle, such as Contract first, it has a policy with an explain.
 
 Comply or explain is done on the policies that implement the principle. The limits are in the policies; together they are the guardrails for AI. The principles of the base are shown in [the base as an example](#the-base-as-an-example).
 
@@ -178,7 +178,7 @@ Below each object is its name in the code. The labels People, Process and Produc
 | Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify model) | Small and autonomous in the how. Consists of teams working on custom software for one domain. Owns (`owner`) the implementation of a (sub)product. Has its own name, not that of the product: ownership can move. Kind (`kind`): product squad, for a (sub)product for the users; or FCD squad, for the FCD subproducts for the other squads. Composition: humans, humans and AI agents, or AI agents only. | People |
 | Human<br/>`Human` | User (Backstage), Person | A human in the organisation, such as a product owner or developer. Can be owner and approve. Member of a squad. | People |
 | AI agent<br/>`AIAgent` | no fixed term; own object | An AI agent doing work in a squad, such as building, testing or reviewing. Cannot be owner and cannot approve. | People |
-| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | People, Process, Product |
+| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | One guiding statement, with what and why, for every FCD. It stays valid, even when the technology changes. A property of the policy. Can be part of other principles. Has at least one policy; no explain of its own. | People, Process, Product |
 | Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | The core: the concrete implementation of one or more principles (`principles`) in an FCD-‹name›, with the decision in it. Belongs to one or more perspectives (`perspectives`). Optionally with the environment where it applies. Passing is allowed with comply or explain, unless the FCD-‹name› makes the policy hard. A quality gate checks against it. | People, Process, Product |
 | Explain<br/>`Explanation` | PolicyException (Kyverno) | Explains why a policy is not followed. A separate object that refers to exactly one policy; the views show it under that policy. Two kinds: not applicable (the policy does not fit) and deviation (the policy fits, but is deliberately not followed). With reason, approver and end date, also for not applicable. The approver is always a human: the owner. | People, Process |
 | Team<br/>`Group` (type: team) | Group, kind team (Backstage) | Who does the work. Kinds are possible. | People |

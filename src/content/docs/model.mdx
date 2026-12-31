@@ -53,10 +53,10 @@ Een policy heeft één grens: passeren mag met comply or explain. Jouw FCD kan e
 
 ## Principles
 
-Eén principle is één uitspraak: het waarom achter de policies. Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD, met de keuze erin.
+Eén principle is één uitspraak: het waarom achter de policies. Hij blijft gelden, ook als de techniek verandert. Het principle zegt wat en waarom, voor elke FCD. De policy is de concrete invulling in jouw FCD, met de keuze erin.
 
 1. Een policy vult één of meer principles in. Dezelfde invulling bij twee principles is één policy met twee principles (`principles`, een lijst).
-2. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Kubernetes, dan heeft het een policy met een explain.
+2. Elk principle heeft minstens één policy. Volg je een principle niet, zoals Contract first, dan heeft het een policy met een explain.
 
 Comply or explain doe je op de policies die het principle invullen. De grenzen staan in de policies; samen zijn dat de guardrails voor AI. De principles van de basis staan bij [de basis als voorbeeld](#de-basis-als-voorbeeld).
 
@@ -176,7 +176,7 @@ Onder elk object staat de naam in de code (Engels). De labels People, Process en
 | Squad<br/>`Group` (type: squad, `kind`, `composition`) | Team (Team Topologies), squad (Spotify-model) | Klein en autonoom in het hoe. Bestaat uit teams die werken aan maatwerksoftware van één domein. Is eigenaar (`owner`) van de implementatie van een (sub)product. Heeft een eigen naam, niet die van het product: eigenaarschap kan verhuizen. Soort (`kind`): productsquad, voor een (sub)product voor de gebruikers; of FCD-squad, voor de FCD-subproducten voor de andere squads. Samenstelling: mensen, mensen en AI-agents, of alleen AI-agents. | People |
 | Mens<br/>`Human` | User (Backstage), Person | Een mens in de organisatie, zoals een product owner of ontwikkelaar. Kan eigenaar zijn en goedkeuren. Lid van een squad. | People |
 | AI-agent<br/>`AIAgent` | geen vaste term; eigen object | Een AI-agent die werk doet in een squad, zoals bouwen, testen of reviewen. Kan geen eigenaar zijn en niet goedkeuren. | People |
-| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | People, Process, Product |
+| Principle<br/>`Principle` | Principle (Corporate Governance Code, ArchiMate, TOGAF) | Eén richtinggevende uitspraak, met wat en waarom, voor elke FCD. Hij blijft gelden, ook als de techniek verandert. Eigenschap van de policy. Kan onderdeel zijn van andere principles. Heeft minstens één policy; geen eigen explain. | People, Process, Product |
 | Policy<br/>`Policy` | Policy (policy as code); common control (control mapping) | De kern: de concrete invulling van één of meer principles (`principles`) in een FCD-‹naam›, met de keuze erin. Hoort bij één of meer perspectieven (`perspectives`). Optioneel met de omgeving waar hij geldt. Passeren mag met comply or explain, tenzij de FCD-‹naam› de policy hard maakt. Een quality gate toetst ertegen. | People, Process, Product |
 | Explain<br/>`Explanation` | PolicyException (Kyverno) | Legt uit waarom een policy niet gevolgd wordt. Een los object dat naar precies één policy verwijst; de views tonen hem onder die policy. Twee soorten: niet van toepassing (de policy past niet) en afwijking (de policy past wel, maar wordt bewust niet gevolgd). Met reden, goedkeurder en einddatum, ook bij niet van toepassing. De goedkeurder is altijd een mens: de eigenaar. | People, Process |
 | Team<br/>`Group` (type: team) | Group, soort team (Backstage) | Wie het werk doet. Soorten zijn mogelijk. | People |
